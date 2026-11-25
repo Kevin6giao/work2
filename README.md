@@ -155,9 +155,33 @@ cp -r skills/sqli-sql-injection ~/.agents/skills/
 | [xxe-xml-external-entity](./skills/xxe-xml-external-entity) | XXE playbook. Use when XML, SVG, OOXML, SOAP, or parser-driven imports may resolve external entities, files, or internal network resources. |
 <!-- INDEX:END -->
 
+## 大文件：jadx-1.5.3-all.jar（121 MB，不在主干里）
+
+`360加固静态解密还原/辅助工具/jadx-1.5.3/lib/jadx-1.5.3-all.jar` 超出 GitHub 单文件 100 MB 上限，改挂在 Release 附件里：
+
+| 项 | 值 |
+|---|---|
+| 直链 | https://github.com/Kevin6giao/work2/releases/download/jadx-1.5.3/jadx-1.5.3-all.jar |
+| Release 页 | https://github.com/Kevin6giao/work2/releases/tag/jadx-1.5.3 |
+| SHA256 | `05b8f908d6f5cdde2e5fae25e87c2d74095ca2e0fc1ef6aa8aa9b9619ecc3cb3` |
+| 大小 | 127,558,582 字节（121.6 MB） |
+
+一条命令取回（下载 + 校验 + 落到 `lib/`，已有正确文件则跳过）：
+
+```powershell
+powershell -ExecutionPolicy Bypass -File '360加固静态解密还原\辅助工具\fetch-jadx.ps1'
+```
+
+或者自己手动放：
+
+```powershell
+iwr -Uri https://github.com/Kevin6giao/work2/releases/download/jadx-1.5.3/jadx-1.5.3-all.jar `
+    -OutFile '360加固静态解密还原\辅助工具\jadx-1.5.3\lib\jadx-1.5.3-all.jar'
+```
+
+仓库里已经有同目录的 `bin/`（`jadx.bat` / `jadx-gui.bat`）、`LICENSE`、`README.md`，补上这个 jar 就能直接跑。上游来源：https://github.com/skylot/jadx/releases/tag/v1.5.3
+
 ## 备注
 
-- `360加固静态解密还原/辅助工具/jadx-1.5.3/lib/jadx-1.5.3-all.jar`（121 MB，超出 GitHub 单文件 100 MB 限制）没有纳入本仓库，需要的话自己下 jadx 1.5.3 放回该路径即可。
 - `.playwright-cli/` 是浏览器自动化产生的临时快照，本地忽略，不入库。
-- `prompt/*.jsonl` 里从 APK dump 出来的第三方 AppID / SDK AppSecret 已替换成**等长占位符**（`wx0000000000000000`、全零串），只影响这两类字符串，其余日志内容原样保留。
 - 全仓都是研究 / 自用素材，没有构建脚本，没有依赖清单，没有 CI。
