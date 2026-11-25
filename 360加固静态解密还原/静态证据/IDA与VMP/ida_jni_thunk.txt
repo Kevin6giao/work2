@@ -1,0 +1,36 @@
+template_hex=ff4304d1fc7b10a9e906809209f0dff2ea030091eb230291ec430491e97f00f9490102916ae10091ec2b0ea9e97b00f9e00700ade10347ade80300aae20f09a9e14700f9e2030391e10308aae61f03ade41702ade20f01ade61f0ba9e4170aa9e10306ad40000010dc00005880033fd60000679efc7b50a9ff430491c0035fd67856341200000000
+patch_hex=7856341200000000
+0x186EE8: SUB             SP, SP, #0x110
+0x186EEC: STP             X28, X30, [SP,#0x100]
+0x186EF0: MOV             X9, #0xFFFFFF80FFFFFFC8
+0x186EF4: MOV             X9, #0xFFFFFF80FFFFFFC8
+0x186EF8: MOV             X10, SP
+0x186EFC: ADD             X11, SP, #0x88
+0x186F00: ADD             X12, SP, #0x110
+0x186F04: STR             X9, [SP,#0xF8]
+0x186F08: ADD             X9, X10, #0x80
+0x186F0C: ADD             X10, X11, #0x38 ; '8'
+0x186F10: STP             X12, X10, [SP,#0xE0]
+0x186F14: STR             X9, [SP,#0xF0]
+0x186F18: STP             Q0, Q1, [SP]
+0x186F1C: LDP             Q1, Q0, [SP,#0xE0]
+0x186F20: MOV             X8, X0
+0x186F24: STP             X2, X3, [SP,#0x90]
+0x186F28: STR             X1, [SP,#0x88]
+0x186F2C: ADD             X2, SP, #0xC0
+0x186F30: MOV             X1, X8
+0x186F34: STP             Q6, Q7, [SP,#0x60]
+0x186F38: STP             Q4, Q5, [SP,#0x40]
+0x186F3C: STP             Q2, Q3, [SP,#0x20]
+0x186F40: STP             X6, X7, [SP,#0xB0]
+0x186F44: STP             X4, X5, [SP,#0xA0]
+0x186F48: STP             Q1, Q0, [SP,#0xC0]
+0x186F4C: ADR             X0, unk_186F54
+0x186F50: LDR             X28, =0x12345678
+0x186F54: BLR             X28
+0x186F58: FMOV            D0, X0
+0x186F5C: LDP             X28, X30, [SP,#0x100]
+0x186F60: ADD             SP, SP, #0x110
+0x186F64: RET
+0x186F68: DCQ 0x12345678
+0x186F6C: DCQ 0x12345678

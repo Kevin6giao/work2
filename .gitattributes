@@ -1,0 +1,8 @@
+# 二进制与素材原样保留，不要做换行转换
+* -text
+
+*.md text eol=lf
+*.py text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.toml text eol=lf

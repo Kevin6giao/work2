@@ -1,0 +1,20 @@
+# 浏览器自动化临时产物
+.playwright-cli/
+
+# 之前单独建过的 skills 副本，内容已在 skills/
+hack-skills/
+
+# 第三方工具发行包，121MB 超出 GitHub 单文件上限
+360加固静态解密还原/辅助工具/jadx-1.5.3/lib/jadx-1.5.3-all.jar
+
+# Python 编译产物
+__pycache__/
+*.pyc
+*.pyo
+
+# 系统垃圾
+Thumbs.db
+desktop.ini
+.DS_Store
+*.tmp
+*.log

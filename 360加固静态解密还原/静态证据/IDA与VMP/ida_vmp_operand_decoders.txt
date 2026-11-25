@@ -1,0 +1,2019 @@
+
+==== 0x8B26C owner=NONE ====
+
+==== 0x8A878 owner=0x8A878-0x8AD54 ====
+PSEUDO:
+__int64 __fastcall sub_8A878(__int64 *a1, __int64 a2)
+{
+  __int64 v4; // x27
+  __int64 v5; // x21
+  size_t v6; // x0
+  size_t v7; // x22
+  char *v8; // x23
+  unsigned __int64 v9; // x24
+  size_t v10; // x0
+  char v11; // w24
+  void *v12; // x22
+  unsigned __int64 v13; // x10
+  char *v14; // x8
+  size_t v15; // x2
+  int v16; // w23
+  int v17; // w0
+  size_t v18; // x0
+  size_t v19; // x22
+  char *v20; // x23
+  int v21; // w22
+  unsigned __int64 v22; // x24
+  size_t v23; // x0
+  char v24; // w24
+  void *v25; // x22
+  unsigned __int64 v26; // x10
+  char *v27; // x8
+  size_t v28; // x2
+  int v29; // w23
+  int v30; // w0
+  int v31; // w4
+  int v32; // w9
+  size_t v33; // x0
+  size_t v34; // x23
+  char *v35; // x24
+  unsigned __int64 v36; // x25
+  size_t v37; // x0
+  char v38; // w24
+  void *v39; // x21
+  unsigned __int64 v40; // x10
+  char *v41; // x8
+  size_t v42; // x2
+  int v43; // w23
+  int v44; // w0
+  int v45; // w4
+  unsigned __int8 v46; // w0
+  char v48; // w8
+  _QWORD v49[2]; // [xsp+8h] [xbp-C8h] BYREF
+  void *v50; // [xsp+18h] [xbp-B8h]
+  _QWORD v51[2]; // [xsp+20h] [xbp-B0h] BYREF
+  void *v52; // [xsp+30h] [xbp-A0h]
+  _QWORD v53[2]; // [xsp+38h] [xbp-98h] BYREF
+  void *v54; // [xsp+48h] [xbp-88h]
+  __int64 v55; // [xsp+50h] [xbp-80h] BYREF
+  unsigned __int64 v56; // [xsp+58h] [xbp-78h]
+  char *v57; // [xsp+60h] [xbp-70h]
+  char s2; // [xsp+68h] [xbp-68h] BYREF
+  char v59; // [xsp+69h] [xbp-67h]
+  char v60[8]; // [xsp+70h] [xbp-60h] BYREF
+  __int64 v61; // [xsp+78h] [xbp-58h]
+
+  v61 = *(_QWORD *)(_ReadStatusReg(TPIDR_EL0) + 40);
+  v4 = *a1;
+  v5 = sub_5E940();
+  strcpy(v60, "fvp");
+  v6 = strlen(v60);
+  v7 = v6;
+  if ( v6 > 0x16 )
+  {
+    v9 = (v6 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v8 = (char *)operator new(v9);
+    v53[1] = v7;
+    v54 = v8;
+    v53[0] = v9 | 1;
+  }
+  else
+  {
+    LOBYTE(v53[0]) = 2 * v6;
+    v8 = (char *)v53 + 1;
+  }
+  memcpy(v8, v60, v7);
+  v8[v7] = 0;
+  (*(void (__fastcall **)(__int64 *__return_ptr, __int64, _QWORD *))(*(_QWORD *)v5 + 24LL))(&v55, v5, v53);
+  v59 = 0;
+  s2 = 49;
+  v10 = strlen(&s2);
+  v11 = v55;
+  v12 = v57;
+  v13 = (unsigned __int64)(unsigned __int8)v55 >> 1;
+  if ( (v55 & 1) != 0 )
+  {
+    v13 = v56;
+    v14 = v57;
+  }
+  else
+  {
+    v14 = (char *)&v55 + 1;
+  }
+  if ( v13 <= v10 )
+    v15 = v13;
+  else
+    v15 = v10;
+  if ( v13 < v10 )
+    v16 = -1;
+  else
+    v16 = v13 > v10;
+  v17 = memcmp(v14, &s2, v15);
+  if ( v17 )
+    v16 = v17;
+  if ( (v11 & 1) != 0 )
+  {
+    operator delete(v12);
+    if ( (v53[0] & 1) == 0 )
+    {
+LABEL_17:
+      if ( v16 )
+        goto LABEL_18;
+LABEL_22:
+      v21 = j_interpreter_wrap_int64_t();
+LABEL_62:
+      v46 = j_interpreter_wrap_int64_t();
+      return (*((unsigned __int8 *)a1 + 8) | (*((unsigned __int8 *)a1 + 8) << 8)) ^ (v46 | (unsigned int)(v21 << 8));
+    }
+  }
+  else if ( (v53[0] & 1) == 0 )
+  {
+    goto LABEL_17;
+  }
+  operator delete(v54);
+  if ( !v16 )
+    goto LABEL_22;
+LABEL_18:
+  strcpy(v60, "fv");
+  v18 = strlen(v60);
+  v19 = v18;
+  if ( v18 > 0x16 )
+  {
+    v22 = (v18 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v20 = (char *)operator new(v22);
+    v51[1] = v19;
+    v52 = v20;
+    v51[0] = v22 | 1;
+  }
+  else
+  {
+    LOBYTE(v51[0]) = 2 * v18;
+    v20 = (char *)v51 + 1;
+  }
+  memcpy(v20, v60, v19);
+  v20[v19] = 0;
+  (*(void (__fastcall **)(__int64 *__return_ptr, __int64, _QWORD *))(*(_QWORD *)v5 + 24LL))(&v55, v5, v51);
+  v59 = 0;
+  s2 = 49;
+  v23 = strlen(&s2);
+  v24 = v55;
+  v25 = v57;
+  v26 = (unsigned __int64)(unsigned __int8)v55 >> 1;
+  if ( (v55 & 1) != 0 )
+  {
+    v26 = v56;
+    v27 = v57;
+  }
+  else
+  {
+    v27 = (char *)&v55 + 1;
+  }
+  if ( v26 <= v23 )
+    v28 = v26;
+  else
+    v28 = v23;
+  if ( v26 < v23 )
+    v29 = -1;
+  else
+    v29 = v26 > v23;
+  v30 = memcmp(v27, &s2, v28);
+  if ( v30 )
+    v29 = v30;
+  if ( (v24 & 1) != 0 )
+    operator delete(v25);
+  if ( (v51[0] & 1) != 0 )
+    operator delete(v52);
+  v31 = HIBYTE(*(unsigned __int16 *)(v4 + 2 * a2));
+  if ( v29 )
+  {
+    v21 = j_interpreter_wrap_int64_t();
+  }
+  else
+  {
+    if ( ((v31 + 232) & 8) != 0 )
+      v32 = 119;
+    else
+      v32 = 39;
+    v21 = (v31 + 232) ^ v32;
+  }
+  strcpy(v60, "fv");
+  v33 = strlen(v60);
+  v34 = v33;
+  if ( v33 > 0x16 )
+  {
+    v36 = (v33 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v35 = (char *)operator new(v36);
+    v49[1] = v34;
+    v50 = v35;
+    v49[0] = v36 | 1;
+  }
+  else
+  {
+    LOBYTE(v49[0]) = 2 * v33;
+    v35 = (char *)v49 + 1;
+  }
+  memcpy(v35, v60, v34);
+  v35[v34] = 0;
+  (*(void (__fastcall **)(__int64 *__return_ptr, __int64, _QWORD *))(*(_QWORD *)v5 + 24LL))(&v55, v5, v49);
+  v59 = 0;
+  s2 = 49;
+  v37 = strlen(&s2);
+  v38 = v55;
+  v39 = v57;
+  v40 = (unsigned __int64)(unsigned __int8)v55 >> 1;
+  if ( (v55 & 1) != 0 )
+  {
+    v40 = v56;
+    v41 = v57;
+  }
+  else
+  {
+    v41 = (char *)&v55 + 1;
+  }
+  if ( v40 <= v37 )
+    v42 = v40;
+  else
+    v42 = v37;
+  if ( v40 < v37 )
+    v43 = -1;
+  else
+    v43 = v40 > v37;
+  v44 = memcmp(v41, &s2, v42);
+  if ( v44 )
+    v43 = v44;
+  if ( (v38 & 1) == 0 )
+  {
+    if ( (v49[0] & 1) == 0 )
+      goto LABEL_61;
+LABEL_65:
+    operator delete(v50);
+    v45 = *(unsigned __int16 *)(v4 + 2 * a2);
+    if ( v43 )
+      goto LABEL_62;
+    goto LABEL_66;
+  }
+  operator delete(v39);
+  if ( (v49[0] & 1) != 0 )
+    goto LABEL_65;
+LABEL_61:
+  v45 = *(unsigned __int16 *)(v4 + 2 * a2);
+  if ( v43 )
+    goto LABEL_62;
+LABEL_66:
+  v48 = v45 - 24;
+  if ( ((v45 + 232) & 8) != 0 )
+    v46 = v48 ^ 0x77;
+  else
+    v46 = v48 ^ 0x27;
+  return (*((unsigned __int8 *)a1 + 8) | (*((unsigned __int8 *)a1 + 8) << 8)) ^ (v46 | (unsigned int)(v21 << 8));
+}
+
+DISASM:
+0x8A878: SUB             SP, SP, #0xD0
+0x8A87C: STP             X27, X26, [SP,#0xD0+var_50]
+0x8A880: STP             X25, X24, [SP,#0xD0+var_40]
+0x8A884: STP             X23, X22, [SP,#0xD0+var_30]
+0x8A888: STP             X21, X20, [SP,#0xD0+var_20]
+0x8A88C: STP             X19, X30, [SP,#0xD0+var_10]
+0x8A890: MRS             X26, TPIDR_EL0
+0x8A894: LDR             X8, [X26,#0x28]
+0x8A898: MOV             X19, X0
+0x8A89C: MOV             X20, X1
+0x8A8A0: STR             X8, [SP,#0xD0+var_58]
+0x8A8A4: LDR             X27, [X0]
+0x8A8A8: BL              sub_5E940
+0x8A8AC: MOV             W8, #0x69 ; 'i'
+0x8A8B0: STRB            W8, [SP,#0xD0+var_60]
+0x8A8B4: MOV             W8, #0x79 ; 'y'
+0x8A8B8: STRB            W8, [SP,#0xD0+var_60+1]
+0x8A8BC: MOV             W8, #0x73 ; 's'
+0x8A8C0: STRB            W8, [SP,#0xD0+var_60+2]
+0x8A8C4: STRB            WZR, [SP,#0xD0+var_60+3]
+0x8A8C8: LDRB            W8, [SP,#0xD0+var_60]
+0x8A8CC: MOV             X21, X0
+0x8A8D0: ADD             X0, SP, #0xD0+var_60; char *
+0x8A8D4: SUB             W8, W8, #3
+0x8A8D8: STRB            W8, [SP,#0xD0+var_60]
+0x8A8DC: LDRB            W8, [SP,#0xD0+var_60+1]
+0x8A8E0: SUB             W8, W8, #3
+0x8A8E4: STRB            W8, [SP,#0xD0+var_60+1]
+0x8A8E8: LDRB            W8, [SP,#0xD0+var_60+2]
+0x8A8EC: SUB             W8, W8, #3
+0x8A8F0: STRB            W8, [SP,#0xD0+var_60+2]
+0x8A8F4: BL              strlen
+0x8A8F8: MOV             X22, X0
+0x8A8FC: CMP             X0, #0x16
+0x8A900: B.HI            loc_8A918
+0x8A904: LSL             W8, W22, #1
+0x8A908: ADD             X9, SP, #0xD0+var_98
+0x8A90C: STRB            W8, [SP,#0xD0+var_98]
+0x8A910: ORR             X23, X9, #1
+0x8A914: B               loc_8A938
+0x8A918: ADD             X8, X22, #0x10
+0x8A91C: AND             X24, X8, #0xFFFFFFFFFFFFFFF0
+0x8A920: MOV             X0, X24; unsigned __int64
+0x8A924: BL              j__Znwm; operator new(ulong)
+0x8A928: MOV             X23, X0
+0x8A92C: ORR             X8, X24, #1
+0x8A930: STP             X22, X0, [SP,#0xD0+var_90]
+0x8A934: STR             X8, [SP,#0xD0+var_98]
+0x8A938: ADD             X1, SP, #0xD0+var_60; void *
+0x8A93C: MOV             X0, X23; void *
+0x8A940: MOV             X2, X22; size_t
+0x8A944: BL              memcpy
+0x8A948: STRB            WZR, [X23,X22]
+0x8A94C: LDR             X8, [X21]
+0x8A950: ADD             X1, SP, #0xD0+var_98
+0x8A954: MOV             X0, X21
+0x8A958: ADD             X23, SP, #0xD0+var_80
+0x8A95C: LDR             X9, [X8,#0x18]
+0x8A960: ADD             X8, SP, #0xD0+var_80
+0x8A964: BLR             X9
+0x8A968: MOV             W8, #0x3A ; ':'
+0x8A96C: STRB            W8, [SP,#0xD0+s2]
+0x8A970: STRB            WZR, [SP,#0xD0+var_67]
+0x8A974: LDRB            W8, [SP,#0xD0+s2]
+0x8A978: ADD             X0, SP, #0xD0+s2; char *
+0x8A97C: SUB             W8, W8, #9
+0x8A980: STRB            W8, [SP,#0xD0+s2]
+0x8A984: BL              strlen
+0x8A988: LDRB            W24, [SP,#0xD0+var_80]
+0x8A98C: LDP             X8, X22, [SP,#0xD0+var_78]
+0x8A990: ORR             X9, X23, #1
+0x8A994: ADD             X1, SP, #0xD0+s2; s2
+0x8A998: LSR             X10, X24, #1
+0x8A99C: TST             W24, #1
+0x8A9A0: CSEL            X10, X10, X8, EQ
+0x8A9A4: CSEL            X8, X9, X22, EQ
+0x8A9A8: CMP             X10, X0
+0x8A9AC: CSET            W9, HI
+0x8A9B0: CSEL            X2, X0, X10, HI; n
+0x8A9B4: MOV             X0, X8; s1
+0x8A9B8: CSINV           W23, W9, WZR, CS
+0x8A9BC: BL              memcmp
+0x8A9C0: CMP             W0, #0
+0x8A9C4: CSEL            W23, W23, W0, EQ
+0x8A9C8: TBNZ            W24, #0, loc_8AA2C
+0x8A9CC: LDRB            W8, [SP,#0xD0+var_98]
+0x8A9D0: TBNZ            W8, #0, loc_8AA3C
+0x8A9D4: CBZ             W23, loc_8AA48
+0x8A9D8: MOV             W8, #0x6C ; 'l'
+0x8A9DC: MOV             W9, #0x7C ; '|'
+0x8A9E0: STRB            W8, [SP,#0xD0+var_60]
+0x8A9E4: STRB            W9, [SP,#0xD0+var_60+1]
+0x8A9E8: STRB            WZR, [SP,#0xD0+var_60+2]
+0x8A9EC: LDRB            W8, [SP,#0xD0+var_60]
+0x8A9F0: ADD             X0, SP, #0xD0+var_60; char *
+0x8A9F4: SUB             W8, W8, #6
+0x8A9F8: STRB            W8, [SP,#0xD0+var_60]
+0x8A9FC: LDRB            W8, [SP,#0xD0+var_60+1]
+0x8AA00: SUB             W8, W8, #6
+0x8AA04: STRB            W8, [SP,#0xD0+var_60+1]
+0x8AA08: BL              strlen
+0x8AA0C: MOV             X22, X0
+0x8AA10: CMP             X0, #0x16
+0x8AA14: B.HI            loc_8AA8C
+0x8AA18: LSL             W8, W22, #1
+0x8AA1C: ADD             X9, SP, #0xD0+var_B0
+0x8AA20: STRB            W8, [SP,#0xD0+var_B0]
+0x8AA24: ORR             X23, X9, #1
+0x8AA28: B               loc_8AAAC
+0x8AA2C: MOV             X0, X22; void *
+0x8AA30: BL              j__ZdlPv; operator delete(void *)
+0x8AA34: LDRB            W8, [SP,#0xD0+var_98]
+0x8AA38: TBZ             W8, #0, loc_8A9D4
+0x8AA3C: LDR             X0, [SP,#0xD0+var_88]; void *
+0x8AA40: BL              j__ZdlPv; operator delete(void *)
+0x8AA44: CBNZ            W23, loc_8A9D8
+0x8AA48: ADD             X22, X27, X20,LSL#1
+0x8AA4C: LDRB            W4, [X22,#1]
+0x8AA50: ADRP            X20, #qword_14B8E0@PAGE
+0x8AA54: ADRP            X21, #qword_187E08@PAGE
+0x8AA58: ADD             X20, X20, #qword_14B8E0@PAGEOFF
+0x8AA5C: ADD             X21, X21, #qword_187E08@PAGEOFF
+0x8AA60: MOV             W1, #0xBFC
+0x8AA64: MOV             X0, X20
+0x8AA68: MOV             X2, X21
+0x8AA6C: MOV             X3, X19
+0x8AA70: BL              j_interpreter_wrap_int64_t
+0x8AA74: LDRH            W4, [X22]
+0x8AA78: MOV             X22, X0
+0x8AA7C: MOV             W1, #0xBFC
+0x8AA80: MOV             X0, X20
+0x8AA84: MOV             X2, X21
+0x8AA88: B               loc_8ACCC
+0x8AA8C: ADD             X8, X22, #0x10
+0x8AA90: AND             X24, X8, #0xFFFFFFFFFFFFFFF0
+0x8AA94: MOV             X0, X24; unsigned __int64
+0x8AA98: BL              j__Znwm; operator new(ulong)
+0x8AA9C: MOV             X23, X0
+0x8AAA0: ORR             X8, X24, #1
+0x8AAA4: STP             X22, X0, [SP,#0xD0+var_A8]
+0x8AAA8: STR             X8, [SP,#0xD0+var_B0]
+0x8AAAC: ADD             X1, SP, #0xD0+var_60; void *
+0x8AAB0: MOV             X0, X23; void *
+0x8AAB4: MOV             X2, X22; size_t
+0x8AAB8: BL              memcpy
+0x8AABC: STRB            WZR, [X23,X22]
+0x8AAC0: LDR             X8, [X21]
+0x8AAC4: ADD             X1, SP, #0xD0+var_B0
+0x8AAC8: MOV             X0, X21
+0x8AACC: ADD             X23, SP, #0xD0+var_80
+0x8AAD0: LDR             X9, [X8,#0x18]
+0x8AAD4: ADD             X8, SP, #0xD0+var_80
+0x8AAD8: BLR             X9
+0x8AADC: MOV             W8, #0x33 ; '3'
+0x8AAE0: STRB            W8, [SP,#0xD0+s2]
+0x8AAE4: STRB            WZR, [SP,#0xD0+var_67]
+0x8AAE8: LDRB            W8, [SP,#0xD0+s2]
+0x8AAEC: ADD             X0, SP, #0xD0+s2; char *
+0x8AAF0: SUB             W8, W8, #2
+0x8AAF4: STRB            W8, [SP,#0xD0+s2]
+0x8AAF8: BL              strlen
+0x8AAFC: LDRB            W24, [SP,#0xD0+var_80]
+0x8AB00: LDP             X8, X22, [SP,#0xD0+var_78]
+0x8AB04: ORR             X9, X23, #1
+0x8AB08: ADD             X1, SP, #0xD0+s2; s2
+0x8AB0C: LSR             X10, X24, #1
+0x8AB10: TST             W24, #1
+0x8AB14: CSEL            X10, X10, X8, EQ
+0x8AB18: CSEL            X8, X9, X22, EQ
+0x8AB1C: CMP             X10, X0
+0x8AB20: CSET            W9, HI
+0x8AB24: CSEL            X2, X0, X10, HI; n
+0x8AB28: MOV             X0, X8; s1
+0x8AB2C: CSINV           W23, W9, WZR, CS
+0x8AB30: BL              memcmp
+0x8AB34: CMP             W0, #0
+0x8AB38: CSEL            W23, W23, W0, EQ
+0x8AB3C: TBZ             W24, #0, loc_8AB48
+0x8AB40: MOV             X0, X22; void *
+0x8AB44: BL              j__ZdlPv; operator delete(void *)
+0x8AB48: LDRB            W8, [SP,#0xD0+var_B0]
+0x8AB4C: TBZ             W8, #0, loc_8AB58
+0x8AB50: LDR             X0, [SP,#0xD0+var_A0]; void *
+0x8AB54: BL              j__ZdlPv; operator delete(void *)
+0x8AB58: LDRH            W8, [X27,X20,LSL#1]
+0x8AB5C: LSR             W4, W8, #8
+0x8AB60: CBZ             W23, loc_8AB88
+0x8AB64: ADRP            X0, #dword_14C4DC@PAGE
+0x8AB68: ADRP            X2, #qword_187E08@PAGE
+0x8AB6C: ADD             X0, X0, #dword_14C4DC@PAGEOFF
+0x8AB70: ADD             X2, X2, #qword_187E08@PAGEOFF
+0x8AB74: MOV             W1, #0xBE8
+0x8AB78: MOV             X3, X19
+0x8AB7C: BL              j_interpreter_wrap_int64_t
+0x8AB80: MOV             X22, X0
+0x8AB84: B               loc_8ABA0
+0x8AB88: ADD             W8, W4, #0xE8
+0x8AB8C: TBNZ            W8, #3, loc_8AB98
+0x8AB90: MOV             W9, #0x27 ; '''
+0x8AB94: B               loc_8AB9C
+0x8AB98: MOV             W9, #0x77 ; 'w'
+0x8AB9C: EOR             W22, W8, W9
+0x8ABA0: MOV             W8, #0x72 ; 'r'
+0x8ABA4: MOV             W9, #0x82
+0x8ABA8: STRB            W8, [SP,#0xD0+var_60]
+0x8ABAC: STRB            W9, [SP,#0xD0+var_60+1]
+0x8ABB0: STRB            WZR, [SP,#0xD0+var_60+2]
+0x8ABB4: LDRB            W8, [SP,#0xD0+var_60]
+0x8ABB8: ADD             X0, SP, #0xD0+var_60; char *
+0x8ABBC: SUB             W8, W8, #0xC
+0x8ABC0: STRB            W8, [SP,#0xD0+var_60]
+0x8ABC4: LDRB            W8, [SP,#0xD0+var_60+1]
+0x8ABC8: SUB             W8, W8, #0xC
+0x8ABCC: STRB            W8, [SP,#0xD0+var_60+1]
+0x8ABD0: BL              strlen
+0x8ABD4: MOV             X23, X0
+0x8ABD8: CMP             X0, #0x16
+0x8ABDC: B.HI            loc_8ABF4
+0x8ABE0: LSL             W8, W23, #1
+0x8ABE4: ADD             X9, SP, #0xD0+var_C8
+0x8ABE8: STRB            W8, [SP,#0xD0+var_C8]
+0x8ABEC: ORR             X24, X9, #1
+0x8ABF0: B               loc_8AC14
+0x8ABF4: ADD             X8, X23, #0x10
+0x8ABF8: AND             X25, X8, #0xFFFFFFFFFFFFFFF0
+0x8ABFC: MOV             X0, X25; unsigned __int64
+0x8AC00: BL              j__Znwm; operator new(ulong)
+0x8AC04: MOV             X24, X0
+0x8AC08: ORR             X8, X25, #1
+0x8AC0C: STP             X23, X0, [SP,#0xD0+var_C0]
+0x8AC10: STR             X8, [SP,#0xD0+var_C8]
+0x8AC14: ADD             X1, SP, #0xD0+var_60; void *
+0x8AC18: MOV             X0, X24; void *
+0x8AC1C: MOV             X2, X23; size_t
+0x8AC20: BL              memcpy
+0x8AC24: STRB            WZR, [X24,X23]
+0x8AC28: LDR             X8, [X21]
+0x8AC2C: ADD             X1, SP, #0xD0+var_C8
+0x8AC30: MOV             X0, X21
+0x8AC34: ADD             X23, SP, #0xD0+var_80
+0x8AC38: LDR             X9, [X8,#0x18]
+0x8AC3C: ADD             X8, SP, #0xD0+var_80
+0x8AC40: BLR             X9
+0x8AC44: MOV             W8, #0x34 ; '4'
+0x8AC48: STRB            W8, [SP,#0xD0+s2]
+0x8AC4C: STRB            WZR, [SP,#0xD0+var_67]
+0x8AC50: LDRB            W8, [SP,#0xD0+s2]
+0x8AC54: ADD             X0, SP, #0xD0+s2; char *
+0x8AC58: SUB             W8, W8, #3
+0x8AC5C: STRB            W8, [SP,#0xD0+s2]
+0x8AC60: BL              strlen
+0x8AC64: LDRB            W24, [SP,#0xD0+var_80]
+0x8AC68: LDP             X8, X21, [SP,#0xD0+var_78]
+0x8AC6C: ORR             X9, X23, #1
+0x8AC70: ADD             X1, SP, #0xD0+s2; s2
+0x8AC74: LSR             X10, X24, #1
+0x8AC78: TST             W24, #1
+0x8AC7C: CSEL            X10, X10, X8, EQ
+0x8AC80: CSEL            X8, X9, X21, EQ
+0x8AC84: CMP             X10, X0
+0x8AC88: CSET            W9, HI
+0x8AC8C: CSEL            X2, X0, X10, HI; n
+0x8AC90: MOV             X0, X8; s1
+0x8AC94: CSINV           W23, W9, WZR, CS
+0x8AC98: BL              memcmp
+0x8AC9C: CMP             W0, #0
+0x8ACA0: CSEL            W23, W23, W0, EQ
+0x8ACA4: TBNZ            W24, #0, loc_8AD10
+0x8ACA8: LDRB            W8, [SP,#0xD0+var_C8]
+0x8ACAC: TBNZ            W8, #0, loc_8AD20
+0x8ACB0: LDRH            W4, [X27,X20,LSL#1]
+0x8ACB4: CBZ             W23, loc_8AD30
+0x8ACB8: ADRP            X0, #dword_14C4DC@PAGE
+0x8ACBC: ADRP            X2, #qword_187E08@PAGE
+0x8ACC0: ADD             X0, X0, #dword_14C4DC@PAGEOFF
+0x8ACC4: ADD             X2, X2, #qword_187E08@PAGEOFF
+0x8ACC8: MOV             W1, #0xBE8
+0x8ACCC: MOV             X3, X19
+0x8ACD0: BL              j_interpreter_wrap_int64_t
+0x8ACD4: LDRB            W8, [X19,#8]
+0x8ACD8: LDR             X9, [X26,#0x28]
+0x8ACDC: LDR             X10, [SP,#0xD0+var_58]
+0x8ACE0: CMP             X9, X10
+0x8ACE4: B.NE            loc_8AD50
+0x8ACE8: BFI             W0, W22, #8, #0x18
+0x8ACEC: LDP             X19, X30, [SP,#0xD0+var_10]
+0x8ACF0: LDP             X21, X20, [SP,#0xD0+var_20]
+0x8ACF4: LDP             X23, X22, [SP,#0xD0+var_30]
+0x8ACF8: LDP             X25, X24, [SP,#0xD0+var_40]
+0x8ACFC: LDP             X27, X26, [SP,#0xD0+var_50]
+0x8AD00: BFI             W8, W8, #8, #8
+0x8AD04: EOR             W0, W8, W0
+0x8AD08: ADD             SP, SP, #0xD0
+0x8AD0C: RET
+0x8AD10: MOV             X0, X21; void *
+0x8AD14: BL              j__ZdlPv; operator delete(void *)
+0x8AD18: LDRB            W8, [SP,#0xD0+var_C8]
+0x8AD1C: TBZ             W8, #0, loc_8ACB0
+0x8AD20: LDR             X0, [SP,#0xD0+var_B8]; void *
+0x8AD24: BL              j__ZdlPv; operator delete(void *)
+0x8AD28: LDRH            W4, [X27,X20,LSL#1]
+0x8AD2C: CBNZ            W23, loc_8ACB8
+0x8AD30: ADD             W8, W4, #0xE8
+0x8AD34: TBNZ            W8, #3, loc_8AD44
+0x8AD38: MOV             W9, #0x27 ; '''
+0x8AD3C: EOR             W0, W8, W9
+0x8AD40: B               loc_8ACD4
+0x8AD44: MOV             W9, #0x77 ; 'w'
+0x8AD48: EOR             W0, W8, W9
+0x8AD4C: B               loc_8ACD4
+0x8AD50: BL              __stack_chk_fail
+
+==== 0x8AD60 owner=0x8AD60-0x8B26C ====
+PSEUDO:
+__int64 __fastcall sub_8AD60(__int64 *a1, __int64 a2, char a3)
+{
+  __int64 v6; // x27
+  __int64 v7; // x21
+  size_t v8; // x0
+  size_t v9; // x23
+  char *v10; // x24
+  unsigned __int64 v11; // x25
+  size_t v12; // x0
+  char v13; // w25
+  void *v14; // x23
+  unsigned __int64 v15; // x10
+  char *v16; // x8
+  size_t v17; // x2
+  int v18; // w24
+  int v19; // w0
+  size_t v20; // x0
+  size_t v21; // x23
+  char *v22; // x24
+  unsigned int v23; // w8
+  int v24; // w21
+  unsigned __int8 v25; // w0
+  unsigned __int64 v26; // x25
+  size_t v27; // x0
+  char v28; // w28
+  void *v29; // x23
+  unsigned __int64 v30; // x10
+  char *v31; // x8
+  size_t v32; // x2
+  int v33; // w24
+  int v34; // w0
+  int v35; // w8
+  bool v36; // w24
+  unsigned __int8 v37; // w25
+  unsigned int v38; // w8
+  unsigned int v39; // w10
+  unsigned int v40; // w8
+  unsigned int v41; // w28
+  int v42; // w29
+  size_t v43; // x0
+  size_t v44; // x22
+  char *v45; // x23
+  unsigned __int64 v46; // x24
+  size_t v47; // x0
+  char v48; // w23
+  void *v49; // x21
+  unsigned __int64 v50; // x10
+  char *v51; // x8
+  size_t v52; // x2
+  int v53; // w22
+  int v54; // w0
+  int v55; // w8
+  bool v56; // w22
+  char v57; // w22
+  __int16 v58; // w8
+  char v59; // w9
+  char v60; // w8
+  char v61; // w9
+  int v62; // w11
+  int v63; // w12
+  int v64; // w13
+  _QWORD v66[2]; // [xsp+8h] [xbp-D8h] BYREF
+  void *v67; // [xsp+18h] [xbp-C8h]
+  _QWORD v68[2]; // [xsp+20h] [xbp-C0h] BYREF
+  void *v69; // [xsp+30h] [xbp-B0h]
+  _QWORD v70[2]; // [xsp+38h] [xbp-A8h] BYREF
+  void *v71; // [xsp+48h] [xbp-98h]
+  __int64 v72; // [xsp+50h] [xbp-90h] BYREF
+  unsigned __int64 v73; // [xsp+58h] [xbp-88h]
+  char *v74; // [xsp+60h] [xbp-80h]
+  char s2; // [xsp+68h] [xbp-78h] BYREF
+  char v76; // [xsp+69h] [xbp-77h]
+  char v77[8]; // [xsp+70h] [xbp-70h] BYREF
+  __int64 v78; // [xsp+78h] [xbp-68h]
+
+  v78 = *(_QWORD *)(_ReadStatusReg(TPIDR_EL0) + 40);
+  v6 = *a1;
+  v7 = sub_5E940();
+  strcpy(v77, "fwq");
+  v77[1] = 118;
+  --v77[2];
+  v8 = strlen(v77);
+  v9 = v8;
+  if ( v8 > 0x16 )
+  {
+    v11 = (v8 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v10 = (char *)operator new(v11);
+    v70[1] = v9;
+    v71 = v10;
+    v70[0] = v11 | 1;
+  }
+  else
+  {
+    LOBYTE(v70[0]) = 2 * v8;
+    v10 = (char *)v70 + 1;
+  }
+  memcpy(v10, v77, v9);
+  v10[v9] = 0;
+  (*(void (__fastcall **)(__int64 *__return_ptr, __int64, _QWORD *))(*(_QWORD *)v7 + 24LL))(&v72, v7, v70);
+  v76 = 0;
+  s2 = 49;
+  v12 = strlen(&s2);
+  v13 = v72;
+  v14 = v74;
+  v15 = (unsigned __int64)(unsigned __int8)v72 >> 1;
+  if ( (v72 & 1) != 0 )
+  {
+    v15 = v73;
+    v16 = v74;
+  }
+  else
+  {
+    v16 = (char *)&v72 + 1;
+  }
+  if ( v15 <= v12 )
+    v17 = v15;
+  else
+    v17 = v12;
+  if ( v15 < v12 )
+    v18 = -1;
+  else
+    v18 = v15 > v12;
+  v19 = memcmp(v16, &s2, v17);
+  if ( v19 )
+    v18 = v19;
+  if ( (v13 & 1) == 0 )
+  {
+    if ( (v70[0] & 1) == 0 )
+      goto LABEL_17;
+LABEL_21:
+    operator delete(v71);
+    if ( v18 )
+      goto LABEL_18;
+    goto LABEL_22;
+  }
+  operator delete(v14);
+  if ( (v70[0] & 1) != 0 )
+    goto LABEL_21;
+LABEL_17:
+  if ( v18 )
+  {
+LABEL_18:
+    strcpy(v77, "fv");
+    v20 = strlen(v77);
+    v21 = v20;
+    if ( v20 > 0x16 )
+    {
+      v26 = (v20 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+      v22 = (char *)operator new(v26);
+      v68[1] = v21;
+      v69 = v22;
+      v68[0] = v26 | 1;
+    }
+    else
+    {
+      LOBYTE(v68[0]) = 2 * v20;
+      v22 = (char *)v68 + 1;
+    }
+    memcpy(v22, v77, v21);
+    v22[v21] = 0;
+    (*(void (__fastcall **)(__int64 *__return_ptr, __int64, _QWORD *))(*(_QWORD *)v7 + 24LL))(&v72, v7, v68);
+    v76 = 0;
+    s2 = 49;
+    v27 = strlen(&s2);
+    v28 = v72;
+    v29 = v74;
+    v30 = (unsigned __int64)(unsigned __int8)v72 >> 1;
+    if ( (v72 & 1) != 0 )
+    {
+      v30 = v73;
+      v31 = v74;
+    }
+    else
+    {
+      v31 = (char *)&v72 + 1;
+    }
+    if ( v30 <= v27 )
+      v32 = v30;
+    else
+      v32 = v27;
+    if ( v30 < v27 )
+      v33 = -1;
+    else
+      v33 = v30 > v27;
+    v34 = memcmp(v31, &s2, v32);
+    if ( v34 )
+      v35 = v34;
+    else
+      v35 = v33;
+    v36 = v35 == 0;
+    v37 = a3 ^ 1;
+    if ( (v28 & 1) != 0 )
+      operator delete(v29);
+    if ( (v68[0] & 1) != 0 )
+      operator delete(v69);
+    v38 = *(unsigned __int16 *)(v6 + 2 * a2);
+    v77[0] = 112;
+    v77[1] = 0x80;
+    v77[2] = 0;
+    v38 >>= 8;
+    v39 = v38 - 20;
+    v40 = v38 + 109;
+    if ( ((v36 | v37) & 1) != 0 )
+      v41 = v39;
+    else
+      v41 = v40;
+    v77[0] = 102;
+    if ( (v41 & 4) != 0 )
+      v42 = 123;
+    else
+      v42 = 43;
+    v77[1] -= 10;
+    v43 = strlen(v77);
+    v44 = v43;
+    if ( v43 >= 0x17 )
+    {
+      v46 = (v43 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+      v45 = (char *)operator new(v46);
+      v66[1] = v44;
+      v67 = v45;
+      v66[0] = v46 | 1;
+    }
+    else
+    {
+      LOBYTE(v66[0]) = 2 * v43;
+      v45 = (char *)v66 + 1;
+    }
+    memcpy(v45, v77, v44);
+    v45[v44] = 0;
+    (*(void (__fastcall **)(__int64 *__return_ptr, __int64, _QWORD *))(*(_QWORD *)v7 + 24LL))(&v72, v7, v66);
+    v76 = 0;
+    s2 = 49;
+    v47 = strlen(&s2);
+    v48 = v72;
+    v49 = v74;
+    v50 = (unsigned __int64)(unsigned __int8)v72 >> 1;
+    if ( (v72 & 1) != 0 )
+    {
+      v50 = v73;
+      v51 = v74;
+    }
+    else
+    {
+      v51 = (char *)&v72 + 1;
+    }
+    if ( v50 <= v47 )
+      v52 = v50;
+    else
+      v52 = v47;
+    if ( v50 < v47 )
+      v53 = -1;
+    else
+      v53 = v50 > v47;
+    v54 = memcmp(v51, &s2, v52);
+    if ( v54 )
+      v55 = v54;
+    else
+      v55 = v53;
+    v56 = v55 == 0;
+    if ( (v48 & 1) != 0 )
+      operator delete(v49);
+    v24 = v42 ^ v41;
+    v57 = v56 | v37;
+    if ( (v66[0] & 1) != 0 )
+      operator delete(v67);
+    v58 = *(_WORD *)(v6 + 2 * a2);
+    if ( (v57 & 1) != 0 )
+    {
+      LOBYTE(v58) = *(_WORD *)(v6 + 2 * a2);
+      v59 = -20;
+    }
+    else
+    {
+      v59 = 109;
+    }
+    v60 = v59 + v58;
+    if ( (v60 & 4) != 0 )
+      v61 = 123;
+    else
+      v61 = 43;
+    goto LABEL_77;
+  }
+LABEL_22:
+  v23 = *(unsigned __int16 *)(v6 + 2 * a2);
+  if ( (a3 & 1) != 0 )
+  {
+    v24 = j_interpreter_wrap_int64_t();
+    v25 = j_interpreter_wrap_int64_t();
+  }
+  else
+  {
+    v62 = *((unsigned __int8 *)a1 + 8);
+    v61 = -73;
+    v63 = (v23 >> 8) - v62;
+    if ( (v63 & 0x40) != 0 )
+      v64 = -73;
+    else
+      v64 = -78;
+    v60 = v23 - v62;
+    v24 = v64 ^ v63;
+    if ( (v60 & 0x40) != 0 )
+    {
+LABEL_77:
+      v25 = v60 ^ v61;
+      return (*((unsigned __int8 *)a1 + 8) | (*((unsigned __int8 *)a1 + 8) << 8)) ^ (v25 | (unsigned int)(v24 << 8));
+    }
+    v25 = v60 ^ 0xB2;
+  }
+  return (*((unsigned __int8 *)a1 + 8) | (*((unsigned __int8 *)a1 + 8) << 8)) ^ (v25 | (unsigned int)(v24 << 8));
+}
+
+DISASM:
+0x8AD60: SUB             SP, SP, #0xE0
+0x8AD64: STP             X28, X27, [SP,#0xE0+var_60]
+0x8AD68: STP             X26, X25, [SP,#0xE0+var_50]
+0x8AD6C: STP             X24, X23, [SP,#0xE0+var_40]
+0x8AD70: STP             X22, X21, [SP,#0xE0+var_30]
+0x8AD74: STP             X20, X19, [SP,#0xE0+var_20]
+0x8AD78: STP             X29, X30, [SP,#0xE0+var_10]
+0x8AD7C: MRS             X26, TPIDR_EL0
+0x8AD80: LDR             X8, [X26,#0x28]
+0x8AD84: MOV             W22, W2
+0x8AD88: MOV             X19, X0
+0x8AD8C: MOV             X20, X1
+0x8AD90: STR             X8, [SP,#0xE0+var_68]
+0x8AD94: LDR             X27, [X0]
+0x8AD98: BL              sub_5E940
+0x8AD9C: MOV             W8, #0x67 ; 'g'
+0x8ADA0: STRB            W8, [SP,#0xE0+var_70]
+0x8ADA4: MOV             W8, #0x77 ; 'w'
+0x8ADA8: STRB            W8, [SP,#0xE0+var_70+1]
+0x8ADAC: MOV             W8, #0x71 ; 'q'
+0x8ADB0: STRB            W8, [SP,#0xE0+var_70+2]
+0x8ADB4: STRB            WZR, [SP,#0xE0+var_70+3]
+0x8ADB8: LDRB            W8, [SP,#0xE0+var_70]
+0x8ADBC: MOV             X21, X0
+0x8ADC0: ADD             X0, SP, #0xE0+var_70; char *
+0x8ADC4: SUB             W8, W8, #1
+0x8ADC8: STRB            W8, [SP,#0xE0+var_70]
+0x8ADCC: LDRB            W8, [SP,#0xE0+var_70+1]
+0x8ADD0: SUB             W8, W8, #1
+0x8ADD4: STRB            W8, [SP,#0xE0+var_70+1]
+0x8ADD8: LDRB            W8, [SP,#0xE0+var_70+2]
+0x8ADDC: SUB             W8, W8, #1
+0x8ADE0: STRB            W8, [SP,#0xE0+var_70+2]
+0x8ADE4: BL              strlen
+0x8ADE8: MOV             X23, X0
+0x8ADEC: CMP             X0, #0x16
+0x8ADF0: B.HI            loc_8AE08
+0x8ADF4: LSL             W8, W23, #1
+0x8ADF8: ADD             X9, SP, #0xE0+var_A8
+0x8ADFC: STRB            W8, [SP,#0xE0+var_A8]
+0x8AE00: ORR             X24, X9, #1
+0x8AE04: B               loc_8AE28
+0x8AE08: ADD             X8, X23, #0x10
+0x8AE0C: AND             X25, X8, #0xFFFFFFFFFFFFFFF0
+0x8AE10: MOV             X0, X25; unsigned __int64
+0x8AE14: BL              j__Znwm; operator new(ulong)
+0x8AE18: MOV             X24, X0
+0x8AE1C: ORR             X8, X25, #1
+0x8AE20: STP             X23, X0, [SP,#0xE0+var_A0]
+0x8AE24: STR             X8, [SP,#0xE0+var_A8]
+0x8AE28: ADD             X1, SP, #0xE0+var_70; void *
+0x8AE2C: MOV             X0, X24; void *
+0x8AE30: MOV             X2, X23; size_t
+0x8AE34: BL              memcpy
+0x8AE38: STRB            WZR, [X24,X23]
+0x8AE3C: LDR             X8, [X21]
+0x8AE40: ADD             X1, SP, #0xE0+var_A8
+0x8AE44: MOV             X0, X21
+0x8AE48: ADD             X24, SP, #0xE0+var_90
+0x8AE4C: LDR             X9, [X8,#0x18]
+0x8AE50: ADD             X8, SP, #0xE0+var_90
+0x8AE54: BLR             X9
+0x8AE58: MOV             W8, #0x37 ; '7'
+0x8AE5C: STRB            W8, [SP,#0xE0+s2]
+0x8AE60: STRB            WZR, [SP,#0xE0+var_77]
+0x8AE64: LDRB            W8, [SP,#0xE0+s2]
+0x8AE68: ADD             X0, SP, #0xE0+s2; char *
+0x8AE6C: SUB             W8, W8, #6
+0x8AE70: STRB            W8, [SP,#0xE0+s2]
+0x8AE74: BL              strlen
+0x8AE78: LDRB            W25, [SP,#0xE0+var_90]
+0x8AE7C: LDP             X8, X23, [SP,#0xE0+var_88]
+0x8AE80: ORR             X9, X24, #1
+0x8AE84: ADD             X1, SP, #0xE0+s2; s2
+0x8AE88: LSR             X10, X25, #1
+0x8AE8C: TST             W25, #1
+0x8AE90: CSEL            X10, X10, X8, EQ
+0x8AE94: CSEL            X8, X9, X23, EQ
+0x8AE98: CMP             X10, X0
+0x8AE9C: CSET            W9, HI
+0x8AEA0: CSEL            X2, X0, X10, HI; n
+0x8AEA4: MOV             X0, X8; s1
+0x8AEA8: CSINV           W24, W9, WZR, CS
+0x8AEAC: BL              memcmp
+0x8AEB0: CMP             W0, #0
+0x8AEB4: CSEL            W24, W24, W0, EQ
+0x8AEB8: TBNZ            W25, #0, loc_8AF1C
+0x8AEBC: LDRB            W8, [SP,#0xE0+var_A8]
+0x8AEC0: TBNZ            W8, #0, loc_8AF2C
+0x8AEC4: CBZ             W24, loc_8AF38
+0x8AEC8: MOV             W8, #0x70 ; 'p'
+0x8AECC: MOV             W9, #0x80
+0x8AED0: STRB            W8, [SP,#0xE0+var_70]
+0x8AED4: STRB            W9, [SP,#0xE0+var_70+1]
+0x8AED8: STRB            WZR, [SP,#0xE0+var_70+2]
+0x8AEDC: LDRB            W8, [SP,#0xE0+var_70]
+0x8AEE0: ADD             X0, SP, #0xE0+var_70; char *
+0x8AEE4: SUB             W8, W8, #0xA
+0x8AEE8: STRB            W8, [SP,#0xE0+var_70]
+0x8AEEC: LDRB            W8, [SP,#0xE0+var_70+1]
+0x8AEF0: SUB             W8, W8, #0xA
+0x8AEF4: STRB            W8, [SP,#0xE0+var_70+1]
+0x8AEF8: BL              strlen
+0x8AEFC: MOV             X23, X0
+0x8AF00: CMP             X0, #0x16
+0x8AF04: B.HI            loc_8AF8C
+0x8AF08: LSL             W8, W23, #1
+0x8AF0C: ADD             X9, SP, #0xE0+var_C0
+0x8AF10: STRB            W8, [SP,#0xE0+var_C0]
+0x8AF14: ORR             X24, X9, #1
+0x8AF18: B               loc_8AFAC
+0x8AF1C: MOV             X0, X23; void *
+0x8AF20: BL              j__ZdlPv; operator delete(void *)
+0x8AF24: LDRB            W8, [SP,#0xE0+var_A8]
+0x8AF28: TBZ             W8, #0, loc_8AEC4
+0x8AF2C: LDR             X0, [SP,#0xE0+var_98]; void *
+0x8AF30: BL              j__ZdlPv; operator delete(void *)
+0x8AF34: CBNZ            W24, loc_8AEC8
+0x8AF38: LDRH            W8, [X27,X20,LSL#1]
+0x8AF3C: TBZ             W22, #0, loc_8B1F4
+0x8AF40: ADRP            X22, #dword_14ACE4@PAGE
+0x8AF44: ADRP            X23, #qword_187E08@PAGE
+0x8AF48: ADD             X22, X22, #dword_14ACE4@PAGEOFF
+0x8AF4C: ADD             X23, X23, #qword_187E08@PAGEOFF
+0x8AF50: LSR             W4, W8, #8
+0x8AF54: MOV             W1, #0xBFC
+0x8AF58: MOV             X0, X22
+0x8AF5C: MOV             X2, X23
+0x8AF60: MOV             X3, X19
+0x8AF64: BL              j_interpreter_wrap_int64_t
+0x8AF68: LSL             X8, X20, #1
+0x8AF6C: LDRB            W4, [X27,X8]
+0x8AF70: MOV             X21, X0
+0x8AF74: MOV             W1, #0xBFC
+0x8AF78: MOV             X0, X22
+0x8AF7C: MOV             X2, X23
+0x8AF80: MOV             X3, X19
+0x8AF84: BL              j_interpreter_wrap_int64_t
+0x8AF88: B               loc_8B228
+0x8AF8C: ADD             X8, X23, #0x10
+0x8AF90: AND             X25, X8, #0xFFFFFFFFFFFFFFF0
+0x8AF94: MOV             X0, X25; unsigned __int64
+0x8AF98: BL              j__Znwm; operator new(ulong)
+0x8AF9C: MOV             X24, X0
+0x8AFA0: ORR             X8, X25, #1
+0x8AFA4: STP             X23, X0, [SP,#0xE0+var_B8]
+0x8AFA8: STR             X8, [SP,#0xE0+var_C0]
+0x8AFAC: ADD             X1, SP, #0xE0+var_70; void *
+0x8AFB0: MOV             X0, X24; void *
+0x8AFB4: MOV             X2, X23; size_t
+0x8AFB8: BL              memcpy
+0x8AFBC: STRB            WZR, [X24,X23]
+0x8AFC0: LDR             X8, [X21]
+0x8AFC4: ADD             X1, SP, #0xE0+var_C0
+0x8AFC8: MOV             X0, X21
+0x8AFCC: ADD             X24, SP, #0xE0+var_90
+0x8AFD0: LDR             X9, [X8,#0x18]
+0x8AFD4: ADD             X8, SP, #0xE0+var_90
+0x8AFD8: BLR             X9
+0x8AFDC: MOV             W8, #0x3B ; ';'
+0x8AFE0: STRB            W8, [SP,#0xE0+s2]
+0x8AFE4: STRB            WZR, [SP,#0xE0+var_77]
+0x8AFE8: LDRB            W8, [SP,#0xE0+s2]
+0x8AFEC: ADD             X0, SP, #0xE0+s2; char *
+0x8AFF0: SUB             W8, W8, #0xA
+0x8AFF4: STRB            W8, [SP,#0xE0+s2]
+0x8AFF8: BL              strlen
+0x8AFFC: LDRB            W28, [SP,#0xE0+var_90]
+0x8B000: LDP             X8, X23, [SP,#0xE0+var_88]
+0x8B004: ORR             X9, X24, #1
+0x8B008: ADD             X1, SP, #0xE0+s2; s2
+0x8B00C: LSR             X10, X28, #1
+0x8B010: TST             W28, #1
+0x8B014: CSEL            X10, X10, X8, EQ
+0x8B018: CSEL            X8, X9, X23, EQ
+0x8B01C: CMP             X10, X0
+0x8B020: CSET            W9, HI
+0x8B024: CSEL            X2, X0, X10, HI; n
+0x8B028: MOV             X0, X8; s1
+0x8B02C: CSINV           W24, W9, WZR, CS
+0x8B030: BL              memcmp
+0x8B034: CMP             W0, #0
+0x8B038: CSEL            W8, W24, W0, EQ
+0x8B03C: CMP             W8, #0
+0x8B040: CSET            W24, EQ
+0x8B044: EOR             W25, W22, #1
+0x8B048: TBZ             W28, #0, loc_8B054
+0x8B04C: MOV             X0, X23; void *
+0x8B050: BL              j__ZdlPv; operator delete(void *)
+0x8B054: LDRB            W8, [SP,#0xE0+var_C0]
+0x8B058: ORR             W22, W24, W25
+0x8B05C: TBZ             W8, #0, loc_8B068
+0x8B060: LDR             X0, [SP,#0xE0+var_B0]; void *
+0x8B064: BL              j__ZdlPv; operator delete(void *)
+0x8B068: LDRH            W8, [X27,X20,LSL#1]
+0x8B06C: MOV             W9, #0x70 ; 'p'
+0x8B070: MOV             W10, #0x80
+0x8B074: STRB            W9, [SP,#0xE0+var_70]
+0x8B078: STRB            W10, [SP,#0xE0+var_70+1]
+0x8B07C: STRB            WZR, [SP,#0xE0+var_70+2]
+0x8B080: LDRB            W9, [SP,#0xE0+var_70]
+0x8B084: LSR             W8, W8, #8
+0x8B088: TST             W22, #1
+0x8B08C: SUB             W10, W8, #0x14
+0x8B090: ADD             W8, W8, #0x6D ; 'm'
+0x8B094: CSEL            W28, W10, W8, NE
+0x8B098: SUB             W8, W9, #0xA
+0x8B09C: STRB            W8, [SP,#0xE0+var_70]
+0x8B0A0: LDRB            W8, [SP,#0xE0+var_70+1]
+0x8B0A4: TST             W28, #4
+0x8B0A8: MOV             W9, #0x7B ; '{'
+0x8B0AC: MOV             W10, #0x2B ; '+'
+0x8B0B0: SUB             W8, W8, #0xA
+0x8B0B4: ADD             X0, SP, #0xE0+var_70; char *
+0x8B0B8: CSEL            W29, W10, W9, EQ
+0x8B0BC: STRB            W8, [SP,#0xE0+var_70+1]
+0x8B0C0: BL              strlen
+0x8B0C4: MOV             X22, X0
+0x8B0C8: CMP             X0, #0x17
+0x8B0CC: B.CS            loc_8B0E4
+0x8B0D0: LSL             W8, W22, #1
+0x8B0D4: ADD             X9, SP, #0xE0+var_D8
+0x8B0D8: STRB            W8, [SP,#0xE0+var_D8]
+0x8B0DC: ORR             X23, X9, #1
+0x8B0E0: B               loc_8B104
+0x8B0E4: ADD             X8, X22, #0x10
+0x8B0E8: AND             X24, X8, #0xFFFFFFFFFFFFFFF0
+0x8B0EC: MOV             X0, X24; unsigned __int64
+0x8B0F0: BL              j__Znwm; operator new(ulong)
+0x8B0F4: MOV             X23, X0
+0x8B0F8: ORR             X8, X24, #1
+0x8B0FC: STP             X22, X0, [SP,#0xE0+var_D0]
+0x8B100: STR             X8, [SP,#0xE0+var_D8]
+0x8B104: ADD             X1, SP, #0xE0+var_70; void *
+0x8B108: MOV             X0, X23; void *
+0x8B10C: MOV             X2, X22; size_t
+0x8B110: BL              memcpy
+0x8B114: STRB            WZR, [X23,X22]
+0x8B118: LDR             X8, [X21]
+0x8B11C: ADD             X1, SP, #0xE0+var_D8
+0x8B120: MOV             X0, X21
+0x8B124: ADD             X22, SP, #0xE0+var_90
+0x8B128: LDR             X9, [X8,#0x18]
+0x8B12C: ADD             X8, SP, #0xE0+var_90
+0x8B130: BLR             X9
+0x8B134: MOV             W8, #0x39 ; '9'
+0x8B138: STRB            W8, [SP,#0xE0+s2]
+0x8B13C: STRB            WZR, [SP,#0xE0+var_77]
+0x8B140: LDRB            W8, [SP,#0xE0+s2]
+0x8B144: ADD             X0, SP, #0xE0+s2; char *
+0x8B148: SUB             W8, W8, #8
+0x8B14C: STRB            W8, [SP,#0xE0+s2]
+0x8B150: BL              strlen
+0x8B154: LDRB            W23, [SP,#0xE0+var_90]
+0x8B158: LDP             X8, X21, [SP,#0xE0+var_88]
+0x8B15C: ORR             X9, X22, #1
+0x8B160: ADD             X1, SP, #0xE0+s2; s2
+0x8B164: LSR             X10, X23, #1
+0x8B168: TST             W23, #1
+0x8B16C: CSEL            X10, X10, X8, EQ
+0x8B170: CSEL            X8, X9, X21, EQ
+0x8B174: CMP             X10, X0
+0x8B178: CSET            W9, HI
+0x8B17C: CSEL            X2, X0, X10, HI; n
+0x8B180: MOV             X0, X8; s1
+0x8B184: CSINV           W22, W9, WZR, CS
+0x8B188: BL              memcmp
+0x8B18C: CMP             W0, #0
+0x8B190: CSEL            W8, W22, W0, EQ
+0x8B194: CMP             W8, #0
+0x8B198: CSET            W22, EQ
+0x8B19C: TBZ             W23, #0, loc_8B1A8
+0x8B1A0: MOV             X0, X21; void *
+0x8B1A4: BL              j__ZdlPv; operator delete(void *)
+0x8B1A8: LDRB            W8, [SP,#0xE0+var_D8]
+0x8B1AC: EOR             W21, W29, W28
+0x8B1B0: ORR             W22, W22, W25
+0x8B1B4: TBZ             W8, #0, loc_8B1C0
+0x8B1B8: LDR             X0, [SP,#0xE0+var_C8]; void *
+0x8B1BC: BL              j__ZdlPv; operator delete(void *)
+0x8B1C0: LDRH            W8, [X27,X20,LSL#1]
+0x8B1C4: TST             W22, #1
+0x8B1C8: MOV             W9, #0x6D ; 'm'
+0x8B1CC: MOV             W10, #0xFFFFFFEC
+0x8B1D0: AND             W11, W8, #0xFF
+0x8B1D4: CSEL            W8, W11, W8, NE
+0x8B1D8: CSEL            W9, W10, W9, NE
+0x8B1DC: ADD             W8, W9, W8
+0x8B1E0: TBNZ            W8, #2, loc_8B1EC
+0x8B1E4: MOV             W9, #0x2B ; '+'
+0x8B1E8: B               loc_8B224
+0x8B1EC: MOV             W9, #0x7B ; '{'
+0x8B1F0: B               loc_8B224
+0x8B1F4: LDRB            W11, [X19,#8]
+0x8B1F8: LSR             W12, W8, #8
+0x8B1FC: MOV             W9, #0xFFFFFFB7
+0x8B200: MOV             W10, #0xFFFFFFB2
+0x8B204: SUB             W12, W12, W11
+0x8B208: TST             W12, #0x40
+0x8B20C: CSEL            W13, W10, W9, EQ
+0x8B210: SUB             W8, W8, W11
+0x8B214: EOR             W21, W13, W12
+0x8B218: TBNZ            W8, #6, loc_8B224
+0x8B21C: EOR             W0, W8, W10
+0x8B220: B               loc_8B228
+0x8B224: EOR             W0, W8, W9
+0x8B228: LDRB            W8, [X19,#8]
+0x8B22C: LDR             X9, [X26,#0x28]
+0x8B230: LDR             X10, [SP,#0xE0+var_68]
+0x8B234: CMP             X9, X10
+0x8B238: B.NE            loc_8B268
+0x8B23C: BFI             W0, W21, #8, #0x18
+0x8B240: LDP             X29, X30, [SP,#0xE0+var_10]
+0x8B244: LDP             X20, X19, [SP,#0xE0+var_20]
+0x8B248: LDP             X22, X21, [SP,#0xE0+var_30]
+0x8B24C: LDP             X24, X23, [SP,#0xE0+var_40]
+0x8B250: LDP             X26, X25, [SP,#0xE0+var_50]
+0x8B254: LDP             X28, X27, [SP,#0xE0+var_60]
+0x8B258: BFI             W8, W8, #8, #8
+0x8B25C: EOR             W0, W8, W0
+0x8B260: ADD             SP, SP, #0xE0
+0x8B264: RET
+0x8B268: BL              __stack_chk_fail
+
+==== 0x84368 owner=0x84368-0x8439C ====
+PSEUDO:
+__int64 __fastcall sub_84368(__int64 result)
+{
+  __int64 v1; // x19
+
+  v1 = result;
+  if ( *(_BYTE *)(result + 16) && *(_QWORD *)(result + 8) )
+    result = (*(__int64 (__fastcall **)(_QWORD))(**(_QWORD **)result + 1464LL))(*(_QWORD *)(*(_QWORD *)result + 8LL));
+  *(_BYTE *)(v1 + 16) = 0;
+  return result;
+}
+
+DISASM:
+0x84368: STP             X19, X30, [SP,#var_10]!
+0x8436C: LDRB            W8, [X0,#0x10]
+0x84370: MOV             X19, X0
+0x84374: CBZ             W8, loc_84390
+0x84378: LDR             X1, [X19,#8]
+0x8437C: CBZ             X1, loc_84390
+0x84380: LDR             X8, [X19]
+0x84384: LDP             X9, X0, [X8]
+0x84388: LDR             X8, [X9,#0x5B8]
+0x8438C: BLR             X8
+0x84390: STRB            WZR, [X19,#0x10]
+0x84394: LDP             X19, X30, [SP+0x10+var_10],#0x10
+0x84398: RET
+
+==== 0x842F4 owner=0x842F4-0x84368 ====
+PSEUDO:
+__int64 __fastcall sub_842F4(__int64 *a1, _DWORD *a2, unsigned int a3)
+{
+  __int64 result; // x0
+
+  result = sub_8AD60(a1, 2, 0);
+  switch ( (unsigned __int16)a3 >> 12 )
+  {
+    case 1:
+      goto LABEL_6;
+    case 2:
+      goto LABEL_5;
+    case 3:
+      goto LABEL_4;
+    case 4:
+      goto LABEL_3;
+    case 5:
+      a2[4] = (a3 >> 8) & 0xF;
+LABEL_3:
+      a2[3] = (unsigned __int16)result >> 12;
+LABEL_4:
+      a2[2] = ((unsigned int)result >> 8) & 0xF;
+LABEL_5:
+      a2[1] = (unsigned __int8)result >> 4;
+LABEL_6:
+      *a2 = result & 0xF;
+      break;
+    default:
+      return result;
+  }
+  return result;
+}
+
+DISASM:
+0x842F4: STR             X20, [SP,#var_20]!
+0x842F8: STP             X19, X30, [SP,#0x20+var_10]
+0x842FC: MOV             W20, W2
+0x84300: MOV             X19, X1
+0x84304: MOV             W1, #2
+0x84308: MOV             W2, WZR
+0x8430C: BL              sub_8AD60
+0x84310: UBFX            W8, W20, #0xC, #4
+0x84314: SUB             W8, W8, #1; switch 5 cases
+0x84318: CMP             W8, #4
+0x8431C: B.HI            def_84330; jumptable 0000000000084330 default case
+0x84320: ADRL            X9, jpt_84330
+0x84328: LDRSW           X8, [X9,X8,LSL#2]
+0x8432C: ADD             X8, X8, X9
+0x84330: BR              X8; switch jump
+0x84334: UBFX            W8, W20, #8, #4; jumptable 0000000000084330 case 5
+0x84338: STR             W8, [X19,#0x10]
+0x8433C: UBFX            W8, W0, #0xC, #4; jumptable 0000000000084330 case 4
+0x84340: STR             W8, [X19,#0xC]
+0x84344: UBFX            W8, W0, #8, #4; jumptable 0000000000084330 case 3
+0x84348: STR             W8, [X19,#8]
+0x8434C: UBFX            W8, W0, #4, #4; jumptable 0000000000084330 case 2
+0x84350: STR             W8, [X19,#4]
+0x84354: AND             W8, W0, #0xF; jumptable 0000000000084330 case 1
+0x84358: STR             W8, [X19]
+0x8435C: LDP             X19, X30, [SP,#0x20+var_10]; jumptable 0000000000084330 default case
+0x84360: LDR             X20, [SP+0x20+var_20],#0x20
+0x84364: RET
+
+==== RAW 0x8B000..0x8B400 ====
+0x8B000: LDP             X8, X23, [SP,#0xE0+var_88]
+0x8B004: ORR             X9, X24, #1
+0x8B008: ADD             X1, SP, #0xE0+s2; s2
+0x8B00C: LSR             X10, X28, #1
+0x8B010: TST             W28, #1
+0x8B014: CSEL            X10, X10, X8, EQ
+0x8B018: CSEL            X8, X9, X23, EQ
+0x8B01C: CMP             X10, X0
+0x8B020: CSET            W9, HI
+0x8B024: CSEL            X2, X0, X10, HI; n
+0x8B028: MOV             X0, X8; s1
+0x8B02C: CSINV           W24, W9, WZR, CS
+0x8B030: BL              memcmp
+0x8B034: CMP             W0, #0
+0x8B038: CSEL            W8, W24, W0, EQ
+0x8B03C: CMP             W8, #0
+0x8B040: CSET            W24, EQ
+0x8B044: EOR             W25, W22, #1
+0x8B048: TBZ             W28, #0, loc_8B054
+0x8B04C: MOV             X0, X23; void *
+0x8B050: BL              j__ZdlPv; operator delete(void *)
+0x8B054: LDRB            W8, [SP,#0xE0+var_C0]
+0x8B058: ORR             W22, W24, W25
+0x8B05C: TBZ             W8, #0, loc_8B068
+0x8B060: LDR             X0, [SP,#0xE0+var_B0]; void *
+0x8B064: BL              j__ZdlPv; operator delete(void *)
+0x8B068: LDRH            W8, [X27,X20,LSL#1]
+0x8B06C: MOV             W9, #0x70 ; 'p'
+0x8B070: MOV             W10, #0x80
+0x8B074: STRB            W9, [SP,#0xE0+var_70]
+0x8B078: STRB            W10, [SP,#0xE0+var_70+1]
+0x8B07C: STRB            WZR, [SP,#0xE0+var_70+2]
+0x8B080: LDRB            W9, [SP,#0xE0+var_70]
+0x8B084: LSR             W8, W8, #8
+0x8B088: TST             W22, #1
+0x8B08C: SUB             W10, W8, #0x14
+0x8B090: ADD             W8, W8, #0x6D ; 'm'
+0x8B094: CSEL            W28, W10, W8, NE
+0x8B098: SUB             W8, W9, #0xA
+0x8B09C: STRB            W8, [SP,#0xE0+var_70]
+0x8B0A0: LDRB            W8, [SP,#0xE0+var_70+1]
+0x8B0A4: TST             W28, #4
+0x8B0A8: MOV             W9, #0x7B ; '{'
+0x8B0AC: MOV             W10, #0x2B ; '+'
+0x8B0B0: SUB             W8, W8, #0xA
+0x8B0B4: ADD             X0, SP, #0xE0+var_70; char *
+0x8B0B8: CSEL            W29, W10, W9, EQ
+0x8B0BC: STRB            W8, [SP,#0xE0+var_70+1]
+0x8B0C0: BL              strlen
+0x8B0C4: MOV             X22, X0
+0x8B0C8: CMP             X0, #0x17
+0x8B0CC: B.CS            loc_8B0E4
+0x8B0D0: LSL             W8, W22, #1
+0x8B0D4: ADD             X9, SP, #0xE0+var_D8
+0x8B0D8: STRB            W8, [SP,#0xE0+var_D8]
+0x8B0DC: ORR             X23, X9, #1
+0x8B0E0: B               loc_8B104
+0x8B0E4: ADD             X8, X22, #0x10
+0x8B0E8: AND             X24, X8, #0xFFFFFFFFFFFFFFF0
+0x8B0EC: MOV             X0, X24; unsigned __int64
+0x8B0F0: BL              j__Znwm; operator new(ulong)
+0x8B0F4: MOV             X23, X0
+0x8B0F8: ORR             X8, X24, #1
+0x8B0FC: STP             X22, X0, [SP,#0xE0+var_D0]
+0x8B100: STR             X8, [SP,#0xE0+var_D8]
+0x8B104: ADD             X1, SP, #0xE0+var_70; void *
+0x8B108: MOV             X0, X23; void *
+0x8B10C: MOV             X2, X22; size_t
+0x8B110: BL              memcpy
+0x8B114: STRB            WZR, [X23,X22]
+0x8B118: LDR             X8, [X21]
+0x8B11C: ADD             X1, SP, #0xE0+var_D8
+0x8B120: MOV             X0, X21
+0x8B124: ADD             X22, SP, #0xE0+var_90
+0x8B128: LDR             X9, [X8,#0x18]
+0x8B12C: ADD             X8, SP, #0xE0+var_90
+0x8B130: BLR             X9
+0x8B134: MOV             W8, #0x39 ; '9'
+0x8B138: STRB            W8, [SP,#0xE0+s2]
+0x8B13C: STRB            WZR, [SP,#0xE0+var_77]
+0x8B140: LDRB            W8, [SP,#0xE0+s2]
+0x8B144: ADD             X0, SP, #0xE0+s2; char *
+0x8B148: SUB             W8, W8, #8
+0x8B14C: STRB            W8, [SP,#0xE0+s2]
+0x8B150: BL              strlen
+0x8B154: LDRB            W23, [SP,#0xE0+var_90]
+0x8B158: LDP             X8, X21, [SP,#0xE0+var_88]
+0x8B15C: ORR             X9, X22, #1
+0x8B160: ADD             X1, SP, #0xE0+s2; s2
+0x8B164: LSR             X10, X23, #1
+0x8B168: TST             W23, #1
+0x8B16C: CSEL            X10, X10, X8, EQ
+0x8B170: CSEL            X8, X9, X21, EQ
+0x8B174: CMP             X10, X0
+0x8B178: CSET            W9, HI
+0x8B17C: CSEL            X2, X0, X10, HI; n
+0x8B180: MOV             X0, X8; s1
+0x8B184: CSINV           W22, W9, WZR, CS
+0x8B188: BL              memcmp
+0x8B18C: CMP             W0, #0
+0x8B190: CSEL            W8, W22, W0, EQ
+0x8B194: CMP             W8, #0
+0x8B198: CSET            W22, EQ
+0x8B19C: TBZ             W23, #0, loc_8B1A8
+0x8B1A0: MOV             X0, X21; void *
+0x8B1A4: BL              j__ZdlPv; operator delete(void *)
+0x8B1A8: LDRB            W8, [SP,#0xE0+var_D8]
+0x8B1AC: EOR             W21, W29, W28
+0x8B1B0: ORR             W22, W22, W25
+0x8B1B4: TBZ             W8, #0, loc_8B1C0
+0x8B1B8: LDR             X0, [SP,#0xE0+var_C8]; void *
+0x8B1BC: BL              j__ZdlPv; operator delete(void *)
+0x8B1C0: LDRH            W8, [X27,X20,LSL#1]
+0x8B1C4: TST             W22, #1
+0x8B1C8: MOV             W9, #0x6D ; 'm'
+0x8B1CC: MOV             W10, #0xFFFFFFEC
+0x8B1D0: AND             W11, W8, #0xFF
+0x8B1D4: CSEL            W8, W11, W8, NE
+0x8B1D8: CSEL            W9, W10, W9, NE
+0x8B1DC: ADD             W8, W9, W8
+0x8B1E0: TBNZ            W8, #2, loc_8B1EC
+0x8B1E4: MOV             W9, #0x2B ; '+'
+0x8B1E8: B               loc_8B224
+0x8B1EC: MOV             W9, #0x7B ; '{'
+0x8B1F0: B               loc_8B224
+0x8B1F4: LDRB            W11, [X19,#8]
+0x8B1F8: LSR             W12, W8, #8
+0x8B1FC: MOV             W9, #0xFFFFFFB7
+0x8B200: MOV             W10, #0xFFFFFFB2
+0x8B204: SUB             W12, W12, W11
+0x8B208: TST             W12, #0x40
+0x8B20C: CSEL            W13, W10, W9, EQ
+0x8B210: SUB             W8, W8, W11
+0x8B214: EOR             W21, W13, W12
+0x8B218: TBNZ            W8, #6, loc_8B224
+0x8B21C: EOR             W0, W8, W10
+0x8B220: B               loc_8B228
+0x8B224: EOR             W0, W8, W9
+0x8B228: LDRB            W8, [X19,#8]
+0x8B22C: LDR             X9, [X26,#0x28]
+0x8B230: LDR             X10, [SP,#0xE0+var_68]
+0x8B234: CMP             X9, X10
+0x8B238: B.NE            loc_8B268
+0x8B23C: BFI             W0, W21, #8, #0x18
+0x8B240: LDP             X29, X30, [SP,#0xE0+var_10]
+0x8B244: LDP             X20, X19, [SP,#0xE0+var_20]
+0x8B248: LDP             X22, X21, [SP,#0xE0+var_30]
+0x8B24C: LDP             X24, X23, [SP,#0xE0+var_40]
+0x8B250: LDP             X26, X25, [SP,#0xE0+var_50]
+0x8B254: LDP             X28, X27, [SP,#0xE0+var_60]
+0x8B258: BFI             W8, W8, #8, #8
+0x8B25C: EOR             W0, W8, W0
+0x8B260: ADD             SP, SP, #0xE0
+0x8B264: RET
+0x8B268: BL              __stack_chk_fail
+0x8B26C: SUB             SP, SP, #0xA0
+0x8B270: STR             X26, [SP,#0x50]
+0x8B274: STP             X25, X24, [SP,#0x60]
+0x8B278: STP             X23, X22, [SP,#0x70]
+0x8B27C: STP             X21, X20, [SP,#0x80]
+0x8B280: STP             X19, X30, [SP,#0x90]
+0x8B284: MRS             X25, TPIDR_EL0
+0x8B288: LDR             X8, [X25,#0x28]
+0x8B28C: MOV             X19, X0
+0x8B290: MOV             X20, X1
+0x8B294: STR             X8, [SP,#0x48]
+0x8B298: LDR             X26, [X0]
+0x8B29C: BL              sub_5E940
+0x8B2A0: MOV             W8, #0x71 ; 'q'
+0x8B2A4: STRB            W8, [SP,#0x40]
+0x8B2A8: MOV             W8, #0x81
+0x8B2AC: STRB            W8, [SP,#0x41]
+0x8B2B0: MOV             W8, #0x7B ; '{'
+0x8B2B4: STRB            W8, [SP,#0x42]
+0x8B2B8: STRB            WZR, [SP,#0x43]
+0x8B2BC: LDRB            W8, [SP,#0x40]
+0x8B2C0: MOV             X21, X0
+0x8B2C4: ADD             X0, SP, #0x40 ; '@'
+0x8B2C8: SUB             W8, W8, #0xB
+0x8B2CC: STRB            W8, [SP,#0x40]
+0x8B2D0: LDRB            W8, [SP,#0x41]
+0x8B2D4: SUB             W8, W8, #0xB
+0x8B2D8: STRB            W8, [SP,#0x41]
+0x8B2DC: LDRB            W8, [SP,#0x42]
+0x8B2E0: SUB             W8, W8, #0xB
+0x8B2E4: STRB            W8, [SP,#0x42]
+0x8B2E8: BL              strlen
+0x8B2EC: MOV             X22, X0
+0x8B2F0: CMP             X0, #0x16
+0x8B2F4: B.HI            loc_8B30C
+0x8B2F8: LSL             W8, W22, #1
+0x8B2FC: ADD             X9, SP, #8
+0x8B300: STRB            W8, [SP,#8]
+0x8B304: ORR             X23, X9, #1
+0x8B308: B               loc_8B32C
+0x8B30C: ADD             X8, X22, #0x10
+0x8B310: AND             X24, X8, #0xFFFFFFFFFFFFFFF0
+0x8B314: MOV             X0, X24
+0x8B318: BL              j__Znwm; operator new(ulong)
+0x8B31C: MOV             X23, X0
+0x8B320: ORR             X8, X24, #1
+0x8B324: STP             X22, X0, [SP,#0x10]
+0x8B328: STR             X8, [SP,#8]
+0x8B32C: ADD             X1, SP, #0x40 ; '@'
+0x8B330: MOV             X0, X23
+0x8B334: MOV             X2, X22
+0x8B338: BL              memcpy
+0x8B33C: STRB            WZR, [X23,X22]
+0x8B340: LDR             X8, [X21]
+0x8B344: ADD             X1, SP, #8
+0x8B348: MOV             X0, X21
+0x8B34C: ADD             X22, SP, #0x20 ; ' '
+0x8B350: LDR             X9, [X8,#0x18]
+0x8B354: ADD             X8, SP, #0x20 ; ' '
+0x8B358: BLR             X9
+0x8B35C: MOV             W8, #0x3E ; '>'
+0x8B360: STRB            W8, [SP,#0x38]
+0x8B364: STRB            WZR, [SP,#0x39]
+0x8B368: LDRB            W8, [SP,#0x38]
+0x8B36C: ADD             X0, SP, #0x38 ; '8'
+0x8B370: SUB             W8, W8, #0xD
+0x8B374: STRB            W8, [SP,#0x38]
+0x8B378: BL              strlen
+0x8B37C: LDRB            W23, [SP,#0x20]
+0x8B380: LDP             X8, X21, [SP,#0x28]
+0x8B384: ORR             X9, X22, #1
+0x8B388: ADD             X1, SP, #0x38 ; '8'
+0x8B38C: LSR             X10, X23, #1
+0x8B390: TST             W23, #1
+0x8B394: CSEL            X10, X10, X8, EQ
+0x8B398: CSEL            X8, X9, X21, EQ
+0x8B39C: CMP             X10, X0
+0x8B3A0: CSET            W9, HI
+0x8B3A4: CSEL            X2, X0, X10, HI
+0x8B3A8: MOV             X0, X8
+0x8B3AC: CSINV           W22, W9, WZR, CS
+0x8B3B0: BL              memcmp
+0x8B3B4: CMP             W0, #0
+0x8B3B8: CSEL            W22, W22, W0, EQ
+0x8B3BC: TBZ             W23, #0, loc_8B3C8
+0x8B3C0: MOV             X0, X21
+0x8B3C4: BL              j__ZdlPv; operator delete(void *)
+0x8B3C8: LDRB            W8, [SP,#8]
+0x8B3CC: TBZ             W8, #0, loc_8B3D8
+0x8B3D0: LDR             X0, [SP,#0x18]
+0x8B3D4: BL              j__ZdlPv; operator delete(void *)
+0x8B3D8: LDRH            W8, [X26,X20,LSL#1]
+0x8B3DC: LSR             W9, W8, #8
+0x8B3E0: CBZ             W22, loc_8B444
+0x8B3E4: MOV             X0, #0
+0x8B3E8: CMP             X0, #0
+0x8B3EC: CBZ             X0, loc_8B3FC
+0x8B3F0: DCQ 0xFFFFFFFFFFFFFFFF
+0x8B3F8: DCB 0xFF, 0xFF, 0xFF, 0xFF
+0x8B3FC: ADR             X8, loc_8B4FC
+
+==== RAW 0x8A800..0x8AF00 ====
+0x8A800: B               loc_8A84C
+0x8A804: LDRSB           W11, [X10,#2]
+0x8A808: BFI             W9, W11, #0xE, #7
+0x8A80C: TBNZ            W11, #0x1F, loc_8A818
+0x8A810: ADD             X11, X10, #3
+0x8A814: B               loc_8A84C
+0x8A818: LDRSB           W11, [X10,#3]
+0x8A81C: BFI             W9, W11, #0x15, #7
+0x8A820: TBNZ            W11, #0x1F, loc_8A840
+0x8A824: ADD             X11, X10, #4
+0x8A828: B               loc_8A84C
+0x8A82C: LDRSB           W9, [X10,#3]
+0x8A830: BFI             W8, W9, #0x15, #7
+0x8A834: TBNZ            W9, #0x1F, loc_8A85C
+0x8A838: ADD             X9, X10, #4
+0x8A83C: B               loc_8A868
+0x8A840: LDRB            W12, [X10,#4]
+0x8A844: ADD             X11, X10, #5
+0x8A848: BFI             W9, W12, #0x1C, #4
+0x8A84C: STR             X11, [X0,#8]
+0x8A850: STR             W9, [X0,#4]
+0x8A854: STR             W8, [X0,#0x10]
+0x8A858: RET
+0x8A85C: LDRB            W11, [X10,#4]
+0x8A860: ADD             X9, X10, #5
+0x8A864: BFI             W8, W11, #0x1C, #4
+0x8A868: STR             X9, [X0,#8]
+0x8A86C: STR             W8, [X0,#4]
+0x8A870: STRB            WZR, [X0,#0x14]
+0x8A874: RET
+0x8A878: SUB             SP, SP, #0xD0
+0x8A87C: STP             X27, X26, [SP,#0xD0+var_50]
+0x8A880: STP             X25, X24, [SP,#0xD0+var_40]
+0x8A884: STP             X23, X22, [SP,#0xD0+var_30]
+0x8A888: STP             X21, X20, [SP,#0xD0+var_20]
+0x8A88C: STP             X19, X30, [SP,#0xD0+var_10]
+0x8A890: MRS             X26, TPIDR_EL0
+0x8A894: LDR             X8, [X26,#0x28]
+0x8A898: MOV             X19, X0
+0x8A89C: MOV             X20, X1
+0x8A8A0: STR             X8, [SP,#0xD0+var_58]
+0x8A8A4: LDR             X27, [X0]
+0x8A8A8: BL              sub_5E940
+0x8A8AC: MOV             W8, #0x69 ; 'i'
+0x8A8B0: STRB            W8, [SP,#0xD0+var_60]
+0x8A8B4: MOV             W8, #0x79 ; 'y'
+0x8A8B8: STRB            W8, [SP,#0xD0+var_60+1]
+0x8A8BC: MOV             W8, #0x73 ; 's'
+0x8A8C0: STRB            W8, [SP,#0xD0+var_60+2]
+0x8A8C4: STRB            WZR, [SP,#0xD0+var_60+3]
+0x8A8C8: LDRB            W8, [SP,#0xD0+var_60]
+0x8A8CC: MOV             X21, X0
+0x8A8D0: ADD             X0, SP, #0xD0+var_60; char *
+0x8A8D4: SUB             W8, W8, #3
+0x8A8D8: STRB            W8, [SP,#0xD0+var_60]
+0x8A8DC: LDRB            W8, [SP,#0xD0+var_60+1]
+0x8A8E0: SUB             W8, W8, #3
+0x8A8E4: STRB            W8, [SP,#0xD0+var_60+1]
+0x8A8E8: LDRB            W8, [SP,#0xD0+var_60+2]
+0x8A8EC: SUB             W8, W8, #3
+0x8A8F0: STRB            W8, [SP,#0xD0+var_60+2]
+0x8A8F4: BL              strlen
+0x8A8F8: MOV             X22, X0
+0x8A8FC: CMP             X0, #0x16
+0x8A900: B.HI            loc_8A918
+0x8A904: LSL             W8, W22, #1
+0x8A908: ADD             X9, SP, #0xD0+var_98
+0x8A90C: STRB            W8, [SP,#0xD0+var_98]
+0x8A910: ORR             X23, X9, #1
+0x8A914: B               loc_8A938
+0x8A918: ADD             X8, X22, #0x10
+0x8A91C: AND             X24, X8, #0xFFFFFFFFFFFFFFF0
+0x8A920: MOV             X0, X24; unsigned __int64
+0x8A924: BL              j__Znwm; operator new(ulong)
+0x8A928: MOV             X23, X0
+0x8A92C: ORR             X8, X24, #1
+0x8A930: STP             X22, X0, [SP,#0xD0+var_90]
+0x8A934: STR             X8, [SP,#0xD0+var_98]
+0x8A938: ADD             X1, SP, #0xD0+var_60; void *
+0x8A93C: MOV             X0, X23; void *
+0x8A940: MOV             X2, X22; size_t
+0x8A944: BL              memcpy
+0x8A948: STRB            WZR, [X23,X22]
+0x8A94C: LDR             X8, [X21]
+0x8A950: ADD             X1, SP, #0xD0+var_98
+0x8A954: MOV             X0, X21
+0x8A958: ADD             X23, SP, #0xD0+var_80
+0x8A95C: LDR             X9, [X8,#0x18]
+0x8A960: ADD             X8, SP, #0xD0+var_80
+0x8A964: BLR             X9
+0x8A968: MOV             W8, #0x3A ; ':'
+0x8A96C: STRB            W8, [SP,#0xD0+s2]
+0x8A970: STRB            WZR, [SP,#0xD0+var_67]
+0x8A974: LDRB            W8, [SP,#0xD0+s2]
+0x8A978: ADD             X0, SP, #0xD0+s2; char *
+0x8A97C: SUB             W8, W8, #9
+0x8A980: STRB            W8, [SP,#0xD0+s2]
+0x8A984: BL              strlen
+0x8A988: LDRB            W24, [SP,#0xD0+var_80]
+0x8A98C: LDP             X8, X22, [SP,#0xD0+var_78]
+0x8A990: ORR             X9, X23, #1
+0x8A994: ADD             X1, SP, #0xD0+s2; s2
+0x8A998: LSR             X10, X24, #1
+0x8A99C: TST             W24, #1
+0x8A9A0: CSEL            X10, X10, X8, EQ
+0x8A9A4: CSEL            X8, X9, X22, EQ
+0x8A9A8: CMP             X10, X0
+0x8A9AC: CSET            W9, HI
+0x8A9B0: CSEL            X2, X0, X10, HI; n
+0x8A9B4: MOV             X0, X8; s1
+0x8A9B8: CSINV           W23, W9, WZR, CS
+0x8A9BC: BL              memcmp
+0x8A9C0: CMP             W0, #0
+0x8A9C4: CSEL            W23, W23, W0, EQ
+0x8A9C8: TBNZ            W24, #0, loc_8AA2C
+0x8A9CC: LDRB            W8, [SP,#0xD0+var_98]
+0x8A9D0: TBNZ            W8, #0, loc_8AA3C
+0x8A9D4: CBZ             W23, loc_8AA48
+0x8A9D8: MOV             W8, #0x6C ; 'l'
+0x8A9DC: MOV             W9, #0x7C ; '|'
+0x8A9E0: STRB            W8, [SP,#0xD0+var_60]
+0x8A9E4: STRB            W9, [SP,#0xD0+var_60+1]
+0x8A9E8: STRB            WZR, [SP,#0xD0+var_60+2]
+0x8A9EC: LDRB            W8, [SP,#0xD0+var_60]
+0x8A9F0: ADD             X0, SP, #0xD0+var_60; char *
+0x8A9F4: SUB             W8, W8, #6
+0x8A9F8: STRB            W8, [SP,#0xD0+var_60]
+0x8A9FC: LDRB            W8, [SP,#0xD0+var_60+1]
+0x8AA00: SUB             W8, W8, #6
+0x8AA04: STRB            W8, [SP,#0xD0+var_60+1]
+0x8AA08: BL              strlen
+0x8AA0C: MOV             X22, X0
+0x8AA10: CMP             X0, #0x16
+0x8AA14: B.HI            loc_8AA8C
+0x8AA18: LSL             W8, W22, #1
+0x8AA1C: ADD             X9, SP, #0xD0+var_B0
+0x8AA20: STRB            W8, [SP,#0xD0+var_B0]
+0x8AA24: ORR             X23, X9, #1
+0x8AA28: B               loc_8AAAC
+0x8AA2C: MOV             X0, X22; void *
+0x8AA30: BL              j__ZdlPv; operator delete(void *)
+0x8AA34: LDRB            W8, [SP,#0xD0+var_98]
+0x8AA38: TBZ             W8, #0, loc_8A9D4
+0x8AA3C: LDR             X0, [SP,#0xD0+var_88]; void *
+0x8AA40: BL              j__ZdlPv; operator delete(void *)
+0x8AA44: CBNZ            W23, loc_8A9D8
+0x8AA48: ADD             X22, X27, X20,LSL#1
+0x8AA4C: LDRB            W4, [X22,#1]
+0x8AA50: ADRP            X20, #qword_14B8E0@PAGE
+0x8AA54: ADRP            X21, #qword_187E08@PAGE
+0x8AA58: ADD             X20, X20, #qword_14B8E0@PAGEOFF
+0x8AA5C: ADD             X21, X21, #qword_187E08@PAGEOFF
+0x8AA60: MOV             W1, #0xBFC
+0x8AA64: MOV             X0, X20
+0x8AA68: MOV             X2, X21
+0x8AA6C: MOV             X3, X19
+0x8AA70: BL              j_interpreter_wrap_int64_t
+0x8AA74: LDRH            W4, [X22]
+0x8AA78: MOV             X22, X0
+0x8AA7C: MOV             W1, #0xBFC
+0x8AA80: MOV             X0, X20
+0x8AA84: MOV             X2, X21
+0x8AA88: B               loc_8ACCC
+0x8AA8C: ADD             X8, X22, #0x10
+0x8AA90: AND             X24, X8, #0xFFFFFFFFFFFFFFF0
+0x8AA94: MOV             X0, X24; unsigned __int64
+0x8AA98: BL              j__Znwm; operator new(ulong)
+0x8AA9C: MOV             X23, X0
+0x8AAA0: ORR             X8, X24, #1
+0x8AAA4: STP             X22, X0, [SP,#0xD0+var_A8]
+0x8AAA8: STR             X8, [SP,#0xD0+var_B0]
+0x8AAAC: ADD             X1, SP, #0xD0+var_60; void *
+0x8AAB0: MOV             X0, X23; void *
+0x8AAB4: MOV             X2, X22; size_t
+0x8AAB8: BL              memcpy
+0x8AABC: STRB            WZR, [X23,X22]
+0x8AAC0: LDR             X8, [X21]
+0x8AAC4: ADD             X1, SP, #0xD0+var_B0
+0x8AAC8: MOV             X0, X21
+0x8AACC: ADD             X23, SP, #0xD0+var_80
+0x8AAD0: LDR             X9, [X8,#0x18]
+0x8AAD4: ADD             X8, SP, #0xD0+var_80
+0x8AAD8: BLR             X9
+0x8AADC: MOV             W8, #0x33 ; '3'
+0x8AAE0: STRB            W8, [SP,#0xD0+s2]
+0x8AAE4: STRB            WZR, [SP,#0xD0+var_67]
+0x8AAE8: LDRB            W8, [SP,#0xD0+s2]
+0x8AAEC: ADD             X0, SP, #0xD0+s2; char *
+0x8AAF0: SUB             W8, W8, #2
+0x8AAF4: STRB            W8, [SP,#0xD0+s2]
+0x8AAF8: BL              strlen
+0x8AAFC: LDRB            W24, [SP,#0xD0+var_80]
+0x8AB00: LDP             X8, X22, [SP,#0xD0+var_78]
+0x8AB04: ORR             X9, X23, #1
+0x8AB08: ADD             X1, SP, #0xD0+s2; s2
+0x8AB0C: LSR             X10, X24, #1
+0x8AB10: TST             W24, #1
+0x8AB14: CSEL            X10, X10, X8, EQ
+0x8AB18: CSEL            X8, X9, X22, EQ
+0x8AB1C: CMP             X10, X0
+0x8AB20: CSET            W9, HI
+0x8AB24: CSEL            X2, X0, X10, HI; n
+0x8AB28: MOV             X0, X8; s1
+0x8AB2C: CSINV           W23, W9, WZR, CS
+0x8AB30: BL              memcmp
+0x8AB34: CMP             W0, #0
+0x8AB38: CSEL            W23, W23, W0, EQ
+0x8AB3C: TBZ             W24, #0, loc_8AB48
+0x8AB40: MOV             X0, X22; void *
+0x8AB44: BL              j__ZdlPv; operator delete(void *)
+0x8AB48: LDRB            W8, [SP,#0xD0+var_B0]
+0x8AB4C: TBZ             W8, #0, loc_8AB58
+0x8AB50: LDR             X0, [SP,#0xD0+var_A0]; void *
+0x8AB54: BL              j__ZdlPv; operator delete(void *)
+0x8AB58: LDRH            W8, [X27,X20,LSL#1]
+0x8AB5C: LSR             W4, W8, #8
+0x8AB60: CBZ             W23, loc_8AB88
+0x8AB64: ADRP            X0, #dword_14C4DC@PAGE
+0x8AB68: ADRP            X2, #qword_187E08@PAGE
+0x8AB6C: ADD             X0, X0, #dword_14C4DC@PAGEOFF
+0x8AB70: ADD             X2, X2, #qword_187E08@PAGEOFF
+0x8AB74: MOV             W1, #0xBE8
+0x8AB78: MOV             X3, X19
+0x8AB7C: BL              j_interpreter_wrap_int64_t
+0x8AB80: MOV             X22, X0
+0x8AB84: B               loc_8ABA0
+0x8AB88: ADD             W8, W4, #0xE8
+0x8AB8C: TBNZ            W8, #3, loc_8AB98
+0x8AB90: MOV             W9, #0x27 ; '''
+0x8AB94: B               loc_8AB9C
+0x8AB98: MOV             W9, #0x77 ; 'w'
+0x8AB9C: EOR             W22, W8, W9
+0x8ABA0: MOV             W8, #0x72 ; 'r'
+0x8ABA4: MOV             W9, #0x82
+0x8ABA8: STRB            W8, [SP,#0xD0+var_60]
+0x8ABAC: STRB            W9, [SP,#0xD0+var_60+1]
+0x8ABB0: STRB            WZR, [SP,#0xD0+var_60+2]
+0x8ABB4: LDRB            W8, [SP,#0xD0+var_60]
+0x8ABB8: ADD             X0, SP, #0xD0+var_60; char *
+0x8ABBC: SUB             W8, W8, #0xC
+0x8ABC0: STRB            W8, [SP,#0xD0+var_60]
+0x8ABC4: LDRB            W8, [SP,#0xD0+var_60+1]
+0x8ABC8: SUB             W8, W8, #0xC
+0x8ABCC: STRB            W8, [SP,#0xD0+var_60+1]
+0x8ABD0: BL              strlen
+0x8ABD4: MOV             X23, X0
+0x8ABD8: CMP             X0, #0x16
+0x8ABDC: B.HI            loc_8ABF4
+0x8ABE0: LSL             W8, W23, #1
+0x8ABE4: ADD             X9, SP, #0xD0+var_C8
+0x8ABE8: STRB            W8, [SP,#0xD0+var_C8]
+0x8ABEC: ORR             X24, X9, #1
+0x8ABF0: B               loc_8AC14
+0x8ABF4: ADD             X8, X23, #0x10
+0x8ABF8: AND             X25, X8, #0xFFFFFFFFFFFFFFF0
+0x8ABFC: MOV             X0, X25; unsigned __int64
+0x8AC00: BL              j__Znwm; operator new(ulong)
+0x8AC04: MOV             X24, X0
+0x8AC08: ORR             X8, X25, #1
+0x8AC0C: STP             X23, X0, [SP,#0xD0+var_C0]
+0x8AC10: STR             X8, [SP,#0xD0+var_C8]
+0x8AC14: ADD             X1, SP, #0xD0+var_60; void *
+0x8AC18: MOV             X0, X24; void *
+0x8AC1C: MOV             X2, X23; size_t
+0x8AC20: BL              memcpy
+0x8AC24: STRB            WZR, [X24,X23]
+0x8AC28: LDR             X8, [X21]
+0x8AC2C: ADD             X1, SP, #0xD0+var_C8
+0x8AC30: MOV             X0, X21
+0x8AC34: ADD             X23, SP, #0xD0+var_80
+0x8AC38: LDR             X9, [X8,#0x18]
+0x8AC3C: ADD             X8, SP, #0xD0+var_80
+0x8AC40: BLR             X9
+0x8AC44: MOV             W8, #0x34 ; '4'
+0x8AC48: STRB            W8, [SP,#0xD0+s2]
+0x8AC4C: STRB            WZR, [SP,#0xD0+var_67]
+0x8AC50: LDRB            W8, [SP,#0xD0+s2]
+0x8AC54: ADD             X0, SP, #0xD0+s2; char *
+0x8AC58: SUB             W8, W8, #3
+0x8AC5C: STRB            W8, [SP,#0xD0+s2]
+0x8AC60: BL              strlen
+0x8AC64: LDRB            W24, [SP,#0xD0+var_80]
+0x8AC68: LDP             X8, X21, [SP,#0xD0+var_78]
+0x8AC6C: ORR             X9, X23, #1
+0x8AC70: ADD             X1, SP, #0xD0+s2; s2
+0x8AC74: LSR             X10, X24, #1
+0x8AC78: TST             W24, #1
+0x8AC7C: CSEL            X10, X10, X8, EQ
+0x8AC80: CSEL            X8, X9, X21, EQ
+0x8AC84: CMP             X10, X0
+0x8AC88: CSET            W9, HI
+0x8AC8C: CSEL            X2, X0, X10, HI; n
+0x8AC90: MOV             X0, X8; s1
+0x8AC94: CSINV           W23, W9, WZR, CS
+0x8AC98: BL              memcmp
+0x8AC9C: CMP             W0, #0
+0x8ACA0: CSEL            W23, W23, W0, EQ
+0x8ACA4: TBNZ            W24, #0, loc_8AD10
+0x8ACA8: LDRB            W8, [SP,#0xD0+var_C8]
+0x8ACAC: TBNZ            W8, #0, loc_8AD20
+0x8ACB0: LDRH            W4, [X27,X20,LSL#1]
+0x8ACB4: CBZ             W23, loc_8AD30
+0x8ACB8: ADRP            X0, #dword_14C4DC@PAGE
+0x8ACBC: ADRP            X2, #qword_187E08@PAGE
+0x8ACC0: ADD             X0, X0, #dword_14C4DC@PAGEOFF
+0x8ACC4: ADD             X2, X2, #qword_187E08@PAGEOFF
+0x8ACC8: MOV             W1, #0xBE8
+0x8ACCC: MOV             X3, X19
+0x8ACD0: BL              j_interpreter_wrap_int64_t
+0x8ACD4: LDRB            W8, [X19,#8]
+0x8ACD8: LDR             X9, [X26,#0x28]
+0x8ACDC: LDR             X10, [SP,#0xD0+var_58]
+0x8ACE0: CMP             X9, X10
+0x8ACE4: B.NE            loc_8AD50
+0x8ACE8: BFI             W0, W22, #8, #0x18
+0x8ACEC: LDP             X19, X30, [SP,#0xD0+var_10]
+0x8ACF0: LDP             X21, X20, [SP,#0xD0+var_20]
+0x8ACF4: LDP             X23, X22, [SP,#0xD0+var_30]
+0x8ACF8: LDP             X25, X24, [SP,#0xD0+var_40]
+0x8ACFC: LDP             X27, X26, [SP,#0xD0+var_50]
+0x8AD00: BFI             W8, W8, #8, #8
+0x8AD04: EOR             W0, W8, W0
+0x8AD08: ADD             SP, SP, #0xD0
+0x8AD0C: RET
+0x8AD10: MOV             X0, X21; void *
+0x8AD14: BL              j__ZdlPv; operator delete(void *)
+0x8AD18: LDRB            W8, [SP,#0xD0+var_C8]
+0x8AD1C: TBZ             W8, #0, loc_8ACB0
+0x8AD20: LDR             X0, [SP,#0xD0+var_B8]; void *
+0x8AD24: BL              j__ZdlPv; operator delete(void *)
+0x8AD28: LDRH            W4, [X27,X20,LSL#1]
+0x8AD2C: CBNZ            W23, loc_8ACB8
+0x8AD30: ADD             W8, W4, #0xE8
+0x8AD34: TBNZ            W8, #3, loc_8AD44
+0x8AD38: MOV             W9, #0x27 ; '''
+0x8AD3C: EOR             W0, W8, W9
+0x8AD40: B               loc_8ACD4
+0x8AD44: MOV             W9, #0x77 ; 'w'
+0x8AD48: EOR             W0, W8, W9
+0x8AD4C: B               loc_8ACD4
+0x8AD50: BL              __stack_chk_fail
+0x8AD54: LDR             X8, [X0]
+0x8AD58: LDRH            W0, [X8,X1,LSL#1]
+0x8AD5C: RET
+0x8AD60: SUB             SP, SP, #0xE0
+0x8AD64: STP             X28, X27, [SP,#0xE0+var_60]
+0x8AD68: STP             X26, X25, [SP,#0xE0+var_50]
+0x8AD6C: STP             X24, X23, [SP,#0xE0+var_40]
+0x8AD70: STP             X22, X21, [SP,#0xE0+var_30]
+0x8AD74: STP             X20, X19, [SP,#0xE0+var_20]
+0x8AD78: STP             X29, X30, [SP,#0xE0+var_10]
+0x8AD7C: MRS             X26, TPIDR_EL0
+0x8AD80: LDR             X8, [X26,#0x28]
+0x8AD84: MOV             W22, W2
+0x8AD88: MOV             X19, X0
+0x8AD8C: MOV             X20, X1
+0x8AD90: STR             X8, [SP,#0xE0+var_68]
+0x8AD94: LDR             X27, [X0]
+0x8AD98: BL              sub_5E940
+0x8AD9C: MOV             W8, #0x67 ; 'g'
+0x8ADA0: STRB            W8, [SP,#0xE0+var_70]
+0x8ADA4: MOV             W8, #0x77 ; 'w'
+0x8ADA8: STRB            W8, [SP,#0xE0+var_70+1]
+0x8ADAC: MOV             W8, #0x71 ; 'q'
+0x8ADB0: STRB            W8, [SP,#0xE0+var_70+2]
+0x8ADB4: STRB            WZR, [SP,#0xE0+var_70+3]
+0x8ADB8: LDRB            W8, [SP,#0xE0+var_70]
+0x8ADBC: MOV             X21, X0
+0x8ADC0: ADD             X0, SP, #0xE0+var_70; char *
+0x8ADC4: SUB             W8, W8, #1
+0x8ADC8: STRB            W8, [SP,#0xE0+var_70]
+0x8ADCC: LDRB            W8, [SP,#0xE0+var_70+1]
+0x8ADD0: SUB             W8, W8, #1
+0x8ADD4: STRB            W8, [SP,#0xE0+var_70+1]
+0x8ADD8: LDRB            W8, [SP,#0xE0+var_70+2]
+0x8ADDC: SUB             W8, W8, #1
+0x8ADE0: STRB            W8, [SP,#0xE0+var_70+2]
+0x8ADE4: BL              strlen
+0x8ADE8: MOV             X23, X0
+0x8ADEC: CMP             X0, #0x16
+0x8ADF0: B.HI            loc_8AE08
+0x8ADF4: LSL             W8, W23, #1
+0x8ADF8: ADD             X9, SP, #0xE0+var_A8
+0x8ADFC: STRB            W8, [SP,#0xE0+var_A8]
+0x8AE00: ORR             X24, X9, #1
+0x8AE04: B               loc_8AE28
+0x8AE08: ADD             X8, X23, #0x10
+0x8AE0C: AND             X25, X8, #0xFFFFFFFFFFFFFFF0
+0x8AE10: MOV             X0, X25; unsigned __int64
+0x8AE14: BL              j__Znwm; operator new(ulong)
+0x8AE18: MOV             X24, X0
+0x8AE1C: ORR             X8, X25, #1
+0x8AE20: STP             X23, X0, [SP,#0xE0+var_A0]
+0x8AE24: STR             X8, [SP,#0xE0+var_A8]
+0x8AE28: ADD             X1, SP, #0xE0+var_70; void *
+0x8AE2C: MOV             X0, X24; void *
+0x8AE30: MOV             X2, X23; size_t
+0x8AE34: BL              memcpy
+0x8AE38: STRB            WZR, [X24,X23]
+0x8AE3C: LDR             X8, [X21]
+0x8AE40: ADD             X1, SP, #0xE0+var_A8
+0x8AE44: MOV             X0, X21
+0x8AE48: ADD             X24, SP, #0xE0+var_90
+0x8AE4C: LDR             X9, [X8,#0x18]
+0x8AE50: ADD             X8, SP, #0xE0+var_90
+0x8AE54: BLR             X9
+0x8AE58: MOV             W8, #0x37 ; '7'
+0x8AE5C: STRB            W8, [SP,#0xE0+s2]
+0x8AE60: STRB            WZR, [SP,#0xE0+var_77]
+0x8AE64: LDRB            W8, [SP,#0xE0+s2]
+0x8AE68: ADD             X0, SP, #0xE0+s2; char *
+0x8AE6C: SUB             W8, W8, #6
+0x8AE70: STRB            W8, [SP,#0xE0+s2]
+0x8AE74: BL              strlen
+0x8AE78: LDRB            W25, [SP,#0xE0+var_90]
+0x8AE7C: LDP             X8, X23, [SP,#0xE0+var_88]
+0x8AE80: ORR             X9, X24, #1
+0x8AE84: ADD             X1, SP, #0xE0+s2; s2
+0x8AE88: LSR             X10, X25, #1
+0x8AE8C: TST             W25, #1
+0x8AE90: CSEL            X10, X10, X8, EQ
+0x8AE94: CSEL            X8, X9, X23, EQ
+0x8AE98: CMP             X10, X0
+0x8AE9C: CSET            W9, HI
+0x8AEA0: CSEL            X2, X0, X10, HI; n
+0x8AEA4: MOV             X0, X8; s1
+0x8AEA8: CSINV           W24, W9, WZR, CS
+0x8AEAC: BL              memcmp
+0x8AEB0: CMP             W0, #0
+0x8AEB4: CSEL            W24, W24, W0, EQ
+0x8AEB8: TBNZ            W25, #0, loc_8AF1C
+0x8AEBC: LDRB            W8, [SP,#0xE0+var_A8]
+0x8AEC0: TBNZ            W8, #0, loc_8AF2C
+0x8AEC4: CBZ             W24, loc_8AF38
+0x8AEC8: MOV             W8, #0x70 ; 'p'
+0x8AECC: MOV             W9, #0x80
+0x8AED0: STRB            W8, [SP,#0xE0+var_70]
+0x8AED4: STRB            W9, [SP,#0xE0+var_70+1]
+0x8AED8: STRB            WZR, [SP,#0xE0+var_70+2]
+0x8AEDC: LDRB            W8, [SP,#0xE0+var_70]
+0x8AEE0: ADD             X0, SP, #0xE0+var_70; char *
+0x8AEE4: SUB             W8, W8, #0xA
+0x8AEE8: STRB            W8, [SP,#0xE0+var_70]
+0x8AEEC: LDRB            W8, [SP,#0xE0+var_70+1]
+0x8AEF0: SUB             W8, W8, #0xA
+0x8AEF4: STRB            W8, [SP,#0xE0+var_70+1]
+0x8AEF8: BL              strlen
+0x8AEFC: MOV             X23, X0

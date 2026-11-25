@@ -1,0 +1,818 @@
+
+==== owner 0x313A0 sub_313A0 entries=8:0x313A0 ====
+void __fastcall sub_313A0(__int64 a1)
+{
+  if ( (*(_BYTE *)a1 & 1) != 0 )
+    operator delete(*(void **)(a1 + 16));
+}
+
+
+==== owner 0x31620 sub_31620 entries=6:0x31620 ====
+void *__fastcall sub_31620(unsigned __int64 *a1, char *a2)
+{
+  size_t v4; // x0
+  size_t v5; // x21
+  void *v6; // x19
+  unsigned __int64 v7; // x22
+  __int64 v8; // x0
+  void *result; // x0
+
+  v4 = strlen(a2);
+  v5 = v4;
+  if ( v4 > 0x16 )
+  {
+    v7 = (v4 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v8 = operator new(v7);
+    a1[1] = v5;
+    a1[2] = v8;
+    *a1 = v7 | 1;
+    v6 = (void *)v8;
+  }
+  else
+  {
+    *(_BYTE *)a1 = 2 * v4;
+    v6 = (char *)a1 + 1;
+  }
+  result = memcpy(v6, a2, v5);
+  *((_BYTE *)v6 + v5) = 0;
+  return result;
+}
+
+
+==== owner 0x5E940 sub_5E940 entries=5:0x5E940 ====
+__int64 sub_5E940()
+{
+  __int64 v0; // x19
+
+  v0 = qword_187CF8;
+  if ( !qword_187CF8 )
+  {
+    v0 = operator new(0x98u);
+    sub_5EBA4(v0);
+    qword_187CF8 = v0;
+  }
+  return v0;
+}
+
+
+==== owner 0x5E9A0 sub_5E9A0 entries=1:0x5E9A0 ====
+void *__fastcall sub_5E9A0(unsigned __int64 *a1, void *a2, size_t a3)
+{
+  void *v6; // x20
+  unsigned __int64 v7; // x22
+  __int64 v8; // x0
+  void *result; // x0
+
+  if ( a3 > 0x16 )
+  {
+    v7 = (a3 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v8 = operator new(v7);
+    a1[1] = a3;
+    a1[2] = v8;
+    *a1 = v7 | 1;
+    v6 = (void *)v8;
+  }
+  else
+  {
+    *(_BYTE *)a1 = 2 * a3;
+    v6 = (char *)a1 + 1;
+  }
+  result = memcpy(v6, a2, a3);
+  *((_BYTE *)v6 + a3) = 0;
+  return result;
+}
+
+
+==== owner 0x5EA10 sub_5EA10 entries=2:0x5EA10 ====
+unsigned __int64 __fastcall sub_5EA10(unsigned __int8 *a1, char *a2, unsigned __int64 a3)
+{
+  unsigned __int64 v3; // x8
+  unsigned __int8 *v6; // x21
+  unsigned __int64 v7; // x22
+  size_t v8; // x0
+  __int64 v9; // x8
+  unsigned __int8 *v10; // x9
+  unsigned __int8 *v11; // x8
+  unsigned __int8 *v12; // x10
+  __int64 v13; // x12
+  int v14; // w13
+  int v15; // w14
+
+  v3 = *a1;
+  if ( (v3 & 1) != 0 )
+  {
+    v7 = *((_QWORD *)a1 + 1);
+    v6 = (unsigned __int8 *)*((_QWORD *)a1 + 2);
+  }
+  else
+  {
+    v6 = a1 + 1;
+    v7 = v3 >> 1;
+  }
+  v8 = strlen(a2);
+  v9 = -1;
+  if ( v7 >= a3 && v7 - a3 >= v8 )
+  {
+    if ( v8 )
+    {
+      v10 = &v6[a3];
+      v11 = &v6[v7];
+      if ( (__int64)(v7 - a3) < (__int64)v8 || (v12 = &v11[1 - v8], v12 == v10) )
+      {
+LABEL_14:
+        v10 = &v6[v7];
+      }
+      else
+      {
+        while ( *v10 != (unsigned __int8)*a2 )
+        {
+LABEL_13:
+          if ( ++v10 == v12 )
+            goto LABEL_14;
+        }
+        v13 = 1;
+        while ( v8 != v13 )
+        {
+          v14 = v10[v13];
+          v15 = (unsigned __int8)a2[v13++];
+          if ( v14 != v15 )
+            goto LABEL_13;
+        }
+      }
+      if ( v10 == v11 )
+        return -1;
+      else
+        return v10 - v6;
+    }
+    else
+    {
+      return a3;
+    }
+  }
+  return v9;
+}
+
+
+==== owner 0x5EAEC sub_5EAEC entries=4:0x5EAEC ====
+HIT 0x5EAF4 ADD             X3, X0, #0x1C
+HIT 0x5EB04 ADD             X2, X0, #0xA
+__int64 __fastcall sub_5EAEC(__int64 a1, __int64 a2, unsigned int a3)
+{
+  return ((__int64 (__fastcall *)(__int64, _QWORD, __int64, __int64, _QWORD))*off_17CF48)(a2, a3, a1 + 10, a1 + 28, 0);
+}
+
+
+==== owner 0x5EB14 sub_5EB14 entries=9:0x5EB14 ====
+__int64 __fastcall sub_5EB14(__int64 a1)
+{
+  if ( (*(_BYTE *)a1 & 1) != 0 )
+    return *(_QWORD *)(a1 + 16);
+  else
+    return a1 + 1;
+}
+
+
+==== owner 0x61900 sub_61900 entries=12:0x6195C ====
+HIT 0x61904 STP             X28, X27, [SP,#0x60+var_50]
+HIT 0x61908 STP             X26, X25, [SP,#0x60+var_40]
+HIT 0x6190C STP             X24, X23, [SP,#0x60+var_30]
+HIT 0x61910 STP             X22, X21, [SP,#0x60+var_20]
+HIT 0x61914 STP             X20, X19, [SP,#0x60+var_10]
+HIT 0x61918 STP             X29, X30, [SP,#0x60+var_s0]
+HIT 0x6191C ADD             X29, SP, #0x60
+void __fastcall sub_61900(__int64 a1, __int64 a2, __int64 a3)
+{
+  __int64 v3; // [xsp+4F0h] [xbp-A70h] BYREF
+  __int64 v4; // [xsp+520h] [xbp-A40h] BYREF
+  __int64 v5; // [xsp+550h] [xbp-A10h] BYREF
+  __int64 v6; // [xsp+570h] [xbp-9F0h] BYREF
+  __int64 v7; // [xsp+5A0h] [xbp-9C0h] BYREF
+  __int64 v8; // [xsp+5D0h] [xbp-990h] BYREF
+  __int64 v9; // [xsp+600h] [xbp-960h] BYREF
+  __int64 v10; // [xsp+620h] [xbp-940h] BYREF
+  __int64 v11; // [xsp+650h] [xbp-910h] BYREF
+  __int64 v12; // [xsp+680h] [xbp-8E0h] BYREF
+  __int64 v13; // [xsp+6A0h] [xbp-8C0h] BYREF
+  __int64 v14; // [xsp+6C0h] [xbp-8A0h] BYREF
+  __int64 v15; // [xsp+6F0h] [xbp-870h] BYREF
+  __int64 v16; // [xsp+720h] [xbp-840h] BYREF
+  __int64 v17; // [xsp+750h] [xbp-810h] BYREF
+  __int64 v18; // [xsp+770h] [xbp-7F0h] BYREF
+  __int64 v19; // [xsp+7A0h] [xbp-7C0h] BYREF
+  __int64 v20; // [xsp+7D0h] [xbp-790h] BYREF
+  __int64 v21; // [xsp+800h] [xbp-760h] BYREF
+  __int64 v22; // [xsp+820h] [xbp-740h] BYREF
+  __int64 v23; // [xsp+850h] [xbp-710h] BYREF
+  __int64 v24; // [xsp+880h] [xbp-6E0h] BYREF
+  __int64 v25; // [xsp+8B0h] [xbp-6B0h] BYREF
+  __int64 v26; // [xsp+8D0h] [xbp-690h] BYREF
+  __int64 v27; // [xsp+900h] [xbp-660h] BYREF
+  __int64 v28; // [xsp+930h] [xbp-630h] BYREF
+  __int64 v29; // [xsp+960h] [xbp-600h] BYREF
+  __int64 v30; // [xsp+980h] [xbp-5E0h] BYREF
+  __int64 v31; // [xsp+9A0h] [xbp-5C0h] BYREF
+  __int64 v32; // [xsp+9C0h] [xbp-5A0h] BYREF
+  __int64 v33; // [xsp+9E0h] [xbp-580h] BYREF
+  __int64 v34; // [xsp+A10h] [xbp-550h] BYREF
+  __int64 v35; // [xsp+A40h] [xbp-520h] BYREF
+  __int64 v36; // [xsp+A60h] [xbp-500h] BYREF
+  __int64 v37; // [xsp+A70h] [xbp-4F0h] BYREF
+  __int64 v38; // [xsp+AA0h] [xbp-4C0h] BYREF
+  __int64 v39; // [xsp+AC0h] [xbp-4A0h] BYREF
+  __int64 v40; // [xsp+AD0h] [xbp-490h] BYREF
+  __int64 v41; // [xsp+B00h] [xbp-460h] BYREF
+  __int64 v42; // [xsp+B20h] [xbp-440h] BYREF
+  __int64 v43; // [xsp+B30h] [xbp-430h] BYREF
+  __int64 v44; // [xsp+B60h] [xbp-400h] BYREF
+  __int64 v45; // [xsp+B80h] [xbp-3E0h] BYREF
+  __int64 v46; // [xsp+BB0h] [xbp-3B0h] BYREF
+  __int64 v47; // [xsp+BD0h] [xbp-390h] BYREF
+  __int64 v48; // [xsp+BE0h] [xbp-380h] BYREF
+  __int64 v49; // [xsp+BF0h] [xbp-370h] BYREF
+  __int64 v50; // [xsp+C10h] [xbp-350h] BYREF
+  __int64 v51; // [xsp+C20h] [xbp-340h] BYREF
+  _QWORD v52[87]; // [xsp+C40h] [xbp-320h] BYREF
+
+  v52[31] = a3;
+  v52[83] = a2;
+  v52[86] = *(_QWORD *)(_ReadStatusReg(TPIDR_EL0) + 40);
+  v52[85] = off_17E6C8;
+  v52[30] = a1;
+  v52[81] = v52;
+  v52[76] = &v51;
+  v52[69] = &v50;
+  v52[70] = &v49;
+  v52[80] = &v48;
+  v52[84] = &v47;
+  v52[67] = &v46;
+  v52[75] = &v45;
+  v52[74] = &v44;
+  v52[73] = &v43;
+  v52[77] = &v42;
+  v52[68] = &v41;
+  v52[34] = &v40;
+  v52[79] = &v39;
+  v52[72] = &v38;
+  v52[66] = &v37;
+  v52[78] = &v36;
+  v52[65] = &v35;
+  v52[71] = &v34;
+  v52[49] = &v33;
+  v52[48] = &v32;
+  v52[64] = &v31;
+  v52[63] = &v30;
+  v52[62] = &v29;
+  v52[61] = &v28;
+  v52[47] = &v27;
+  v52[46] = &v26;
+  v52[60] = &v25;
+  v52[59] = &v24;
+  v52[45] = &v23;
+  v52[44] = &v22;
+  v52[58] = &v21;
+  v52[57] = &v20;
+  v52[43] = &v19;
+  v52[42] = &v18;
+  v52[56] = &v17;
+  v52[55] = &v16;
+  v52[41] = &v15;
+  v52[40] = &v14;
+  v52[54] = &v13;
+  v52[53] = &v12;
+  v52[39] = &v11;
+  v52[38] = &v10;
+  v52[50] = &v9;
+  v52[82] = &v8;
+  v52[37] = &v7;
+  v52[36] = &v6;
+  v52[52] = &v5;
+  v52[51] = &v4;
+  v52[35] = &v3;
+  __asm { BR              X5; sub_61D28 }
+}
+
+
+==== owner 0x61D28 sub_61D28 entries=13:0x61D28 ====
+HIT 0x61DB0 SUB             X9, X29, #0x1C8
+HIT 0x61DC8 SUB             X8, X29, #0x1C0
+__int64 __usercall sub_61D28@<X0>(
+        __int64 a1@<X0>,
+        __int64 a2@<X1>,
+        __int64 a3@<X2>,
+        __int64 a4@<X3>,
+        __int64 a5@<X4>,
+        __int64 a6@<X6>,
+        __int64 a7@<X7>,
+        __int64 a8@<X8>)
+{
+  __int64 v8; // x9
+  __int64 v9; // x10
+  __int64 v10; // x11
+  __int64 v11; // x12
+  __int64 v12; // x13
+  __int64 v13; // x14
+  __int64 v14; // x15
+  __int64 v15; // x16
+  __int64 v16; // x17
+  __int64 v17; // x18
+  __int64 v18; // x19
+  __int64 v19; // x20
+  __int64 v20; // x21
+  __int64 v21; // x22
+  __int64 v22; // x23
+  __int64 v23; // x24
+  __int64 v24; // x25
+  __int64 v25; // x26
+  __int64 v26; // x27
+  __int64 v27; // x28
+  __int64 v28; // x29
+  __int64 v29; // x30
+
+  *(_QWORD *)(v28 - 784) = a6;
+  *(_QWORD *)(v28 - 776) = a5;
+  *(_QWORD *)(v28 - 664) = a4;
+  *(_QWORD *)(v28 - 656) = a3;
+  *(_QWORD *)(v28 - 768) = v17;
+  *(_QWORD *)(v28 - 760) = v16;
+  *(_QWORD *)(v28 - 648) = v14;
+  *(_QWORD *)(v28 - 640) = v12;
+  *(_QWORD *)(v28 - 752) = v19;
+  *(_QWORD *)(v28 - 744) = v13;
+  *(_QWORD *)(v28 - 536) = v11;
+  *(_QWORD *)(v28 - 632) = v8;
+  *(_QWORD *)(v28 - 736) = v10;
+  *(_QWORD *)(v28 - 728) = a1;
+  *(_QWORD *)(v28 - 624) = v9;
+  *(_QWORD *)(v28 - 616) = v23;
+  *(_QWORD *)(v28 - 720) = v25;
+  *(_QWORD *)(v28 - 712) = v22;
+  *(_QWORD *)(v28 - 608) = a2;
+  *(_QWORD *)(v28 - 600) = a8;
+  *(_QWORD *)(v28 - 704) = v21;
+  *(_QWORD *)(v28 - 696) = v20;
+  *(_QWORD *)(v28 - 592) = v15;
+  *(_QWORD *)(v28 - 584) = v27;
+  *(_QWORD *)(v28 - 688) = v29;
+  *(_QWORD *)(v28 - 680) = v26;
+  *(_QWORD *)(v28 - 576) = v24;
+  *(_QWORD *)(v28 - 568) = v18;
+  *(_QWORD *)(v28 - 672) = a7;
+  return ((__int64 (*)(void))*(&off_17E6D0 + (qword_187D80 == 0)))();
+}
+
+
+==== owner 0x61E44 sub_61E44 entries=15:0x61E44 ====
+HIT 0x61E58 MOV             W12, #0x70 ; 'p'
+HIT 0x61E98 STRB            W8, [X0,#0xA]
+__int64 sub_61E44()
+{
+  _QWORD *v0; // x22
+  __int64 v1; // x29
+  __int64 v2; // x0
+  __int64 v3; // x0
+  _BOOL4 v4; // w8
+
+  strcpy(*(char **)(v1 - 192), "neze3perk3Wxvmrk");
+  v2 = sub_7DE78();
+  v3 = (*(__int64 (__fastcall **)(_QWORD, __int64))(*v0 + 1576LL))(v0[1], v2);
+  sub_7DE98(*(_QWORD *)(v1 - 152), v0, v3);
+  v4 = (*(unsigned __int8 (__fastcall **)(_QWORD))(*v0 + 1600LL))(v0[1]) == 0;
+  return off_17E6E0[v4]();
+}
+
+
+==== owner 0x61F08 sub_61F08 entries=16:0x61F08 ====
+// attributes: thunk
+__int64 sub_61F08()
+{
+  return off_17E6F0();
+}
+
+
+==== owner 0x61F14 sub_61F14 entries=17:0x61F14 ====
+HIT 0x61F64 MOV             W10, #0x70 ; 'p'
+HIT 0x61FB4 STRB            W27, [X0,#0xA]
+void sub_61F14()
+{
+  char v0; // w19
+  __int64 v1; // x20
+  _QWORD *v2; // x22
+  __int64 v3; // x23
+  char v4; // w25
+  char v5; // w26
+  char v6; // w27
+  char v7; // w28
+  __int64 v8; // x29
+  _BYTE *v9; // x0
+  __int64 v10; // x24
+  _BYTE *v11; // x0
+  __int64 v12; // x0
+
+  v9 = *(_BYTE **)(v8 - 248);
+  *(_QWORD *)(v8 - 120) = *(_QWORD *)(v1 + 8);
+  *v9 = 111;
+  v9[1] = 123;
+  v9[2] = 127;
+  v9[3] = v6;
+  v9[4] = v0;
+  v9[5] = 125;
+  v9[6] = 0;
+  v10 = sub_7DECC();
+  v11 = *(_BYTE **)(v8 - 240);
+  *v11 = 44;
+  v11[1] = 80;
+  v11[2] = v5;
+  v11[3] = v4;
+  v11[4] = 122;
+  v11[5] = v4;
+  v11[6] = v7;
+  v11[7] = 112;
+  v11[8] = v4;
+  v11[9] = 114;
+  v11[10] = v6;
+  v11[11] = v7;
+  v11[12] = 83;
+  v11[13] = 102;
+  v11[14] = v5;
+  v11[15] = 105;
+  v11[16] = 103;
+  v11[17] = 120;
+  v11[18] = 63;
+  v11[19] = 45;
+  v11[20] = 94;
+  v11[21] = 0;
+  v12 = sub_7DEEC();
+  *(_QWORD *)(v3 + 3456) = (*(__int64 (__fastcall **)(_QWORD, _QWORD, __int64, __int64))(*v2 + 1288LL))(
+                             v2[1],
+                             *(_QWORD *)(v8 - 120),
+                             v10,
+                             v12);
+  qword_187D88 = (*(__int64 (__fastcall **)(_QWORD, _QWORD))(*v2 + 1632LL))(v2[1], *(_QWORD *)(v1 + 8));
+  JUMPOUT(0x62020);
+}
+
+
+==== owner 0x62060 sub_62060 entries=23:0x62060,24:0x6206C,25:0x62060 ====
+__int64 sub_62060()
+{
+  return off_17E720();
+}
+
+
+==== owner 0x6208C sub_6208C entries=22:0x620A0,26:0x620A0,27:0x6208C,28:0x6208C,29:0x62098,30:0x7DD94,33:0x620AC,35:0x62118,36:0x62118,37:0x62144,54:0x620AC ====
+HIT 0x62098 LDR             W8, [X0,#0x1C]
+__int64 sub_6208C()
+{
+  return off_17E748();
+}
+
+
+==== owner 0x620B8 sub_620B8 entries=34:0x620B8 ====
+__int64 sub_620B8()
+{
+  __int64 v0; // x23
+  unsigned int v1; // w0
+  __int64 v2; // x26
+  __int64 v3; // x0
+
+  v1 = ((__int64 (__fastcall *)(__int64, _QWORD))loc_8B52C)(v0, 0);
+  sub_7DF0C(v0, v1);
+  v2 = (unsigned int)((__int64 (__fastcall *)(__int64, _QWORD))loc_8B52C)(v0, 0);
+  v3 = sub_7DF0C(v0, v2);
+  return off_17E788(v3);
+}
+
+
+==== owner 0x62168 sub_62168 entries=38:0x62168 ====
+__int64 __fastcall sub_62168(int a1)
+{
+  return off_17E7A0[a1 < 193]();
+}
+
+
+==== owner 0x62180 sub_62180 entries=40:0x62180 ====
+__int64 __fastcall sub_62180(int a1)
+{
+  return off_17E7B0[a1 < 224]();
+}
+
+
+==== owner 0x62198 sub_62198 entries=42:0x62198 ====
+__int64 __fastcall sub_62198(int a1)
+{
+  return off_17E7C0[a1 < 240]();
+}
+
+
+==== owner 0x621B0 sub_621B0 entries=44:0x621B0 ====
+__int64 __fastcall sub_621B0(int a1)
+{
+  return off_17E7D0[a1 < 248]();
+}
+
+
+==== owner 0x621C8 sub_621C8 entries=46:0x621C8 ====
+__int64 __fastcall sub_621C8(int a1)
+{
+  return (*(&off_17E7E0 + (a1 < 252)))();
+}
+
+
+==== owner 0x621E0 sub_621E0 entries=48:0x621E0 ====
+__int64 __fastcall sub_621E0(int a1)
+{
+  return ((__int64 (*)(void))*(&off_17E7F0 + (a1 < 254)))();
+}
+
+
+==== owner 0x621F8 sub_621F8 entries=51:0x621F8 ====
+__int64 __fastcall sub_621F8(int a1)
+{
+  return (*(&off_17E820 + (a1 < 253)))();
+}
+
+
+==== owner 0x62210 sub_62210 entries=56:0x62210 ====
+__int64 sub_62210()
+{
+  return off_17F8B8();
+}
+
+
+==== owner 0x6227C sub_6227C entries=39:0x6227C ====
+__int64 __fastcall sub_6227C(int a1)
+{
+  return off_17EF80[a1 < 66]();
+}
+
+
+==== owner 0x62360 sub_62360 entries=41:0x62360 ====
+HIT 0x62360 CMP             W0, #0xA1
+__int64 __fastcall sub_62360(int a1)
+{
+  return off_17EBA0[a1 < 161]();
+}
+
+
+==== owner 0x6250C sub_6250C entries=43:0x6250C ====
+__int64 __fastcall sub_6250C(int a1)
+{
+  return off_17E9C0[a1 < 208]();
+}
+
+
+==== owner 0x627C8 sub_627C8 entries=45:0x627C8 ====
+__int64 __fastcall sub_627C8(int a1)
+{
+  return off_17E8D0[a1 < 232]();
+}
+
+
+==== owner 0x627E0 sub_627E0 entries=78:0x627E0 ====
+__int64 __fastcall sub_627E0(int a1)
+{
+  return ((__int64 (*)(void))*(&off_17E8E0 + (a1 < 236)))();
+}
+
+
+==== owner 0x627F8 sub_627F8 entries=81:0x627F8 ====
+__int64 __fastcall sub_627F8(int a1)
+{
+  return off_17E920[a1 < 234]();
+}
+
+
+==== owner 0x62810 sub_62810 entries=88:0x62810 ====
+__int64 __fastcall sub_62810(int a1)
+{
+  return ((__int64 (*)(void))*(&off_17E930 + (a1 < 235)))();
+}
+
+
+==== owner 0x62828 sub_62828 entries=91:0x62828 ====
+__int64 sub_62828()
+{
+  __int64 v0; // x21
+  _QWORD *v1; // x23
+  __int64 v2; // x25
+  __int16 v3; // w26
+  double v4; // d8
+  __int64 (*v5)(void); // x9
+
+  v4 = *(double *)(*(_QWORD *)(v0 + 48)
+                 + 4LL * (unsigned __int8)((__int64 (__fastcall *)(_QWORD *, __int64))loc_8B26C)(v1, 1));
+  *(double *)(*(_QWORD *)(v0 + 48) + 4LL * HIBYTE(v3)) = v4
+                                                       / *(double *)(*(_QWORD *)(v0 + 48)
+                                                                   + 4LL
+                                                                   * (unsigned __int8)((unsigned __int16)((__int64 (__fastcall *)(_QWORD *, __int64))loc_8B26C)(v1, 1) >> 8));
+  v5 = *(__int64 (**)(void))(v2 + 1912);
+  *v1 += 4LL;
+  return v5();
+}
+
+
+==== owner 0x62D0C sub_62D0C entries=47:0x62D0C ====
+__int64 __fastcall sub_62D0C(int a1)
+{
+  return off_17E860[a1 < 244]();
+}
+
+
+==== owner 0x62D24 sub_62D24 entries=64:0x62D24 ====
+__int64 __fastcall sub_62D24(int a1)
+{
+  return ((__int64 (*)(void))*(&off_17E870 + (a1 < 246)))();
+}
+
+
+==== owner 0x62D3C sub_62D3C entries=67:0x62D3C ====
+__int64 __fastcall sub_62D3C(int a1)
+{
+  return off_17E890[a1 < 245]();
+}
+
+
+==== owner 0x62D54 sub_62D54 entries=70:0x62D54 ====
+__int64 sub_62D54()
+{
+  __int64 v0; // x21
+  _QWORD *v1; // x23
+  __int64 v2; // x25
+  __int16 v3; // w26
+  double v4; // d8
+  __int64 (*v5)(void); // x9
+
+  v4 = *(double *)(*(_QWORD *)(v0 + 48)
+                 + 4LL * (unsigned __int8)((__int64 (__fastcall *)(_QWORD *, __int64))loc_8B26C)(v1, 1));
+  *(double *)(*(_QWORD *)(v0 + 48) + 4LL * HIBYTE(v3)) = v4
+                                                       * *(double *)(*(_QWORD *)(v0 + 48)
+                                                                   + 4LL
+                                                                   * (unsigned __int8)((unsigned __int16)((__int64 (__fastcall *)(_QWORD *, __int64))loc_8B26C)(v1, 1) >> 8));
+  v5 = *(__int64 (**)(void))(v2 + 1912);
+  *v1 += 4LL;
+  return v5();
+}
+
+
+==== owner 0x63188 sub_63188 entries=79:0x63188 ====
+__int64 __fastcall sub_63188(int a1)
+{
+  return ((__int64 (*)(void))*(&off_17E950 + (a1 < 228)))();
+}
+
+
+==== owner 0x631A0 sub_631A0 entries=95:0x631A0 ====
+__int64 __fastcall sub_631A0(int a1)
+{
+  return ((__int64 (*)(void))*(&off_17E990 + (a1 < 226)))();
+}
+
+
+==== owner 0x631B8 sub_631B8 entries=103:0x631B8 ====
+__int64 __fastcall sub_631B8(int a1)
+{
+  return (*(&off_17E9B0 + (a1 < 225)))();
+}
+
+
+==== owner 0x63954 sub_63954 entries=65:0x63954 ====
+__int64 __fastcall sub_63954(int a1)
+{
+  return ((__int64 (*)(void))*(&off_17E8A0 + (a1 < 242)))();
+}
+
+
+==== owner 0x6396C sub_6396C entries=73:0x6396C ====
+__int64 __fastcall sub_6396C(int a1)
+{
+  return ((__int64 (*)(void))*(&off_17E8C0 + (a1 < 241)))();
+}
+
+
+==== owner 0x63984 sub_63984 entries=77:0x63984 ====
+// attributes: thunk
+__int64 sub_63984()
+{
+  return off_17F908();
+}
+
+
+==== owner 0x63C98 sub_63C98 entries=89:0x63C98 ====
+__int64 __fastcall sub_63C98(int a1)
+{
+  return (*(&off_17E940 + (a1 < 233)))();
+}
+
+
+==== owner 0x63CB0 sub_63CB0 entries=92:0x63CB0 ====
+__int64 sub_63CB0()
+{
+  __int64 v0; // x21
+  _QWORD *v1; // x23
+  __int64 v2; // x25
+  unsigned __int16 v3; // w26
+  int v4; // w19
+  __int64 (*v5)(void); // x9
+
+  v4 = *(_DWORD *)(*(_QWORD *)(v0 + 48) + 4LL * (v3 >> 12));
+  *(_DWORD *)(*(_QWORD *)(v0 + 48) + 4LL * (HIBYTE(v3) & 0xF)) = v4
+                                                               & (__int16)((__int64 (__fastcall *)(_QWORD *, __int64))loc_8B26C)(
+                                                                            v1,
+                                                                            1);
+  v5 = *(__int64 (**)(void))(v2 + 1912);
+  *v1 += 4LL;
+  return v5();
+}
+
+
+==== owner 0x64478 sub_64478 entries=49:0x64A10,50:0x663B0,52:0x663C8,55:0x663DC,57:0x68330,58:0x64A28,59:0x65C44,60:0x64A40,61:0x67350,62:0x65C5C,63:0x6646C,66:0x6548C,68:0x654A4,69:0x66CC4,72:0x6559C,74:0x655B4,75:0x66E2C,76:0x685BC,80:0x64CD8,82:0x64CF0,83:0x65F1C,84:0x64D08,85:0x67678,86:0x6646C,87:0x65F34,90:0x685B0,93:0x68144,94:0x648F8,96:0x64910,97:0x65BC0,98:0x64928,99:0x6646C,100:0x65BD8,101:0x67360,102:0x6623C ====
+HIT 0x644BC CMP             W0, #0xA7
+HIT 0x644D4 CMP             W0, #0xA8
+HIT 0x65304 CMP             W0, #0xA6
+HIT 0x658D4 CMP             W0, #0xAE
+HIT 0x658FC CMP             W0, #0xA4
+HIT 0x65924 CMP             W0, #0xAC
+HIT 0x65E50 LDR             X8, [X8,#0xA8]
+HIT 0x65E84 LDR             X8, [X8,#0xA8]
+__int64 sub_64478()
+{
+  return off_1834D8();
+}
+
+
+==== owner 0x7DC40 sub_7DC40 entries=53:0x7DC8C ====
+HIT 0x7DD00 SUB             SP, X29, #0x60 ; '`'
+HIT 0x7DD1C LDR             D8, [SP+arg_0],#0x70
+// positive sp value has been detected, the output may be wrong!
+void sub_7DC40()
+{
+  __int64 v0; // x29
+  void *v1; // x8
+
+  v1 = off_17F808;
+  *(_QWORD *)(v0 - 192) = *(_QWORD *)(*(_QWORD *)(v0 - 152) + 8LL);
+  __asm { BR              X8; loc_7DCAC }
+}
+
+
+==== owner 0x7DCC4 sub_7DCC4 entries=71:0x7DCC4 ====
+__int64 sub_7DCC4()
+{
+  return off_17F838();
+}
+
+
+==== owner 0x7DD28 sub_7DD28 entries=19:0x7DD28,21:0x7DD28 ====
+__int64 sub_7DD28()
+{
+  _QWORD *v0; // x22
+  __int64 v1; // x0
+
+  v1 = (*(__int64 (__fastcall **)(_QWORD))(*v0 + 888LL))(v0[1]);
+  return sub_7DD34(v1);
+}
+
+
+==== owner 0x7DD34 sub_7DD34 entries=14:0x62030,18:0x7DD34,20:0x62020 ====
+__int64 sub_7DD34()
+{
+  _QWORD *v0; // x22
+  __int64 v1; // x0
+
+  v1 = (*(__int64 (__fastcall **)(_QWORD))(*v0 + 888LL))(v0[1]);
+  return off_17E700(v1);
+}
+
+
+==== owner 0x7DD4C sub_7DD4C entries=31:0x7DD4C,32:0x7DD4C ====
+void sub_7DD4C()
+{
+  __int64 v0; // x21
+  __int64 v1; // x22
+  int v2; // w24
+  __int64 *v3; // x28
+  __int64 v4; // x29
+  __int64 v5; // x0
+  __int64 v6; // x10
+  char v7; // w8
+  __int64 v8; // x10
+  __int64 v9; // x0
+  __int64 *v10; // x8
+
+  v5 = operator new(0x20u);
+  v6 = *(_QWORD *)(v4 - 120);
+  v7 = *(_BYTE *)(v0 + 72);
+  *(_DWORD *)(v5 + 24) = v2;
+  *(_QWORD *)v5 = v6;
+  v8 = *(_QWORD *)(v4 - 136);
+  *(_BYTE *)(v5 + 8) = v7 ^ 0x2C;
+  *v3 = v5;
+  *(_QWORD *)(v5 + 16) = v8;
+  v9 = operator new(0x18u);
+  v10 = *(__int64 **)(v4 - 128);
+  *(_QWORD *)v9 = v1;
+  *(_BYTE *)(v9 + 16) = 0;
+  *v10 = v9;
+  JUMPOUT(0x7DD94);
+}
+

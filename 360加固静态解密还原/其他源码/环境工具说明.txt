@@ -1,0 +1,2 @@
+IDA路径："D:\IDA Professional 9.3\ida.exe"
+设备上已经安装AndroidSudio，因此拥有java，AndroidSDK等所有依赖的完整环境，并且模拟器已经链接方便你测试

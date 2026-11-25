@@ -1,0 +1,1 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([["Suvg"],{Suvg:function(t,e,n){"use strict";n.r(e);var u=n("KHd+"),l=Object(u.a)({},function(){var t=this.$createElement;return(this._self._c||t)("router-link",{attrs:{to:"mym"}})},[],!1,null,null,null);l.options.__file="mym.vue",e.default=l.exports}}]);

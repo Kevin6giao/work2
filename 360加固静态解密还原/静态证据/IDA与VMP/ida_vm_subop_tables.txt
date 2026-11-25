@@ -1,0 +1,50 @@
+jpt_3FD50 ea=0x54E28 base=0x3FD54
+  0 raw=576 target=0x40654 LDR             W0, [X25,#8]; jumptable 000000000003FD50 case 0
+  1 raw=566 target=0x4062C LDR             W1, [X25,#8]; jumptable 000000000003FD50 case 1
+  2 raw=556 target=0x40604 LDR             W1, [X25,#8]; jumptable 000000000003FD50 case 2
+  3 raw=659 target=0x407A0 LDR             W0, [X25,#8]; jumptable 000000000003FD50 case 3
+  4 raw=649 target=0x40778 LDR             W1, [X25,#8]; jumptable 000000000003FD50 case 4
+  5 raw=545 target=0x405D8 LDR             W0, [X25,#8]; jumptable 000000000003FD50 case 5
+  6 raw=514 target=0x4055C LDR             W0, [X25,#8]; jumptable 000000000003FD50 case 6
+  7 raw=682 target=0x407FC LDR             X1, [X25]; jumptable 000000000003FD50 case 7
+  8 raw=669 target=0x407C8 LDR             X1, [X25]; jumptable 000000000003FD50 case 8
+  9 raw=636 target=0x40744 LDR             X1, [X25]; jumptable 000000000003FD50 case 9
+  10 raw=611 target=0x406E0 LDR             X1, [X25]; jumptable 000000000003FD50 case 10
+  11 raw=489 target=0x404F8 LDR             X1, [X25]; jumptable 000000000003FD50 case 11
+  12 raw=586 target=0x4067C LDR             X1, [X25]; jumptable 000000000003FD50 case 12
+jpt_3FCE4 ea=0x54E0C base=0x3FCE8
+  0 raw=300 target=0x40198 LDR             X1, [X3]; jumptable 000000000003FCE4 case 0
+  1 raw=288 target=0x40168 LDR             X1, [X0]; jumptable 000000000003FCE4 case 1
+  2 raw=284 target=0x40158 LDR             X0, [X19,X23]; jumptable 000000000003FCE4 cases 2,9-12
+  3 raw=267 target=0x40114 LDR             W0, [X0,#8]; jumptable 000000000003FCE4 case 3
+  4 raw=250 target=0x400D0 LDR             W0, [X0,#8]; jumptable 000000000003FCE4 case 4
+  5 raw=234 target=0x40090 LDR             W1, [X3,#8]; jumptable 000000000003FCE4 case 5
+  6 raw=218 target=0x40050 LDR             W1, [X3,#8]; jumptable 000000000003FCE4 case 6
+  7 raw=214 target=0x40040 LDR             D0, [X19,X23]; jumptable 000000000003FCE4 case 7
+  8 raw=312 target=0x401C8 LDR             S0, [X19,X23]; jumptable 000000000003FCE4 case 8
+  9 raw=284 target=0x40158 LDR             X0, [X19,X23]; jumptable 000000000003FCE4 cases 2,9-12
+  10 raw=284 target=0x40158 LDR             X0, [X19,X23]; jumptable 000000000003FCE4 cases 2,9-12
+  11 raw=284 target=0x40158 LDR             X0, [X19,X23]; jumptable 000000000003FCE4 cases 2,9-12
+  12 raw=284 target=0x40158 LDR             X0, [X19,X23]; jumptable 000000000003FCE4 cases 2,9-12
+jpt_3FA50 ea=0x54DE8 base=0x3FA54
+  0 raw=621 target=0x40408 UBFIZ           X25, X4, #3, #0x20 ; ' '; jumptable 000000000003FA50 case 32
+  1 raw=592 target=0x40394 UBFIZ           X25, X4, #3, #0x20 ; ' '; jumptable 000000000003FA50 case 33
+  2 raw=586 target=0x4037C LDR             X0, [X19,X26]; jumptable 000000000003FA50 case 34
+  3 raw=580 target=0x40364 LDR             X0, [X19,X26]; jumptable 000000000003FA50 case 35
+  4 raw=574 target=0x4034C LDR             X0, [X19,X26]; jumptable 000000000003FA50 case 36
+  5 raw=568 target=0x40334 LDR             X0, [X19,X26]; jumptable 000000000003FA50 case 37
+  6 raw=539 target=0x402C0 UBFIZ           X25, X4, #3, #0x20 ; ' '; jumptable 000000000003FA50 case 38
+  7 raw=510 target=0x4024C UBFIZ           X25, X4, #3, #0x20 ; ' '; jumptable 000000000003FA50 case 39
+  8 raw=481 target=0x401D8 UBFIZ           X25, X4, #3, #0x20 ; ' '; jumptable 000000000003FA50 case 40
+  9 raw=650 target=0x4047C UBFIZ           X25, X4, #3, #0x20 ; ' '; jumptable 000000000003FA50 case 41
+jpt_3F994 ea=0x54DD8 base=0x3F998
+  0 raw=341 target=0x3FEEC LDR             X0, [X19,X24]; jumptable 000000000003F994 case 1
+  1 raw=337 target=0x3FEDC LDR             X0, [X19,X24]; jumptable 000000000003F994 case 2
+  2 raw=-196 target=0x3F688 FMOV            W0, S8; jumptable 000000000003F994 default case, cases 3,5-7
+  3 raw=333 target=0x3FECC LDR             X0, [X19,X24]; jumptable 000000000003F994 case 4
+  4 raw=-196 target=0x3F688 FMOV            W0, S8; jumptable 000000000003F994 default case, cases 3,5-7
+  5 raw=-196 target=0x3F688 FMOV            W0, S8; jumptable 000000000003F994 default case, cases 3,5-7
+  6 raw=-196 target=0x3F688 FMOV            W0, S8; jumptable 000000000003F994 default case, cases 3,5-7
+  7 raw=329 target=0x3FEBC LDR             X0, [X19,X24]; jumptable 000000000003F994 case 8
+  8 raw=621 target=0x4034C LDR             X0, [X19,X26]; jumptable 000000000003FA50 case 36
+  9 raw=592 target=0x402D8 CMP             W0, #2

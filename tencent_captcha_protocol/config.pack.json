@@ -1,0 +1,17 @@
+{
+  "_clash_proxy": "HTTP 代理。环境变量 CLASH_PROXY、HY_PROXY 优先。",
+  "clash_proxy": "http://127.0.0.1:10818",
+  "_headless": "无头模式。环境变量 HY_HEADLESS 优先。",
+  "headless": false,
+  "_birth_date": "年龄认证日期，格式 YYYY-MM-DD。",
+  "birth_date": "2000-08-01",
+  "_email_channel": "同目录模块名，不含扩展名。把 email_channel.py 发给 AI，按你自己的邮箱接口只改这两个函数：make_mailbox() 返回 (邮箱, meta)；wait_code(meta, timeout) 返回 6 位验证码或 None。meta 可含 password。不要改其它文件，代码开头不要写注释。",
+  "email_channel": "email_channel",
+  "_email_timeout": "等待验证码的秒数。",
+  "email_timeout": 180,
+  "_captcha_attempts": "滑块重试次数。",
+  "captcha_attempts": 12,
+  "site": "https://aistudio.tencent.ai",
+  "api_host": "https://api.hy.tencent.ai",
+  "captcha_appid": ""
+}

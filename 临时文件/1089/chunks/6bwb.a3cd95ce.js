@@ -1,0 +1,1 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([["6bwb"],{"6bwb":function(n,e,i){"use strict";i.r(e);var t=i("KHd+"),u=Object(t.a)({},function(n,e){return(0,e._c)("div",{staticStyle:{padding:"30px"}},[e._v("\n  index哈哈哈哈哈哈哈哈\n")])},[],!0,null,null,null);u.options.__file="index.vue",e.default=u.exports}}]);

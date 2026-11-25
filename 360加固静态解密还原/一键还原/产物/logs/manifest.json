@@ -1,0 +1,378 @@
+{
+  "tool": "android-packer-static-recovery/one_click_restore.py",
+  "static_only": true,
+  "input": {
+    "kind": "apk",
+    "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\input\\demo.apk",
+    "size": 4529216,
+    "sha256": "d0750189ac34ef42649e33a45419000aeb673b0ec14a35190c1d2b4b9e392314",
+    "original_path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\demo.apk"
+  },
+  "workspace": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物",
+  "extracted": [
+    {
+      "zip_name": "assets/.jgapp",
+      "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\extracted\\assets\\.jgapp",
+      "size": 16,
+      "sha256": "24c712b546aa115ddcc36a73759768a23099a7e51d2a04237669679ed1260063"
+    },
+    {
+      "zip_name": "assets/libjiagu.so",
+      "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\extracted\\assets\\libjiagu.so",
+      "size": 866596,
+      "sha256": "fff1994d5bd8363b0db47eaf85c922d70c94fa8b4386e8799517a64d034dbf80"
+    },
+    {
+      "zip_name": "assets/libjiagu_a64.so",
+      "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\extracted\\assets\\libjiagu_a64.so",
+      "size": 1171680,
+      "sha256": "0b4e209b745051ea7448d6a65ae959245b05d91bd612940de806b2c00cd55ac3"
+    },
+    {
+      "zip_name": "assets/libjiagu_x64.so",
+      "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\extracted\\assets\\libjiagu_x64.so",
+      "size": 852728,
+      "sha256": "cb51277efbc34726f2f5cce489fa97939b73bd3da036d7824f80e0cbbc22784c"
+    },
+    {
+      "zip_name": "assets/libjiagu_x86.so",
+      "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\extracted\\assets\\libjiagu_x86.so",
+      "size": 763196,
+      "sha256": "bf715fd5ccdee83964f7d67540287f9e98db34c960f6680f48a2c82e1763216a"
+    },
+    {
+      "zip_name": "classes.dex",
+      "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\extracted\\classes.dex",
+      "size": 1338620,
+      "sha256": "68277db8b1a0d18e0eb958eec58c3762dea9fcc11841418b99774c1f2d855f64"
+    },
+    {
+      "zip_name": "lib/arm64-v8a/libtoolChecker.so",
+      "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\extracted\\lib\\arm64-v8a\\libtoolChecker.so",
+      "size": 5512,
+      "sha256": "eeb2317e649e287b836b5e5c30cb07700f9eb900a53c297a3823592f15aa6352"
+    },
+    {
+      "zip_name": "lib/armeabi-v7a/libtoolChecker.so",
+      "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\extracted\\lib\\armeabi-v7a\\libtoolChecker.so",
+      "size": 3944,
+      "sha256": "0ab4d927080abf32ea03ac08f05d168415701871641bcf2e4d3653bd8ad8b56e"
+    },
+    {
+      "zip_name": "lib/x86/libtoolChecker.so",
+      "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\extracted\\lib\\x86\\libtoolChecker.so",
+      "size": 4292,
+      "sha256": "276bbe8af8ecac19371962a448a112897a5bc5077ed21d30f6f37c134b36981a"
+    },
+    {
+      "zip_name": "lib/x86_64/libtoolChecker.so",
+      "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\extracted\\lib\\x86_64\\libtoolChecker.so",
+      "size": 5416,
+      "sha256": "d45212dc93e3e488802906f9dbbd1698bcf70fb30a12d2d108b1e60211ea3cc9"
+    }
+  ],
+  "real_so": {
+    "mask": 92,
+    "block_sizes": [
+      336,
+      6312,
+      150384,
+      432
+    ],
+    "raw_elf_offset": 157481,
+    "phoff": 64,
+    "phnum": 6,
+    "source": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\extracted\\assets\\libjiagu_a64.so",
+    "source_sha256": "0b4e209b745051ea7448d6a65ae959245b05d91bd612940de806b2c00cd55ac3",
+    "cipher_offset": 402240,
+    "cipher_size": 766160,
+    "config_offset": 1168400,
+    "config_size": 1062,
+    "derived_key_sha256": "46537df35d0d7e33cb53ec19238c63eb18751d464fbb4eb6f3f66707c3f82018",
+    "key_size": 10,
+    "prga_i0": 3,
+    "prga_j0": 5,
+    "output_sha256": "0f1be714bcd9a87382716f762f5d1f36026d73aa7a12c5e7cfda2d2a0fe4a27d",
+    "output_size": 1589696
+  },
+  "dex": {
+    "qh_logical_end": 14996,
+    "raw_config_size": 1211,
+    "raw_config_sha256": "e5a1ae9c1a82cf206d14166ec895a28dbf5fb8667aecad487a68cf85e57c59a0",
+    "derived_key_sha256": "843ff1f4b3aac22d6b0d8c81603629fbf84449302f3315f194b0e3b74c4f4013",
+    "header_mask": 16,
+    "records": [
+      {
+        "id": 1,
+        "mode": "RC4+LZMA",
+        "record_length": 1273082,
+        "encrypted_length": 1273078,
+        "memory_sha256": "7b90ba8392cc3ea35a90aabcb992849a4ba7e44d0ef76c3b964fe914e37a08fc",
+        "output": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\recovered\\dex\\classes1_decrypted.dex",
+        "size": 4398236,
+        "sha256": "ddc05521615d7c4f537832dd5360291b22b4f9a762f023b515c8e44f3dc8294d",
+        "map_count": 18,
+        "signature": "238d3afd8b61cfebd456e4a4f019e59638770224",
+        "adler32": "c502955c"
+      },
+      {
+        "id": 2,
+        "mode": "RC4+LZMA",
+        "record_length": 49306,
+        "encrypted_length": 49302,
+        "memory_sha256": "cac54d9acb68f040b2b258fc2556aa9411cc6d1e8193a43694d3324940c27b83",
+        "output": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\recovered\\dex\\classes2_decrypted.dex",
+        "size": 93504,
+        "sha256": "e5c2f6f5282adba00da2c5229078d7d84b920eb522c59b3b07e2d8a8b4bd15bb",
+        "map_count": 17,
+        "signature": "283f203f217545feaec2c81311f6a57ecb137c5d",
+        "adler32": "e6c61a60"
+      }
+    ]
+  },
+  "vmp": [
+    {
+      "lm_offset": 4372600,
+      "lm_version": 3,
+      "lm_xor_key": 49,
+      "table_size": 25600,
+      "table_rows": 100,
+      "permutation_rows": 100,
+      "table_sha256": "0f258066c9c93132e8dc920f6a05f55c51021adc98f2d5081512b0f75f006055",
+      "methods": [
+        {
+          "record_index": 0,
+          "method_idx": 1891,
+          "class": "Lcom/dev/demo/MainActivity;",
+          "method": "onCreate",
+          "group": 2,
+          "code_off": 3649744,
+          "selector": 105,
+          "table_row": 5,
+          "method_key": 168,
+          "fvp": 1,
+          "registers_size": 3,
+          "ins_size": 2,
+          "insns_size": 40,
+          "trace": [
+            {
+              "pc": 0,
+              "vm_opcode": 155,
+              "kind": "invoke-static",
+              "method_idx": 6283,
+              "target": "Lcom/stub/StubApp;->mark",
+              "registers": []
+            },
+            {
+              "pc": 3,
+              "vm_opcode": 218,
+              "kind": "invoke-super",
+              "method_idx": 269,
+              "target": "Landroid/app/Activity;->onCreate",
+              "registers": [
+                1,
+                2
+              ]
+            },
+            {
+              "pc": 6,
+              "vm_opcode": 166,
+              "kind": "sget",
+              "field_idx": 816,
+              "dst": 2
+            },
+            {
+              "pc": 8,
+              "vm_opcode": 102,
+              "kind": "invoke-virtual",
+              "method_idx": 1892,
+              "target": "Lcom/dev/demo/MainActivity;->setContentView",
+              "registers": [
+                1,
+                2
+              ]
+            },
+            {
+              "pc": 11,
+              "vm_opcode": 166,
+              "kind": "sget",
+              "field_idx": 815,
+              "dst": 2
+            },
+            {
+              "pc": 13,
+              "vm_opcode": 102,
+              "kind": "invoke-virtual",
+              "method_idx": 1890,
+              "target": "Lcom/dev/demo/MainActivity;->findViewById",
+              "registers": [
+                1,
+                2
+              ]
+            },
+            {
+              "pc": 16,
+              "vm_opcode": 23,
+              "kind": "move-result-object",
+              "dst": 2
+            },
+            {
+              "pc": 17,
+              "vm_opcode": 74,
+              "kind": "check-cast",
+              "type_idx": 153,
+              "reg": 2
+            },
+            {
+              "pc": 19,
+              "vm_opcode": 142,
+              "kind": "iput-object",
+              "field_idx": 793,
+              "src": 2,
+              "obj": 1
+            },
+            {
+              "pc": 21,
+              "vm_opcode": 166,
+              "kind": "sget",
+              "field_idx": 814,
+              "dst": 2
+            },
+            {
+              "pc": 23,
+              "vm_opcode": 102,
+              "kind": "invoke-virtual",
+              "method_idx": 1890,
+              "target": "Lcom/dev/demo/MainActivity;->findViewById",
+              "registers": [
+                1,
+                2
+              ]
+            },
+            {
+              "pc": 26,
+              "vm_opcode": 23,
+              "kind": "move-result-object",
+              "dst": 2
+            },
+            {
+              "pc": 27,
+              "vm_opcode": 74,
+              "kind": "check-cast",
+              "type_idx": 152,
+              "reg": 2
+            },
+            {
+              "pc": 29,
+              "vm_opcode": 142,
+              "kind": "iput-object",
+              "field_idx": 792,
+              "src": 2,
+              "obj": 1
+            },
+            {
+              "pc": 31,
+              "vm_opcode": 211,
+              "kind": "new-instance",
+              "type_idx": 474,
+              "dst": 0
+            },
+            {
+              "pc": 33,
+              "vm_opcode": 49,
+              "kind": "invoke-direct",
+              "method_idx": 1885,
+              "target": "Lcom/dev/demo/MainActivity$1;-><init>",
+              "registers": [
+                0,
+                1
+              ]
+            },
+            {
+              "pc": 36,
+              "vm_opcode": 102,
+              "kind": "invoke-virtual",
+              "method_idx": 624,
+              "target": "Landroid/widget/Button;->setOnClickListener",
+              "registers": [
+                2,
+                0
+              ]
+            },
+            {
+              "pc": 39,
+              "vm_opcode": 89,
+              "kind": "return-void"
+            }
+          ]
+        }
+      ],
+      "output": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\recovered\\dex\\classes1_full_restore.dex",
+      "size": 4398236,
+      "sha256": "788bcef414066dbde212e675c170ae1dd6844acbf16622bffd76f0309b0e5e4d",
+      "map_count": 18,
+      "signature": "2da15bcd5acccf2c5c631f2e6ac8e03d89b9304a",
+      "adler32": "dfb574c1"
+    },
+    {
+      "lm_offset": 67888,
+      "lm_version": 3,
+      "lm_xor_key": 80,
+      "table_size": 25600,
+      "table_rows": 100,
+      "permutation_rows": 100,
+      "table_sha256": "3e863092930b216ecd3e808ba53315c14f586dac913e11573eb0f458b87d1bbd",
+      "methods": [],
+      "output": null,
+      "size": 93504,
+      "sha256": "e5c2f6f5282adba00da2c5229078d7d84b920eb522c59b3b07e2d8a8b4bd15bb",
+      "map_count": 17,
+      "signature": "283f203f217545feaec2c81311f6a57ecb137c5d",
+      "adler32": "e6c61a60"
+    }
+  ],
+  "outputs": [
+    {
+      "kind": "real-so",
+      "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\recovered\\so\\real_loader_a64.so",
+      "size": 1589696,
+      "sha256": "0f1be714bcd9a87382716f762f5d1f36026d73aa7a12c5e7cfda2d2a0fe4a27d"
+    },
+    {
+      "kind": "real-dex",
+      "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\recovered\\dex\\classes1_decrypted.dex",
+      "size": 4398236,
+      "sha256": "ddc05521615d7c4f537832dd5360291b22b4f9a762f023b515c8e44f3dc8294d"
+    },
+    {
+      "kind": "real-dex",
+      "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\recovered\\dex\\classes2_decrypted.dex",
+      "size": 93504,
+      "sha256": "e5c2f6f5282adba00da2c5229078d7d84b920eb522c59b3b07e2d8a8b4bd15bb"
+    },
+    {
+      "kind": "vmp-restored-dex",
+      "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\recovered\\dex\\classes1_full_restore.dex",
+      "size": 4398236,
+      "sha256": "788bcef414066dbde212e675c170ae1dd6844acbf16622bffd76f0309b0e5e4d"
+    },
+    {
+      "kind": "vmp-table",
+      "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\recovered\\vmp\\classes1\\opcode_row_05.bin",
+      "size": 256,
+      "sha256": "7ac16186f62556165c789a6f14c24502e13c3b3cb51fc950fded0fac3fcee9a9"
+    },
+    {
+      "kind": "vmp-table",
+      "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\recovered\\vmp\\classes1\\opcode_table_all.bin",
+      "size": 25600,
+      "sha256": "0f258066c9c93132e8dc920f6a05f55c51021adc98f2d5081512b0f75f006055"
+    },
+    {
+      "kind": "vmp-table",
+      "path": "D:\\Desktop\\360jiagu\\打包\\一键还原\\产物\\recovered\\vmp\\classes2\\opcode_table_all.bin",
+      "size": 25600,
+      "sha256": "3e863092930b216ecd3e808ba53315c14f586dac913e11573eb0f458b87d1bbd"
+    }
+  ]
+}

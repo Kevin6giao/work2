@@ -1,0 +1,295 @@
+
+==== RAW-DECODE 0x8B3D8..0x8B540 ====
+0x8B3D8  487b7478  LDRH            W8, [X26,X20,LSL#1]
+0x8B3DC  097d0853  LSR             W9, W8, #8
+0x8B3E0  36030034  CBZ             W22, loc_8B444
+0x8B3E4  000080d2  MOV             X0, #0
+0x8B3E8  1f0000f1  CMP             X0, #0
+0x8B3EC  800000b4  CBZ             X0, loc_8B3FC
+0x8B3F0  ffffffff  <decode-failed>
+0x8B3F4  ffffffff  <decode-failed>
+0x8B3F8  ffffffff  <decode-failed>
+0x8B3FC  08080010  ADR             X8, loc_8B4FC
+0x8B400  08b103d1  SUB             X8, X8, #0xEC
+0x8B404  fe0340f9  LDR             X30, [SP]
+0x8B408  fe0308aa  MOV             X30, X8
+0x8B40C  c0035fd6  RET
+0x8B410  487b7478  LDRH            W8, [X26,X20,LSL#1]
+0x8B414  29b90311  ADD             W9, W9, #0xEE
+0x8B418  aa058052  MOV             W10, #0x2D ; '-'
+0x8B41C  ab0f8052  MOV             W11, #0x7D ; '}'
+0x8B420  2c1d0012  AND             W12, W9, #0xFF
+0x8B424  8c010a4a  EOR             W12, W12, W10
+0x8B428  2d010b4a  EOR             W13, W9, W11
+0x8B42C  3f011f72  TST             W9, #2
+0x8B430  08b90311  ADD             W8, W8, #0xEE
+0x8B434  89018d1a  CSEL            W9, W12, W13, EQ
+0x8B438  08040837  TBNZ            W8, #1, loc_8B4B8
+0x8B43C  081d0012  AND             W8, W8, #0xFF
+0x8B440  1c000014  B               loc_8B4B0
+0x8B444  6c224039  LDRB            W12, [X19,#8]
+0x8B448  000080d2  MOV             X0, #0
+0x8B44C  1f0000f1  CMP             X0, #0
+0x8B450  800000b4  CBZ             X0, loc_8B460
+0x8B454  ffffffff  <decode-failed>
+0x8B458  ffffffff  <decode-failed>
+0x8B45C  ffffffff  <decode-failed>
+0x8B460  08080010  ADR             X8, loc_8B560
+0x8B464  08b103d1  SUB             X8, X8, #0xEC
+0x8B468  fe0340f9  LDR             X30, [SP,#arg_0]
+0x8B46C  fe0308aa  MOV             X30, X8
+0x8B470  c0035fd6  RET
+0x8B474  88fa7fd3  LSL             X8, X20, #1
+0x8B478  6d224039  LDRB            W13, [X19,#8]
+0x8B47C  486b6838  LDRB            W8, [X26,X8]
+0x8B480  29010c4b  SUB             W9, W9, W12
+0x8B484  ea1a8052  MOV             W10, #0xD7
+0x8B488  4b1a8052  MOV             W11, #0xD2
+0x8B48C  3f011b72  TST             W9, #0x20
+0x8B490  2c1d0012  AND             W12, W9, #0xFF
+0x8B494  0d010d4b  SUB             W13, W8, W13
+0x8B498  68018a1a  CSEL            W8, W11, W10, EQ
+0x8B49C  09010c4a  EOR             W9, W8, W12
+0x8B4A0  a81d0012  AND             W8, W13, #0xFF
+0x8B4A4  6d002837  TBNZ            W13, #5, loc_8B4B0
+0x8B4A8  0a010b4a  EOR             W10, W8, W11
+0x8B4AC  05000014  B               loc_8B4C0
+0x8B4B0  0a010a4a  EOR             W10, W8, W10
+0x8B4B4  03000014  B               loc_8B4C0
+0x8B4B8  08010b4a  EOR             W8, W8, W11
+0x8B4BC  0a3d0012  AND             W10, W8, #0xFFFF
+0x8B4C0  000080d2  MOV             X0, #0
+0x8B4C4  1f0000f1  CMP             X0, #0
+0x8B4C8  600000b4  CBZ             X0, loc_8B4D4
+0x8B4CC  ff430091  ADD             SP, SP, #0x10
+0x8B4D0  ff430091  ADD             SP, SP, #0x10
+0x8B4D4  08080010  ADR             X8, loc_8B5D4
+0x8B4D8  08b103d1  SUB             X8, X8, #0xEC
+0x8B4DC  fe0340f9  LDR             X30, [SP,#-0x20+arg_20]
+0x8B4E0  fe0308aa  MOV             X30, X8
+0x8B4E4  c0035fd6  RET
+0x8B4E8  68224039  LDRB            W8, [X19,#8]
+0x8B4EC  2b1740f9  LDR             X11, [X25,#0x28]
+0x8B4F0  ec2740f9  LDR             X12, [SP,#arg_48]
+0x8B4F4  7f010ceb  CMP             X11, X12
+0x8B4F8  81010054  B.NE            loc_8B528
+0x8B4FC  f37b49a9  LDP             X19, X30, [SP,#arg_90]
+0x8B500  f55348a9  LDP             X21, X20, [SP,#arg_80]
+0x8B504  f75b47a9  LDP             X23, X22, [SP,#arg_70]
+0x8B508  f96346a9  LDP             X25, X24, [SP,#arg_60]
+0x8B50C  fa2b40f9  LDR             X26, [SP,#arg_50]
+0x8B510  4a1d0012  AND             W10, W10, #0xFF
+0x8B514  2a211833  BFI             W10, W9, #8, #9
+0x8B518  081d1833  BFI             W8, W8, #8, #8
+0x8B51C  00010a4a  EOR             W0, W8, W10
+0x8B520  ff830291  ADD             SP, SP, #0xA0
+0x8B524  c0035fd6  RET
+0x8B528  2291fe97  BL              __stack_chk_fail
+0x8B52C  ff8302d1  SUB             SP, SP, #0xA0
+0x8B530  fa2b00f9  STR             X26, [SP,#0x50]
+0x8B534  f96306a9  STP             X25, X24, [SP,#0x60]
+0x8B538  f75b07a9  STP             X23, X22, [SP,#0x70]
+0x8B53C  f55308a9  STP             X21, X20, [SP,#0x80]
+
+==== RAW-DECODE 0x8B52C..0x8B850 ====
+0x8B52C  ff8302d1  SUB             SP, SP, #0xA0
+0x8B530  fa2b00f9  STR             X26, [SP,#0x50]
+0x8B534  f96306a9  STP             X25, X24, [SP,#0x60]
+0x8B538  f75b07a9  STP             X23, X22, [SP,#0x70]
+0x8B53C  f55308a9  STP             X21, X20, [SP,#0x80]
+0x8B540  f37b09a9  STP             X19, X30, [SP,#0x90]
+0x8B544  59d03bd5  MRS             X25, TPIDR_EL0
+0x8B548  281740f9  LDR             X8, [X25,#0x28]
+0x8B54C  f30300aa  MOV             X19, X0
+0x8B550  f40301aa  MOV             X20, X1
+0x8B554  e82700f9  STR             X8, [SP,#0x48]
+0x8B558  1a0040f9  LDR             X26, [X0]
+0x8B55C  f94cff97  BL              sub_5E940
+0x8B560  c80d8052  MOV             W8, #0x6E ; 'n'
+0x8B564  e8030139  STRB            W8, [SP,#0x40]
+0x8B568  e8171f32  MOV             W8, #0x7E ; '~'
+0x8B56C  e8070139  STRB            W8, [SP,#0x41]
+0x8B570  e80f1d32  MOV             W8, #0x78 ; 'x'
+0x8B574  e80b0139  STRB            W8, [SP,#0x42]
+0x8B578  ff0f0139  STRB            WZR, [SP,#0x43]
+0x8B57C  e8034139  LDRB            W8, [SP,#0x40]
+0x8B580  f50300aa  MOV             X21, X0
+0x8B584  e0030191  ADD             X0, SP, #0x40 ; '@'
+0x8B588  08210051  SUB             W8, W8, #8
+0x8B58C  e8030139  STRB            W8, [SP,#0x40]
+0x8B590  e8074139  LDRB            W8, [SP,#0x41]
+0x8B594  08210051  SUB             W8, W8, #8
+0x8B598  e8070139  STRB            W8, [SP,#0x41]
+0x8B59C  e80b4139  LDRB            W8, [SP,#0x42]
+0x8B5A0  08210051  SUB             W8, W8, #8
+0x8B5A4  e80b0139  STRB            W8, [SP,#0x42]
+0x8B5A8  ee90fe97  BL              strlen
+0x8B5AC  f60300aa  MOV             X22, X0
+0x8B5B0  1f5800f1  CMP             X0, #0x16
+0x8B5B4  c8000054  B.HI            loc_8B5CC
+0x8B5B8  c87a1f53  LSL             W8, W22, #1
+0x8B5BC  e9230091  ADD             X9, SP, #8
+0x8B5C0  e8230039  STRB            W8, [SP,#8]
+0x8B5C4  370140b2  ORR             X23, X9, #1
+0x8B5C8  09000014  B               loc_8B5EC
+0x8B5CC  c8420091  ADD             X8, X22, #0x10
+0x8B5D0  18ed7c92  AND             X24, X8, #0xFFFFFFFFFFFFFFF0
+0x8B5D4  e00318aa  MOV             X0, X24
+0x8B5D8  d28dfe97  BL              j__Znwm; operator new(ulong)
+0x8B5DC  f70300aa  MOV             X23, X0
+0x8B5E0  080340b2  ORR             X8, X24, #1
+0x8B5E4  f60301a9  STP             X22, X0, [SP,#0x10]
+0x8B5E8  e80700f9  STR             X8, [SP,#8]
+0x8B5EC  e1030191  ADD             X1, SP, #0x40 ; '@'
+0x8B5F0  e00317aa  MOV             X0, X23
+0x8B5F4  e20316aa  MOV             X2, X22
+0x8B5F8  c290fe97  BL              memcpy
+0x8B5FC  ff6a3638  STRB            WZR, [X23,X22]
+0x8B600  a80240f9  LDR             X8, [X21]
+0x8B604  e1230091  ADD             X1, SP, #8
+0x8B608  e00315aa  MOV             X0, X21
+0x8B60C  f6830091  ADD             X22, SP, #0x20 ; ' '
+0x8B610  090d40f9  LDR             X9, [X8,#0x18]
+0x8B614  e8830091  ADD             X8, SP, #0x20 ; ' '
+0x8B618  20013fd6  BLR             X9
+0x8B61C  48078052  MOV             W8, #0x3A ; ':'
+0x8B620  e8e30039  STRB            W8, [SP,#0x38]
+0x8B624  ffe70039  STRB            WZR, [SP,#0x39]
+0x8B628  e8e34039  LDRB            W8, [SP,#0x38]
+0x8B62C  e0e30091  ADD             X0, SP, #0x38 ; '8'
+0x8B630  08250051  SUB             W8, W8, #9
+0x8B634  e8e30039  STRB            W8, [SP,#0x38]
+0x8B638  ca90fe97  BL              strlen
+0x8B63C  f7834039  LDRB            W23, [SP,#0x20]
+0x8B640  e8d742a9  LDP             X8, X21, [SP,#0x28]
+0x8B644  c90240b2  ORR             X9, X22, #1
+0x8B648  e1e30091  ADD             X1, SP, #0x38 ; '8'
+0x8B64C  eafe41d3  LSR             X10, X23, #1
+0x8B650  ff020072  TST             W23, #1
+0x8B654  4a01889a  CSEL            X10, X10, X8, EQ
+0x8B658  2801959a  CSEL            X8, X9, X21, EQ
+0x8B65C  5f0100eb  CMP             X10, X0
+0x8B660  e9979f1a  CSET            W9, HI
+0x8B664  02808a9a  CSEL            X2, X0, X10, HI
+0x8B668  e00308aa  MOV             X0, X8
+0x8B66C  36219f5a  CSINV           W22, W9, WZR, CS
+0x8B670  e48cfe97  BL              memcmp
+0x8B674  1f000071  CMP             W0, #0
+0x8B678  d602801a  CSEL            W22, W22, W0, EQ
+0x8B67C  77000036  TBZ             W23, #0, loc_8B688
+0x8B680  e00315aa  MOV             X0, X21
+0x8B684  a78ffe97  BL              j__ZdlPv; operator delete(void *)
+0x8B688  e8234039  LDRB            W8, [SP,#8]
+0x8B68C  68000036  TBZ             W8, #0, loc_8B698
+0x8B690  e00f40f9  LDR             X0, [SP,#0x18]
+0x8B694  a38ffe97  BL              j__ZdlPv; operator delete(void *)
+0x8B698  487b7478  LDRH            W8, [X26,X20,LSL#1]
+0x8B69C  097d0853  LSR             W9, W8, #8
+0x8B6A0  16030034  CBZ             W22, loc_8B700
+0x8B6A4  000080d2  MOV             X0, #0
+0x8B6A8  1f0000f1  CMP             X0, #0
+0x8B6AC  800000b4  CBZ             X0, loc_8B6BC
+0x8B6B0  ffffffff  <decode-failed>
+0x8B6B4  ffffffff  <decode-failed>
+0x8B6B8  ffffffff  <decode-failed>
+0x8B6BC  08080010  ADR             X8, loc_8B7BC
+0x8B6C0  08b103d1  SUB             X8, X8, #0xEC
+0x8B6C4  fe0340f9  LDR             X30, [SP]
+0x8B6C8  fe0308aa  MOV             X30, X8
+0x8B6CC  c0035fd6  RET
+0x8B6D0  487b7478  LDRH            W8, [X26,X20,LSL#1]
+0x8B6D4  29c10311  ADD             W9, W9, #0xF0
+0x8B6D8  ca058052  MOV             W10, #0x2E ; '.'
+0x8B6DC  2b1d0012  AND             W11, W9, #0xFF
+0x8B6E0  6b010a4a  EOR             W11, W11, W10
+0x8B6E4  2c151f52  EOR             W12, W9, #0x7E ; '~'
+0x8B6E8  3f010072  TST             W9, #1
+0x8B6EC  08c10311  ADD             W8, W8, #0xF0
+0x8B6F0  69018c1a  CSEL            W9, W11, W12, EQ
+0x8B6F4  08040037  TBNZ            W8, #0, loc_8B774
+0x8B6F8  081d0012  AND             W8, W8, #0xFF
+0x8B6FC  1c000014  B               loc_8B76C
+0x8B700  6c224039  LDRB            W12, [X19,#8]
+0x8B704  000080d2  MOV             X0, #0
+0x8B708  1f0000f1  CMP             X0, #0
+0x8B70C  800000b4  CBZ             X0, loc_8B71C
+0x8B710  ffffffff  <decode-failed>
+0x8B714  ffffffff  <decode-failed>
+0x8B718  ffffffff  <decode-failed>
+0x8B71C  08080010  ADR             X8, loc_8B81C
+0x8B720  08b103d1  SUB             X8, X8, #0xEC
+0x8B724  fe0340f9  LDR             X30, [SP,#arg_0]
+0x8B728  fe0308aa  MOV             X30, X8
+0x8B72C  c0035fd6  RET
+0x8B730  88fa7fd3  LSL             X8, X20, #1
+0x8B734  6d224039  LDRB            W13, [X19,#8]
+0x8B738  486b6838  LDRB            W8, [X26,X8]
+0x8B73C  29010c4b  SUB             W9, W9, W12
+0x8B740  ea1c8052  MOV             W10, #0xE7
+0x8B744  4b1c8052  MOV             W11, #0xE2
+0x8B748  3f011c72  TST             W9, #0x10
+0x8B74C  2c1d0012  AND             W12, W9, #0xFF
+0x8B750  0d010d4b  SUB             W13, W8, W13
+0x8B754  68018a1a  CSEL            W8, W11, W10, EQ
+0x8B758  09010c4a  EOR             W9, W8, W12
+0x8B75C  a81d0012  AND             W8, W13, #0xFF
+0x8B760  6d002037  TBNZ            W13, #4, loc_8B76C
+0x8B764  0a010b4a  EOR             W10, W8, W11
+0x8B768  05000014  B               loc_8B77C
+0x8B76C  0a010a4a  EOR             W10, W8, W10
+0x8B770  03000014  B               loc_8B77C
+0x8B774  08151f52  EOR             W8, W8, #0x7E ; '~'
+0x8B778  0a3d0012  AND             W10, W8, #0xFFFF
+0x8B77C  000080d2  MOV             X0, #0
+0x8B780  1f0000f1  CMP             X0, #0
+0x8B784  600000b4  CBZ             X0, loc_8B790
+0x8B788  ff430091  ADD             SP, SP, #0x10
+0x8B78C  ff430091  ADD             SP, SP, #0x10
+0x8B790  08080010  ADR             X8, loc_8B890
+0x8B794  08b103d1  SUB             X8, X8, #0xEC
+0x8B798  fe0340f9  LDR             X30, [SP,#-0x20+arg_20]
+0x8B79C  fe0308aa  MOV             X30, X8
+0x8B7A0  c0035fd6  RET
+0x8B7A4  68224039  LDRB            W8, [X19,#8]
+0x8B7A8  2b1740f9  LDR             X11, [X25,#0x28]
+0x8B7AC  ec2740f9  LDR             X12, [SP,#arg_48]
+0x8B7B0  7f010ceb  CMP             X11, X12
+0x8B7B4  81010054  B.NE            loc_8B7E4
+0x8B7B8  f37b49a9  LDP             X19, X30, [SP,#arg_90]
+0x8B7BC  f55348a9  LDP             X21, X20, [SP,#arg_80]
+0x8B7C0  f75b47a9  LDP             X23, X22, [SP,#arg_70]
+0x8B7C4  f96346a9  LDP             X25, X24, [SP,#arg_60]
+0x8B7C8  fa2b40f9  LDR             X26, [SP,#arg_50]
+0x8B7CC  4a1d0012  AND             W10, W10, #0xFF
+0x8B7D0  2a211833  BFI             W10, W9, #8, #9
+0x8B7D4  081d1833  BFI             W8, W8, #8, #8
+0x8B7D8  00010a4a  EOR             W0, W8, W10
+0x8B7DC  ff830291  ADD             SP, SP, #0xA0
+0x8B7E0  c0035fd6  RET
+0x8B7E4  7390fe97  BL              __stack_chk_fail
+0x8B7E8  010000b9  STR             W1, [X0]
+0x8B7EC  c0035fd6  RET
+0x8B7F0  ff8301d1  SUB             SP, SP, #0x60
+0x8B7F4  f35300a9  STP             X19, X20, [SP,#0x60+var_60]
+0x8B7F8  940700b0  ADRP            X20, #off_17CE60@PAGE
+0x8B7FC  f30300aa  MOV             X19, X0
+0x8B800  f55b01a9  STP             X21, X22, [SP,#0x60+var_50]
+0x8B804  fe1300f9  STR             X30, [SP,#0x60+var_40]
+0x8B808  803247f9  LDR             X0, [X20,#off_17CE60@PAGEOFF]; __stack_chk_guard
+0x8B80C  610240b9  LDR             W1, [X19]
+0x8B810  000040f9  LDR             X0, [X0]
+0x8B814  e02f00f9  STR             X0, [SP,#0x60+var_8]
+0x8B818  e103f837  TBNZ            W1, #0x1F, loc_8B894
+0x8B81C  e003012a  MOV             W0, W1; fd
+0x8B820  61008052  MOV             W1, #3; cmd
+0x8B824  6f8ffe97  BL              fcntl
+0x8B828  c004f837  TBNZ            W0, #0x1F, loc_8B8C0
+0x8B82C  750240b9  LDR             W21, [X19]
+0x8B830  3503f837  TBNZ            W21, #0x1F, loc_8B894
+0x8B834  e003152a  MOV             W0, W21; fd
+0x8B838  61008052  MOV             W1, #3; cmd
+0x8B83C  698ffe97  BL              fcntl
+0x8B840  2002f837  TBNZ            W0, #0x1F, loc_8B884
+0x8B844  20008052  MOV             W0, #1
+0x8B848  ff2300f9  STR             XZR, [SP,#0x60+var_20]
+0x8B84C  e0730079  STRH            W0, [SP,#0x60+var_28]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android 加固纯静态一键还原"
+  short_description: "静态恢复 Android 壳 SO、真实 DEX 与 VMP 方法并严格验证"
+  default_prompt: "Use $android-packer-static-recovery to statically recover this authorized protected APK, run the verified one-click path when compatible, and fail closed on unsupported variants."

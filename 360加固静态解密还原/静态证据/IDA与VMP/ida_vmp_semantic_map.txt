@@ -1,0 +1,256 @@
+op=00 handler=65DBC resolved=65DBC chain=65DBC helpers=operand@65DC4,resolve_type_or_reg@65DD0,operand@65DF8 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=01 handler=67620 resolved=67620 chain=67620 helpers=field@67640,field@67790 inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=02 handler=64C08 resolved=64C5C chain=64C08>64C5C helpers=operand@64C68,operand@64C80,field@64D28 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=03 handler=6766C resolved=7C2E4 chain=6766C>7C2E4 helpers=field@7C300,field@7C350,field@7C370,field@7C3C0,field@7C3E0,field@7C454 inc=
+op=04 handler=65D98 resolved=7D984 chain=65D98>7D984 helpers=operand@7D990,operand@7D9A8,operand@7DA00,operand@7DA18,operand@7DA40,operand@7DA58,operand@7DA8C,operand@7DAA4,operand@7DAD0,operand@7DAE8 inc=ADD             X8, X8, #4;ADD             X8, X8, #4
+op=05 handler=7DC58 resolved=7DE54 chain=7DC58>7DC64>7DE54 helpers= inc=ADD             X8, X8, #1
+op=06 handler=64440 resolved=64440 chain=64440 helpers=field@6445C,invoke@6455C,invoke@64580 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #6
+op=07 handler=65718 resolved=65744 chain=65718>65744 helpers=type_op@65754,operand@6579C,resolve_type_or_reg@657A8,operand@657B4,resolve_type_or_reg@657C0,operand@65800 inc=ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=08 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=09 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=0A handler=68768 resolved=68768 chain=68768 helpers=invoke@6878C inc=ADD             X8, X8, #6;ADD             X8, X8, #0x10
+op=0B handler=62CDC resolved=62CDC chain=62CDC helpers=operand@62D60,operand@62D7C,operand@62E30 inc=ADD             X8, X8, #2;ADD             X8, X8, #4
+op=0C handler=671F8 resolved=671F8 chain=671F8 helpers=operand@67378 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=0D handler=65AC4 resolved=7C8E4 chain=65AC4>7C8E4 helpers=invoke@7C904,invoke@7C958,invoke@7C97C,invoke@7C9AC,invoke@7C9D0 inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=0E handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=0F handler=6461C resolved=6461C chain=6461C helpers=invoke@64640,field@646E8,field@64708,operand@647A8 inc=ADD             X8, X8, #6;ADD             X8, X8, #6;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=10 handler=641E4 resolved=641E4 chain=641E4 helpers=operand@64284,operand@642A0 inc=ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #6
+op=11 ERROR TypeError("in method 'next_head', argument 2 of type 'ea_t'")
+op=12 handler=651DC resolved=651DC chain=651DC helpers=field@651FC,operand@65258,operand@65270,operand@6529C,operand@652B4,field@65348,field@65368 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=13 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=14 handler=63DE8 resolved=63DE8 chain=63DE8 helpers= inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #6
+op=15 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=16 handler=67060 resolved=67078 chain=67060>67078 helpers=resolve_type_or_reg@67080,operand@67144,operand@67160,operand@67198,operand@671B4 inc=ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=17 handler=6315C resolved=6315C chain=6315C helpers=branch@631DC,branch@631EC inc=ADD             X8, X8, #2;ADD             X8, X8, #0xA;ADD             X8, X8, #2;ADD             X8, X8, #6
+op=18 handler=66794 resolved=667A0 chain=66794>667A0 helpers=field@66868,field@66888,operand@668E8,resolve_type_or_reg@668F4,operand@6691C inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #4
+op=19 handler=64FA4 resolved=7C6F4 chain=64FA4>7C6F4 helpers=invoke@7C714,invoke@7C7E8,invoke@7C80C inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10;ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=1A handler=67770 resolved=67770 chain=67770 helpers=field@67790,operand@6780C,operand@67828,operand@6785C,operand@67878,operand@678B4,resolve_type_or_reg@678C0,operand@678E8 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=1B handler=62784 resolved=62784 chain=62784 helpers=operand@62834,operand@62850 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2
+op=1C handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=1D handler=65D6C resolved=77CFC chain=65D6C>77CFC helpers=operand@77D04,resolve_type_or_reg@77E04,resolve_type_or_reg@77E14,resolve_type_or_reg@77E88 inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=1E handler=67588 resolved=675B8 chain=67588>675B8 helpers=field@675D4,field@67640 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=1F handler=64B68 resolved=64BA0 chain=64B68>64BA0 helpers=operand@64BAC,operand@64C20,operand@64C38,operand@64C68,operand@64C80,field@64D28 inc=ADD             X8, X8, #4;ADD             X8, X8, #4
+op=20 handler=66A08 resolved=66A44 chain=66A08>66A44 helpers=operand@66A98,operand@66AB0,operand@66AE0,operand@66AF8 inc=ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2
+op=21 handler=65240 resolved=65290 chain=65240>65290 helpers=operand@6529C,operand@652B4,field@65348,field@65368 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2
+op=22 ERROR TypeError("in method 'next_head', argument 2 of type 'ea_t'")
+op=23 handler=66F8C resolved=7799C chain=66F8C>7799C helpers=operand@779A4 inc=
+op=24 handler=67280 resolved=62118 chain=67280>6728C>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=25 handler=65AF0 resolved=65AFC chain=65AF0>65AFC helpers=field@65BF8,operand@65C70,resolve_type_or_reg@65C7C,operand@65C88 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=26 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=27 handler=646BC resolved=646EC chain=646BC>646EC helpers=field@64708,operand@647A8,operand@647C0,operand@647F0,operand@64808 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=28 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=29 ERROR TypeError("in method 'next_head', argument 2 of type 'ea_t'")
+op=2A handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=2B handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=2C handler=6383C resolved=6383C chain=6383C helpers= inc=ADD             X8, X8, #2
+op=2D handler=64218 resolved=64218 chain=64218 helpers=operand@64284,operand@642A0 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #6;ADD             X8, X8, #4
+op=2E handler=63D0C resolved=63D0C chain=63D0C helpers=operand@63D68,branch@63DB8 inc=ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=2F handler=62A2C resolved=62A2C chain=62A2C helpers=operand@62A38,operand@62A50,operand@62B80,operand@62B98 inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #4
+op=30 handler=68608 resolved=68614 chain=68608>68614 helpers=operand@686C8,operand@686E0,operand@68718,operand@68730,invoke@6878C inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=31 handler=6760C resolved=7C95C chain=6760C>7C95C helpers=invoke@7C97C,invoke@7C9AC,invoke@7C9D0,invoke@7CAA4,invoke@7CAC8 inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=32 handler=63F50 resolved=63FB8 chain=63F50>63F5C>63FB8 helpers=operand@64018,operand@64030 inc=ADD             X8, X8, #2
+op=33 handler=639FC resolved=639FC chain=639FC helpers=operand@63A70,operand@63A88 inc=ADD             X8, X8, #2;ADD             X8, X8, #4
+op=34 handler=678AC resolved=678AC chain=678AC helpers=operand@678B4,resolve_type_or_reg@678C0,operand@678E8 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2
+op=35 handler=62F0C resolved=62F0C chain=62F0C helpers=operand@62F14,ref_index@62F28,operand@62FAC,operand@62FC4,operand@63054 inc=ADD             X8, X8, #6;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=36 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=37 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=38 handler=6683C resolved=6686C chain=6683C>6686C helpers=field@66888,operand@668E8,resolve_type_or_reg@668F4,operand@6691C inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=39 handler=64FD0 resolved=64FF4 chain=64FD0>64FF4 helpers=operand@64FFC,operand@65018,operand@65160,operand@65178 inc=ADD             X8, X8, #4;ADD             X8, X8, #4
+op=3A handler=683B0 resolved=7789C chain=683B0>7789C helpers=operand@778A8,type_op@778B8,branch@778E0,branch@7790C,operand@77988,operand@779A4 inc=ADD             X8, X8, #4;ADD             X8, X8, #6;ADD             X8, X8, #6
+op=3B handler=66230 resolved=77838 chain=66230>77838 helpers=operand@77844,operand@7787C,type_op@7788C,operand@778A8,type_op@778B8,branch@778E0,branch@7790C,operand@77988,operand@779A4 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #6
+op=3C handler=66F9C resolved=66FC0 chain=66F9C>66FC0 helpers=operand@66FC8,resolve_type_or_reg@66FD4,operand@67014,resolve_type_or_reg@67074,resolve_type_or_reg@67080,operand@67144 inc=ADD             X8, X8, #2
+op=3D handler=6360C resolved=6360C chain=6360C helpers= inc=ADD             X8, X8, #2;ADD             X8, X8, #2
+op=3E handler=66EC8 resolved=66EC8 chain=66EC8 helpers= inc=
+op=3F handler=659FC resolved=659FC chain=659FC helpers=operand@65A04,resolve_type_or_reg@65A10 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=40 handler=686B0 resolved=6870C chain=686B0>6870C helpers=operand@68718,operand@68730,invoke@6878C inc=ADD             X8, X8, #4;ADD             X8, X8, #6;ADD             X8, X8, #0x10
+op=41 handler=624C8 resolved=624C8 chain=624C8 helpers=operand@624D0,ref_index@624E4,operand@6258C inc=ADD             X8, X8, #6;ADD             X8, X8, #2
+op=42 handler=640A0 resolved=640A0 chain=640A0 helpers=operand@64138,operand@64148,operand@641A4,operand@641BC inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #4
+op=43 handler=63BE0 resolved=63BE0 chain=63BE0 helpers=operand@63CCC,operand@63D68 inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #4
+op=44 handler=685EC resolved=7AF40 chain=685EC>7AF40 helpers=operand@7AF48,resolve_type_or_reg@7AF54 inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=45 handler=6347C resolved=6347C chain=6347C helpers=operand@63528,operand@63540,operand@635B4 inc=ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=46 handler=684A4 resolved=684A4 chain=684A4 helpers=field@684C4,operand@68508,operand@68524,operand@6855C,operand@68578 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=47 handler=668E0 resolved=668E0 chain=668E0 helpers=operand@668E8,resolve_type_or_reg@668F4,operand@6691C inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2
+op=48 handler=650F0 resolved=62118 chain=650F0>650FC>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=49 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=4A handler=65FD8 resolved=66018 chain=65FD8>66018 helpers=operand@66020 inc=
+op=4B handler=67684 resolved=67690 chain=67684>67690 helpers=field@67790,operand@6780C inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=4C handler=64DE4 resolved=64DF0 chain=64DE4>64DF0 helpers=operand@64ED4,operand@64EF0,operand@64F30,operand@64F4C inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #4
+op=4D handler=66CB4 resolved=7C354 chain=66CB4>7C354 helpers=field@7C370,field@7C3C0,field@7C3E0,field@7C454,field@7C474 inc=ADD             X8, X8, #0x10
+op=4E handler=65478 resolved=77F2C chain=65478>77F2C helpers=filled_array@77F44,resolve_type_or_reg@77F5C,resolve_type_or_reg@77F68 inc=
+op=4F handler=67D28 resolved=67D28 chain=67D28 helpers=operand@67D30,resolve_type_or_reg@67D3C,field@67D94,field@67DB4,operand@67E28 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=50 handler=62B74 resolved=62B74 chain=62B74 helpers=operand@62B80,operand@62B98,operand@62C2C,operand@62C48 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2
+op=51 handler=67764 resolved=7D694 chain=67764>7D694 helpers= inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=52 handler=66090 resolved=7DAC4 chain=66090>7DAC4 helpers=operand@7DAD0,operand@7DAE8,operand@7DB20,operand@7DB38,operand@7DB64,operand@7DB7C inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=53 handler=67758 resolved=7D3C0 chain=67758>7D3C0 helpers=operand@7D3CC,operand@7D3E4,operand@7D420,operand@7D43C,operand@7D474,operand@7D490,operand@7D4D4,operand@7D4F0,operand@7D528,operand@7D544 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=54 handler=64EBC resolved=64F24 chain=64EBC>64F24 helpers=operand@64F30,operand@64F4C,operand@64FE4,operand@64FF0,operand@64FFC,operand@65018 inc=ADD             X8, X8, #4;ADD             X8, X8, #4
+op=55 handler=67738 resolved=78584 chain=67738>78584 helpers=resolve_type_or_reg@785A8,resolve_type_or_reg@785B8,resolve_type_or_reg@785DC,resolve_type_or_reg@785EC,operand@7861C,operand@78634,operand@78658,operand@78670,operand@78694,operand@786AC,operand@786D0,operand@786E8,operand@7870C inc=
+op=56 handler=63038 resolved=63038 chain=63038 helpers=operand@63054,operand@630D0,operand@630E8 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2
+op=57 handler=66CA8 resolved=7CBC4 chain=66CA8>7CBC4 helpers=operand@7CBD0,operand@7CBE8,operand@7CCEC,operand@7CD04,operand@7CD34,operand@7CD4C inc=ADD             X8, X8, #4;ADD             X8, X8, #0x10;ADD             X8, X8, #0x10;ADD             X8, X8, #4
+op=58 handler=6544C resolved=7DBC8 chain=6544C>7DBC8 helpers= inc=
+op=59 handler=7DC40 resolved=7DE54 chain=7DC40>7DCAC>7DE54 helpers= inc=ADD             X8, X8, #1
+op=5A handler=63678 resolved=63678 chain=63678 helpers= inc=ADD             X8, X8, #2
+op=5B handler=685C8 resolved=7D1C0 chain=685C8>7D1C0 helpers=operand@7D1CC,operand@7D1E8,operand@7D22C,operand@7D248,operand@7D27C,operand@7D298,operand@7D2D8,operand@7D2F4,operand@7D328,operand@7D344 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=5C handler=664D8 resolved=66508 chain=664D8>66508 helpers=field@66524,operand@66670 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=5D handler=68234 resolved=68240 chain=68234>68240 helpers=field@682E4 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #4
+op=5E handler=6620C resolved=7853C chain=6620C>7853C helpers=operand@78544,operand@7855C,resolve_type_or_reg@785A8,resolve_type_or_reg@785B8,resolve_type_or_reg@785DC,resolve_type_or_reg@785EC,operand@7861C,operand@78634,operand@78658,operand@78670,operand@78694,operand@786AC inc=
+op=5F handler=62624 resolved=62624 chain=62624 helpers=operand@626DC inc=ADD             X8, X8, #2;ADD             X8, X8, #4
+op=60 handler=679DC resolved=679E8 chain=679DC>679E8 helpers= inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=61 handler=67B74 resolved=67BB0 chain=67B74>67BB0 helpers=operand@67D30,resolve_type_or_reg@67D3C inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=62 handler=63B60 resolved=63B60 chain=63B60 helpers=operand@63B98,operand@63CCC inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #4
+op=63 handler=67B44 resolved=62118 chain=67B44>67B5C>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=64 handler=660B4 resolved=660F4 chain=660B4>660F4 helpers= inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=65 handler=63E30 resolved=63E30 chain=63E30 helpers= inc=ADD             X8, X8, #2;ADD             X8, X8, #6
+op=66 handler=666F8 resolved=66730 chain=666F8>66730 helpers=invoke@66750,field@66868,field@66888 inc=ADD             X8, X8, #6;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=67 handler=6325C resolved=6325C chain=6325C helpers= inc=ADD             X8, X8, #2;ADD             X8, X8, #6
+op=68 handler=665A0 resolved=665AC chain=665A0>665AC helpers=operand@66670,operand@666A8,invoke@6672C inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #4
+op=69 handler=65154 resolved=65154 chain=65154 helpers=operand@65160,operand@65178,field@651FC,operand@65258,operand@65270,operand@6529C,operand@652B4 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=6A handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=6B handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=6C handler=685F8 resolved=7C548 chain=685F8>7C548 helpers=field@7C564,field@7C634,field@7C654 inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=6D handler=63754 resolved=63754 chain=63754 helpers=operand@637C8,operand@637E0 inc=ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #2
+op=6E handler=65964 resolved=65964 chain=65964 helpers=field@65984,operand@65A04,resolve_type_or_reg@65A10 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2
+op=6F handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=70 handler=628E4 resolved=628E4 chain=628E4 helpers=operand@62988,operand@629A0,operand@62A38,operand@62A50 inc=ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=71 handler=67BEC resolved=7DC14 chain=67BEC>7DC14 helpers= inc=
+op=72 handler=64198 resolved=64198 chain=64198 helpers=operand@641A4,operand@641BC,operand@64284,operand@642A0 inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=73 handler=639C0 resolved=64294 chain=639C0>64294 helpers=operand@642A0 inc=ADD             X8, X8, #4;ADD             X8, X8, #6;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=74 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=75 handler=65678 resolved=656BC chain=65678>656BC helpers=operand@656D8,type_op@65734,type_op@65754,operand@6579C,resolve_type_or_reg@657A8,operand@657B4,resolve_type_or_reg@657C0,operand@65800 inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=76 handler=68480 resolved=7BC10 chain=68480>7BC10 helpers=field@7BC2C inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10;ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=77 handler=664B4 resolved=7DA34 chain=664B4>7DA34 helpers=operand@7DA40,operand@7DA58,operand@7DA8C,operand@7DAA4,operand@7DAD0,operand@7DAE8,operand@7DB20,operand@7DB38,operand@7DB64,operand@7DB7C inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=78 handler=68090 resolved=6809C chain=68090>6809C helpers=filled_array@6815C inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #6
+op=79 handler=62DF8 resolved=62DF8 chain=62DF8 helpers=operand@62E30,operand@62F14,ref_index@62F28 inc=ADD             X8, X8, #2;ADD             X8, X8, #6
+op=7A handler=66648 resolved=6668C chain=66648>6668C helpers=operand@666A8,invoke@6672C,invoke@66750 inc=ADD             X8, X8, #4;ADD             X8, X8, #6;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=7B handler=63E78 resolved=63E78 chain=63E78 helpers= inc=ADD             X8, X8, #6
+op=7C handler=64338 resolved=64344 chain=64338>64344 helpers=field@6445C inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=7D handler=6351C resolved=6351C chain=6351C helpers=operand@63528,operand@63540,operand@635B4 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=7E handler=640CC resolved=640CC chain=640CC helpers=operand@64138,operand@64148,operand@641A4,operand@641BC inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=7F handler=62324 resolved=62324 chain=62324 helpers= inc=ADD             X8, X8, #2;ADD             X8, X8, #4
+op=80 handler=685D4 resolved=7D848 chain=685D4>7D848 helpers=operand@7D864,operand@7D8BC,operand@7D8D4,operand@7D900,operand@7D918,operand@7D950,operand@7D968,operand@7D990,operand@7D9A8 inc=ADD             X8, X8, #4;ADD             X8, X8, #4
+op=81 handler=66594 resolved=7CDC4 chain=66594>7CDC4 helpers=operand@7CDD0,operand@7CDE8,operand@7CE24,operand@7CE3C,operand@7CE6C,operand@7CE84,operand@7CEC0,operand@7CEDC,operand@7CF14,operand@7CF30 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=82 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=83 handler=677F4 resolved=67850 chain=677F4>67850 helpers=operand@6785C,operand@67878,operand@678B4,resolve_type_or_reg@678C0,operand@678E8 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=84 handler=63924 resolved=63924 chain=63924 helpers=operand@63A70,operand@63A88 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #4
+op=85 handler=62C20 resolved=62C20 chain=62C20 helpers=operand@62C2C,operand@62C48,operand@62D60,operand@62D7C inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #4
+op=86 handler=66788 resolved=79A48 chain=66788>79A48 helpers=operand@79A50,resolve_type_or_reg@79A5C inc=
+op=87 handler=68470 resolved=7C184 chain=68470>7C184 helpers=field@7C1A0,field@7C1F0,field@7C210,field@7C2E0,field@7C300 inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=88 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=89 handler=67520 resolved=67520 chain=67520 helpers=resolve_type_or_reg@67528,field@675B4,field@675D4,field@67640 inc=ADD             X8, X8, #4;ADD             X8, X8, #4
+op=8A handler=65D08 resolved=65D08 chain=65D08 helpers=field@65D24,operand@65DC4,resolve_type_or_reg@65DD0,operand@65DF8 inc=ADD             X8, X8, #4
+op=8B handler=6746C resolved=7C138 chain=6746C>7C138 helpers=field@7C154,field@7C180,field@7C1A0,field@7C1F0,field@7C210 inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=8C handler=64AE4 resolved=64AE4 chain=64AE4 helpers=operand@64AF8,operand@64B80,operand@64BAC,operand@64C20,operand@64C38,operand@64C68 inc=ADD             X8, X8, #4;ADD             X8, X8, #4
+op=8D handler=67478 resolved=67484 chain=67478>67484 helpers=resolve_type_or_reg@67528,field@675B4,field@675D4 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #4
+op=8E handler=65CE4 resolved=7C3C4 chain=65CE4>7C3C4 helpers=field@7C3E0,field@7C454,field@7C474,field@7C544 inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=8F handler=673D0 resolved=673DC chain=673D0>673DC helpers=resolve_type_or_reg@67528 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=90 handler=643E8 resolved=7D10C chain=643E8>7D10C helpers=operand@7D118,operand@7D134,operand@7D178,operand@7D194,operand@7D1CC,operand@7D1E8,operand@7D22C,operand@7D248,operand@7D27C,operand@7D298 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=91 handler=6400C resolved=6400C chain=6400C helpers=operand@64018,operand@64030 inc=
+op=92 handler=68138 resolved=79410 chain=68138>79410 helpers=operand@79418,resolve_type_or_reg@79424 inc=
+op=93 handler=63A64 resolved=63A64 chain=63A64 helpers=operand@63A70,operand@63A88 inc=ADD             X8, X8, #4
+op=94 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=95 handler=63DB0 resolved=63DB0 chain=63DB0 helpers=branch@63DB8 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #6
+op=96 handler=67A90 resolved=67A9C chain=67A90>67A9C helpers= inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=97 handler=630C4 resolved=630C4 chain=630C4 helpers=operand@630D0,operand@630E8,branch@631DC,branch@631EC inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #0xA
+op=98 handler=67C90 resolved=7D51C chain=67C90>7D51C helpers=operand@7D528,operand@7D544 inc=ADD             X8, X8, #4;ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=99 handler=67F58 resolved=67F7C chain=67F58>67F7C helpers=operand@67F84,operand@67FA0 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2
+op=9A handler=6614C resolved=66158 chain=6614C>66158 helpers= inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=9B handler=67744 resolved=7CAA8 chain=67744>7CAA8 helpers=invoke@7CAC8,operand@7CB88,operand@7CBA0,operand@7CBD0,operand@7CBE8 inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=9C ERROR TypeError("in method 'next_head', argument 2 of type 'ea_t'")
+op=9D handler=68464 resolved=7DB58 chain=68464>7DB58 helpers=operand@7DB64,operand@7DB7C inc=ADD             X8, X8, #4
+op=9E handler=662EC resolved=66318 chain=662EC>66318 helpers=branch@66320 inc=ADD             X8, X8, #6;ADD             X8, X8, #6;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=9F handler=67C9C resolved=7D31C chain=67C9C>7D31C helpers=operand@7D328,operand@7D344,operand@7D384,operand@7D39C,operand@7D3CC,operand@7D3E4,operand@7D420,operand@7D43C,operand@7D474,operand@7D490 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=A0 handler=626D0 resolved=626D0 chain=626D0 helpers=operand@626DC,operand@62834,operand@62850 inc=ADD             X8, X8, #4;ADD             X8, X8, #4
+op=A1 handler=632DC resolved=632DC chain=632DC helpers= inc=ADD             X8, X8, #6
+op=A2 handler=67D68 resolved=67D98 chain=67D68>67D98 helpers=field@67DB4,operand@67E28,operand@67EC8,operand@67EE0,operand@67F10 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=A3 handler=66EBC resolved=7C1F4 chain=66EBC>7C1F4 helpers=field@7C210,field@7C2E0,field@7C300,field@7C350,field@7C370 inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=A4 handler=65918 resolved=78758 chain=65918>78758 helpers=operand@78760,resolve_type_or_reg@7876C inc=
+op=A5 handler=66BB8 resolved=66BF0 chain=66BB8>66BF0 helpers=operand@66CD8,resolve_type_or_reg@66CE4,resolve_type_or_reg@66D18,operand@66D24,resolve_type_or_reg@66D40,operand@66D50 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=A6 handler=6531C resolved=6534C chain=6531C>6534C helpers=field@65368 inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=A7 handler=66B28 resolved=66B34 chain=66B28>66B34 helpers= inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=A8 handler=644EC resolved=7CE60 chain=644EC>7CE60 helpers=operand@7CE6C,operand@7CE84,operand@7CEC0,operand@7CEDC,operand@7CF14,operand@7CF30,operand@7CF74,operand@7CF90,operand@7CFC4,operand@7CFE0 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=A9 handler=64174 resolved=64174 chain=64174 helpers=operand@641A4,operand@641BC,operand@64284,operand@642A0 inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=AA handler=637BC resolved=637BC chain=637BC helpers=operand@637C8,operand@637E0 inc=ADD             X8, X8, #4;ADD             X8, X8, #2
+op=AB handler=6593C resolved=7BE48 chain=6593C>7BE48 helpers=field@7BE64 inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10;ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=AC handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=AD handler=66EAC resolved=77F60 chain=66EAC>77F60 helpers=resolve_type_or_reg@77F68 inc=
+op=AE handler=658EC resolved=77E8C chain=658EC>77E8C helpers=resolve_type_or_reg@77E94,filled_array@77F28,filled_array@77F44,resolve_type_or_reg@77F5C,resolve_type_or_reg@77F68 inc=ADD             X8, X8, #4;ADD             X8, X8, #4
+op=AF handler=685E0 resolved=7D8F4 chain=685E0>7D8F4 helpers=operand@7D900,operand@7D918,operand@7D950,operand@7D968,operand@7D990,operand@7D9A8,operand@7DA00,operand@7DA18,operand@7DA40,operand@7DA58 inc=ADD             X8, X8, #4
+op=B0 handler=6297C resolved=6297C chain=6297C helpers=operand@62988,operand@629A0,operand@62A38,operand@62A50 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2
+op=B1 handler=671EC resolved=7D270 chain=671EC>7D270 helpers=operand@7D27C,operand@7D298,operand@7D2D8,operand@7D2F4,operand@7D328,operand@7D344,operand@7D384,operand@7D39C,operand@7D3CC,operand@7D3E4 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=B2 handler=65A54 resolved=65A80 chain=65A54>65A80 helpers=field@65BF8 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=B3 handler=6712C resolved=6718C chain=6712C>6718C helpers=operand@67198,operand@671B4 inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=B4 handler=64528 resolved=64560 chain=64528>64560 helpers=invoke@64580,invoke@64640,field@646E8 inc=ADD             X8, X8, #6;ADD             X8, X8, #6;ADD             X8, X8, #6;ADD             X8, X8, #6
+op=B5 handler=66C28 resolved=66C28 chain=66C28 helpers=operand@66CD8,resolve_type_or_reg@66CE4,resolve_type_or_reg@66D18,operand@66D24,resolve_type_or_reg@66D40,operand@66D50 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=B6 handler=653BC resolved=653F8 chain=653BC>653F8 helpers=operand@65544 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=B7 handler=62E90 resolved=62E90 chain=62E90 helpers=operand@62F14,ref_index@62F28,operand@62FAC,operand@62FC4 inc=ADD             X8, X8, #2;ADD             X8, X8, #6;ADD             X8, X8, #4
+op=B8 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=B9 handler=63598 resolved=63598 chain=63598 helpers=operand@635B4 inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=BA handler=67E20 resolved=67E20 chain=67E20 helpers=operand@67E28,operand@67EC8,operand@67EE0,operand@67F10,operand@67F28,operand@67F6C,operand@67F78,operand@67F84,operand@67FA0 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=BB handler=65788 resolved=657AC chain=65788>657AC helpers=operand@657B4,resolve_type_or_reg@657C0,operand@65800 inc=ADD             X8, X8, #4;ADD             X8, X8, #4
+op=BC handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=BD handler=682C4 resolved=682C4 chain=682C4 helpers=field@682E4 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=BE handler=63C0C resolved=63C0C chain=63C0C helpers=operand@63CCC,operand@63D68 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #2
+op=BF handler=67C00 resolved=67C0C chain=67C00>67C0C helpers=operand@67D30,resolve_type_or_reg@67D3C,field@67D94 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=C0 handler=623F0 resolved=623F0 chain=623F0 helpers=operand@624D0,ref_index@624E4 inc=ADD             X8, X8, #4;ADD             X8, X8, #6
+op=C1 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=C2 handler=672C4 resolved=67300 chain=672C4>67300 helpers=operand@67378,operand@673A4 inc=ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2
+op=C3 handler=64790 resolved=647E4 chain=64790>647E4 helpers=operand@647F0,operand@64808,operand@64890,operand@648CC,resolve_type_or_reg@6493C,resolve_type_or_reg@64948 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=C4 handler=66A80 resolved=66AD4 chain=66A80>66AD4 helpers=operand@66AE0,operand@66AF8 inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=C5 handler=652F8 resolved=7D468 chain=652F8>7D468 helpers=operand@7D474,operand@7D490,operand@7D4D4,operand@7D4F0,operand@7D528,operand@7D544 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #0x10
+op=C6 handler=6412C resolved=6412C chain=6412C helpers=operand@64138,operand@64148,operand@641A4,operand@641BC,operand@64284,operand@642A0 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #4
+op=C7 handler=633B8 resolved=633B8 chain=633B8 helpers=operand@633C0,operand@633DC,operand@63528,operand@63540 inc=ADD             X8, X8, #2;ADD             X8, X8, #4
+op=C8 handler=681BC resolved=681F8 chain=681BC>681F8 helpers=field@682E4 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=C9 handler=63EF4 resolved=63EF4 chain=63EF4 helpers=operand@63EFC,ref_index@63F10,type_op@63F20,operand@64018,operand@64030 inc=ADD             X8, X8, #6;ADD             X8, X8, #2
+op=CA ERROR TypeError("in method 'next_head', argument 2 of type 'ea_t'")
+op=CB handler=684F0 resolved=68550 chain=684F0>68550 helpers=operand@6855C,operand@68578,operand@686C8 inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=CC handler=63D58 resolved=63D58 chain=63D58 helpers=operand@63D68,branch@63DB8 inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #6
+op=CD handler=67CA8 resolved=67CE8 chain=67CA8>67CE8 helpers=operand@67D30,resolve_type_or_reg@67D3C,field@67D94,field@67DB4,operand@67E28 inc=ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=CE handler=62ADC resolved=62ADC chain=62ADC helpers=operand@62B80,operand@62B98,operand@62C2C,operand@62C48 inc=ADD             X8, X8, #2;ADD             X8, X8, #4
+op=CF handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=D0 handler=640FC resolved=640FC chain=640FC helpers=operand@64138,operand@64148,operand@641A4,operand@641BC,operand@64284 inc=ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2
+op=D1 handler=62FA0 resolved=62FA0 chain=62FA0 helpers=operand@62FAC,operand@62FC4,operand@63054,operand@630D0,operand@630E8 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=D2 handler=66CD0 resolved=66CD0 chain=66CD0 helpers=operand@66CD8,resolve_type_or_reg@66CE4,resolve_type_or_reg@66D18,operand@66D24,resolve_type_or_reg@66D40,operand@66D50 inc=ADD             X8, X8, #4
+op=D3 handler=6553C resolved=6553C chain=6553C helpers=operand@65544 inc=
+op=D4 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=D5 handler=65FB4 resolved=7CF08 chain=65FB4>7CF08 helpers=operand@7CF14,operand@7CF30,operand@7CF74,operand@7CF90,operand@7CFC4,operand@7CFE0 inc=ADD             X8, X8, #4;ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=D6 handler=64DA4 resolved=7C458 chain=64DA4>7C458 helpers=field@7C474,field@7C544,field@7C564 inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10;ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=D7 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=D8 handler=67EB0 resolved=67F04 chain=67EB0>67F04 helpers=operand@67F10,operand@67F28,operand@67F6C,operand@67F78,operand@67F84,operand@67FA0 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=D9 handler=63C5C resolved=63C5C chain=63C5C helpers=operand@63CCC,operand@63D68,branch@63DB8 inc=ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #4
+op=DA handler=68490 resolved=7C7EC chain=68490>7C7EC helpers=invoke@7C80C,invoke@7C8E0,invoke@7C904,invoke@7C958 inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=DB handler=62584 resolved=62584 chain=62584 helpers=operand@6258C,operand@626DC inc=ADD             X8, X8, #2;ADD             X8, X8, #4
+op=DC handler=65BB0 resolved=7C638 chain=65BB0>7C638 helpers=field@7C654,invoke@7C6F0,invoke@7C714 inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=DD handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=DE handler=6733C resolved=7C9B0 chain=6733C>7C9B0 helpers=invoke@7C9D0,invoke@7CAA4,invoke@7CAC8 inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10;ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=DF handler=64868 resolved=648B0 chain=64868>648B0 helpers=operand@648CC,resolve_type_or_reg@6493C,resolve_type_or_reg@64948 inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=E0 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=E1 handler=631D0 resolved=631D0 chain=631D0 helpers=branch@631DC,branch@631EC inc=ADD             X8, X8, #0xA;ADD             X8, X8, #2;ADD             X8, X8, #6
+op=E2 handler=683BC resolved=683C8 chain=683BC>683C8 helpers=field@684C4,operand@68508,operand@68524 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=E3 handler=66254 resolved=66254 chain=66254 helpers=branch@66304,branch@66320 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #6
+op=E4 handler=67360 resolved=67398 chain=67360>67398 helpers=operand@673A4 inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=E5 handler=65BD8 resolved=65BD8 chain=65BD8 helpers=field@65BF8,operand@65C70,resolve_type_or_reg@65C7C,operand@65C88,resolve_type_or_reg@65C94,field@65D24 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=E6 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=E7 handler=64928 resolved=64940 chain=64928>64940 helpers=resolve_type_or_reg@64948,operand@64A54,resolve_type_or_reg@64A60,operand@64A6C,resolve_type_or_reg@64A78 inc=ADD             X8, X8, #2;ADD             X8, X8, #2
+op=E8 handler=68144 resolved=68144 chain=68144 helpers=filled_array@6815C inc=ADD             X8, X8, #6;ADD             X8, X8, #6;ADD             X8, X8, #6;ADD             X8, X8, #2
+op=E9 handler=63CB0 resolved=63CB0 chain=63CB0 helpers=operand@63CCC,operand@63D68,branch@63DB8 inc=ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #4;ADD             X8, X8, #2
+op=EA handler=62828 resolved=62828 chain=62828 helpers=operand@62834,operand@62850,operand@62988,operand@629A0 inc=ADD             X8, X8, #4;ADD             X8, X8, #2
+op=EB handler=685B0 resolved=7D728 chain=685B0>7D728 helpers=operand@7D82C,operand@7D864 inc=ADD             X8, X8, #2;ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=EC handler=65F34 resolved=65F68 chain=65F34>65F68 helpers=operand@65FF4,operand@66020 inc=ADD             X8, X8, #2
+op=ED handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=EE handler=67678 resolved=77900 chain=67678>77900 helpers=branch@7790C,operand@77988,operand@779A4 inc=ADD             X8, X8, #6
+op=EF handler=64D08 resolved=64D08 chain=64D08 helpers=field@64D28 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #2;ADD             X8, X8, #2
+op=F0 handler=63984 resolved=620F0 chain=63984>620F0 helpers=operand@620FC,branch@62228,branch@62240 inc=
+op=F1 handler=685BC resolved=7CD28 chain=685BC>7CD28 helpers=operand@7CD34,operand@7CD4C,operand@7CD88,operand@7CDA0,operand@7CDD0,operand@7CDE8,operand@7CE24,operand@7CE3C,operand@7CE6C,operand@7CE84 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=F2 handler=66E2C resolved=66E6C chain=66E2C>66E6C helpers= inc=ADD             X8, X8, #2
+op=F3 handler=655B4 resolved=655B4 chain=655B4 helpers=operand@655C0,operand@655DC,operand@656A0,operand@656D8,type_op@65734 inc=ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4;ADD             X8, X8, #4
+op=F4 handler=7DCC4 resolved=7DE10 chain=7DCC4>7DE10 helpers=resolve_type_or_reg@7DE18 inc=ADD             X8, X8, #1
+op=F5 handler=62D54 resolved=62D54 chain=62D54 helpers=operand@62D60,operand@62D7C,operand@62E30 inc=ADD             X8, X8, #4;ADD             X8, X8, #2
+op=F6 handler=66CC4 resolved=7CFB8 chain=66CC4>7CFB8 helpers=operand@7CFC4,operand@7CFE0,operand@7D0C4,operand@7D0E0,operand@7D118,operand@7D134 inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10;ADD             X8, X8, #4
+op=F7 handler=654A4 resolved=654E4 chain=654A4>654E4 helpers=operand@65544 inc=ADD             X8, X8, #2
+op=F8 handler=6646C resolved=62118 chain=6646C>66484>620AC>62118 helpers=branch@62228,branch@62240 inc=
+op=F9 handler=65C5C resolved=65C80 chain=65C5C>65C80 helpers=operand@65C88,resolve_type_or_reg@65C94,field@65D24,operand@65DC4,resolve_type_or_reg@65DD0,operand@65DF8 inc=ADD             X8, X8, #4
+op=FA handler=67350 resolved=7C024 chain=67350>7C024 helpers=field@7C040,field@7C134,field@7C154,field@7C180,field@7C1A0 inc=ADD             X8, X8, #0x10;ADD             X8, X8, #0x10
+op=FB handler=64A40 resolved=64A64 chain=64A40>64A64 helpers=operand@64A6C,resolve_type_or_reg@64A78,operand@64AF8,operand@64B80,operand@64BAC inc=ADD             X8, X8, #4;ADD             X8, X8, #4
+op=FC handler=68330 resolved=68370 chain=68330>68370 helpers=field@684C4 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #4
+op=FD handler=62210 resolved=62234 chain=62210>62234 helpers=branch@62240 inc=ADD             X8, X8, #2
+op=FE handler=7DC8C resolved=7DE54 chain=7DC8C>7DCAC>7DE54 helpers= inc=ADD             X8, X8, #1
+op=FF handler=663C8 resolved=663C8 chain=663C8 helpers=field@66504,field@66524 inc=ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2;ADD             X8, X8, #2

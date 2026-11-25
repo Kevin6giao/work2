@@ -1,0 +1,2184 @@
+
+==== QWORDS 0x17E748 ====
+0x17E748 -> 0x62098
+0x17E750 -> 0x7DD94
+0x17E758 -> 0x7DD4C
+0x17E760 -> 0x7DD4C
+0x17E768 -> 0x620AC
+0x17E770 -> 0x620B8
+0x17E778 -> 0x62118
+0x17E780 -> 0x62118
+0x17E788 -> 0x62144
+0x17E790 -> 0x62168
+0x17E798 -> 0x6227C
+0x17E7A0 -> 0x62180
+0x17E7A8 -> 0x62360
+0x17E7B0 -> 0x62198
+0x17E7B8 -> 0x6250C
+0x17E7C0 -> 0x621B0
+
+-- window target 0x62098 owner=0x6208C-0x620B8 --
+0x62098: LDR             W8, [X0,#0x1C]
+0x6209C: EOR             W24, W8, W24
+0x620A0: ADRP            X8, #off_17E750@PAGE
+0x620A4: LDR             X8, [X8,#off_17E750@PAGEOFF]; loc_7DD94
+0x620A8: BR              X8 ; loc_7DD94
+0x620AC: ADRP            X25, #off_17E778@PAGE
+0x620B0: LDR             X8, [X25,#off_17E778@PAGEOFF]; loc_62118
+0x620B4: BR              X8; loc_62118
+0x620B8: MOV             X0, X23
+0x620BC: MOV             X1, XZR
+0x620C0: BL              loc_8B52C
+0x620C4: MOV             W1, W0
+0x620C8: MOV             X0, X23
+0x620CC: BL              sub_7DF0C
+0x620D0: B               loc_62118
+0x620D4: MOV             W1, #1
+0x620D8: MOV             X0, X23
+0x620DC: UBFX            W19, W26, #8, #8
+0x620E0: BL              loc_8B26C
+0x620E4: LDR             X8, [X21,#0x30]
+0x620E8: LSL             W9, W0, #0x10
+0x620EC: STR             W9, [X8,W19,UXTW#2]
+0x620F0: MOV             W1, #1
+0x620F4: MOV             X0, X23
+0x620F8: UBFX            W24, W26, #8, #8
+0x620FC: BL              loc_8B26C
+0x62100: LDR             X8, [X21,#0x30]
+0x62104: LSL             W9, W0, #0x10
+0x62108: STR             W9, [X8,W24,UXTW#2]
+0x6210C: ADRP            X8, #off_17F910@PAGE
+0x62110: LDR             X8, [X8,#off_17F910@PAGEOFF]; loc_6423C
+0x62114: BR              X8 ; loc_6423C
+0x62118: LDR             X19, [X23]
+0x6211C: MOV             X0, X23
+0x62120: MOV             X1, XZR
+0x62124: BL              loc_8B52C
+0x62128: MOV             W26, W0
+0x6212C: MOV             X0, X23
+0x62130: MOV             W1, W26
+0x62134: BL              sub_7DF0C
+0x62138: ADRP            X8, #off_17E788@PAGE
+0x6213C: LDR             X8, [X8,#off_17E788@PAGEOFF]; loc_62144
+0x62140: BR              X8 ; loc_62144
+0x62144: CMP             W0, #0x82
+0x62148: ADRP            X9, #off_17E790@PAGE
+0x6214C: CSET            W8, LT
+0x62150: ADD             X9, X9, #off_17E790@PAGEOFF
+0x62154: LDR             X8, [X9,W8,UXTW#3]
+0x62158: LDUR            X9, [X29,#-0x78]
+0x6215C: SUB             X9, X19, X9
+0x62160: LSR             X27, X9, #1
+0x62164: BR              X8
+0x62168: CMP             W0, #0xC1
+0x6216C: ADRP            X9, #off_17E7A0@PAGE
+0x62170: CSET            W8, LT
+0x62174: ADD             X9, X9, #off_17E7A0@PAGEOFF
+0x62178: LDR             X8, [X9,W8,UXTW#3]
+0x6217C: BR              X8
+0x62180: CMP             W0, #0xE0
+0x62184: ADRP            X9, #off_17E7B0@PAGE
+
+-- window target 0x620AC owner=0x6208C-0x620B8 --
+0x620AC: ADRP            X25, #off_17E778@PAGE
+0x620B0: LDR             X8, [X25,#off_17E778@PAGEOFF]; loc_62118
+0x620B4: BR              X8; loc_62118
+0x620B8: MOV             X0, X23
+0x620BC: MOV             X1, XZR
+0x620C0: BL              loc_8B52C
+0x620C4: MOV             W1, W0
+0x620C8: MOV             X0, X23
+0x620CC: BL              sub_7DF0C
+0x620D0: B               loc_62118
+0x620D4: MOV             W1, #1
+0x620D8: MOV             X0, X23
+0x620DC: UBFX            W19, W26, #8, #8
+0x620E0: BL              loc_8B26C
+0x620E4: LDR             X8, [X21,#0x30]
+0x620E8: LSL             W9, W0, #0x10
+0x620EC: STR             W9, [X8,W19,UXTW#2]
+0x620F0: MOV             W1, #1
+0x620F4: MOV             X0, X23
+0x620F8: UBFX            W24, W26, #8, #8
+0x620FC: BL              loc_8B26C
+0x62100: LDR             X8, [X21,#0x30]
+0x62104: LSL             W9, W0, #0x10
+0x62108: STR             W9, [X8,W24,UXTW#2]
+0x6210C: ADRP            X8, #off_17F910@PAGE
+0x62110: LDR             X8, [X8,#off_17F910@PAGEOFF]; loc_6423C
+0x62114: BR              X8 ; loc_6423C
+0x62118: LDR             X19, [X23]
+0x6211C: MOV             X0, X23
+0x62120: MOV             X1, XZR
+0x62124: BL              loc_8B52C
+0x62128: MOV             W26, W0
+0x6212C: MOV             X0, X23
+0x62130: MOV             W1, W26
+0x62134: BL              sub_7DF0C
+0x62138: ADRP            X8, #off_17E788@PAGE
+0x6213C: LDR             X8, [X8,#off_17E788@PAGEOFF]; loc_62144
+0x62140: BR              X8 ; loc_62144
+0x62144: CMP             W0, #0x82
+0x62148: ADRP            X9, #off_17E790@PAGE
+0x6214C: CSET            W8, LT
+0x62150: ADD             X9, X9, #off_17E790@PAGEOFF
+0x62154: LDR             X8, [X9,W8,UXTW#3]
+0x62158: LDUR            X9, [X29,#-0x78]
+0x6215C: SUB             X9, X19, X9
+0x62160: LSR             X27, X9, #1
+0x62164: BR              X8
+0x62168: CMP             W0, #0xC1
+0x6216C: ADRP            X9, #off_17E7A0@PAGE
+0x62170: CSET            W8, LT
+0x62174: ADD             X9, X9, #off_17E7A0@PAGEOFF
+0x62178: LDR             X8, [X9,W8,UXTW#3]
+0x6217C: BR              X8
+0x62180: CMP             W0, #0xE0
+0x62184: ADRP            X9, #off_17E7B0@PAGE
+0x62188: CSET            W8, LT
+0x6218C: ADD             X9, X9, #off_17E7B0@PAGEOFF
+0x62190: LDR             X8, [X9,W8,UXTW#3]
+0x62194: BR              X8
+0x62198: CMP             W0, #0xF0
+
+-- window target 0x620B8 owner=0x620B8-0x620D4 --
+0x620B8: MOV             X0, X23
+0x620BC: MOV             X1, XZR
+0x620C0: BL              loc_8B52C
+0x620C4: MOV             W1, W0
+0x620C8: MOV             X0, X23
+0x620CC: BL              sub_7DF0C
+0x620D0: B               loc_62118
+0x620D4: MOV             W1, #1
+0x620D8: MOV             X0, X23
+0x620DC: UBFX            W19, W26, #8, #8
+0x620E0: BL              loc_8B26C
+0x620E4: LDR             X8, [X21,#0x30]
+0x620E8: LSL             W9, W0, #0x10
+0x620EC: STR             W9, [X8,W19,UXTW#2]
+0x620F0: MOV             W1, #1
+0x620F4: MOV             X0, X23
+0x620F8: UBFX            W24, W26, #8, #8
+0x620FC: BL              loc_8B26C
+0x62100: LDR             X8, [X21,#0x30]
+0x62104: LSL             W9, W0, #0x10
+0x62108: STR             W9, [X8,W24,UXTW#2]
+0x6210C: ADRP            X8, #off_17F910@PAGE
+0x62110: LDR             X8, [X8,#off_17F910@PAGEOFF]; loc_6423C
+0x62114: BR              X8 ; loc_6423C
+0x62118: LDR             X19, [X23]
+0x6211C: MOV             X0, X23
+0x62120: MOV             X1, XZR
+0x62124: BL              loc_8B52C
+0x62128: MOV             W26, W0
+0x6212C: MOV             X0, X23
+0x62130: MOV             W1, W26
+0x62134: BL              sub_7DF0C
+0x62138: ADRP            X8, #off_17E788@PAGE
+0x6213C: LDR             X8, [X8,#off_17E788@PAGEOFF]; loc_62144
+0x62140: BR              X8 ; loc_62144
+0x62144: CMP             W0, #0x82
+0x62148: ADRP            X9, #off_17E790@PAGE
+0x6214C: CSET            W8, LT
+0x62150: ADD             X9, X9, #off_17E790@PAGEOFF
+0x62154: LDR             X8, [X9,W8,UXTW#3]
+0x62158: LDUR            X9, [X29,#-0x78]
+0x6215C: SUB             X9, X19, X9
+0x62160: LSR             X27, X9, #1
+0x62164: BR              X8
+0x62168: CMP             W0, #0xC1
+0x6216C: ADRP            X9, #off_17E7A0@PAGE
+0x62170: CSET            W8, LT
+0x62174: ADD             X9, X9, #off_17E7A0@PAGEOFF
+0x62178: LDR             X8, [X9,W8,UXTW#3]
+0x6217C: BR              X8
+0x62180: CMP             W0, #0xE0
+0x62184: ADRP            X9, #off_17E7B0@PAGE
+0x62188: CSET            W8, LT
+0x6218C: ADD             X9, X9, #off_17E7B0@PAGEOFF
+0x62190: LDR             X8, [X9,W8,UXTW#3]
+0x62194: BR              X8
+0x62198: CMP             W0, #0xF0
+0x6219C: ADRP            X9, #off_17E7C0@PAGE
+0x621A0: CSET            W8, LT
+0x621A4: ADD             X9, X9, #off_17E7C0@PAGEOFF
+
+-- window target 0x62118 owner=0x6208C-0x620B8 --
+0x62118: LDR             X19, [X23]
+0x6211C: MOV             X0, X23
+0x62120: MOV             X1, XZR
+0x62124: BL              loc_8B52C
+0x62128: MOV             W26, W0
+0x6212C: MOV             X0, X23
+0x62130: MOV             W1, W26
+0x62134: BL              sub_7DF0C
+0x62138: ADRP            X8, #off_17E788@PAGE
+0x6213C: LDR             X8, [X8,#off_17E788@PAGEOFF]; loc_62144
+0x62140: BR              X8 ; loc_62144
+0x62144: CMP             W0, #0x82
+0x62148: ADRP            X9, #off_17E790@PAGE
+0x6214C: CSET            W8, LT
+0x62150: ADD             X9, X9, #off_17E790@PAGEOFF
+0x62154: LDR             X8, [X9,W8,UXTW#3]
+0x62158: LDUR            X9, [X29,#-0x78]
+0x6215C: SUB             X9, X19, X9
+0x62160: LSR             X27, X9, #1
+0x62164: BR              X8
+0x62168: CMP             W0, #0xC1
+0x6216C: ADRP            X9, #off_17E7A0@PAGE
+0x62170: CSET            W8, LT
+0x62174: ADD             X9, X9, #off_17E7A0@PAGEOFF
+0x62178: LDR             X8, [X9,W8,UXTW#3]
+0x6217C: BR              X8
+0x62180: CMP             W0, #0xE0
+0x62184: ADRP            X9, #off_17E7B0@PAGE
+0x62188: CSET            W8, LT
+0x6218C: ADD             X9, X9, #off_17E7B0@PAGEOFF
+0x62190: LDR             X8, [X9,W8,UXTW#3]
+0x62194: BR              X8
+0x62198: CMP             W0, #0xF0
+0x6219C: ADRP            X9, #off_17E7C0@PAGE
+0x621A0: CSET            W8, LT
+0x621A4: ADD             X9, X9, #off_17E7C0@PAGEOFF
+0x621A8: LDR             X8, [X9,W8,UXTW#3]
+0x621AC: BR              X8
+0x621B0: CMP             W0, #0xF8
+0x621B4: ADRP            X9, #off_17E7D0@PAGE
+0x621B8: CSET            W8, LT
+0x621BC: ADD             X9, X9, #off_17E7D0@PAGEOFF
+0x621C0: LDR             X8, [X9,W8,UXTW#3]
+0x621C4: BR              X8
+0x621C8: CMP             W0, #0xFC
+0x621CC: ADRP            X9, #off_17E7E0@PAGE
+0x621D0: CSET            W8, LT
+0x621D4: ADD             X9, X9, #off_17E7E0@PAGEOFF
+0x621D8: LDR             X8, [X9,W8,UXTW#3]
+0x621DC: BR              X8
+0x621E0: CMP             W0, #0xFE
+0x621E4: ADRP            X9, #off_17E7F0@PAGE
+0x621E8: CSET            W8, LT
+0x621EC: ADD             X9, X9, #off_17E7F0@PAGEOFF
+0x621F0: LDR             X8, [X9,W8,UXTW#3]
+0x621F4: BR              X8
+0x621F8: CMP             W0, #0xFD
+0x621FC: ADRP            X9, #off_17E820@PAGE
+0x62200: CSET            W8, LT
+0x62204: ADD             X9, X9, #off_17E820@PAGEOFF
+
+-- window target 0x62144 owner=0x6208C-0x620B8 --
+0x62144: CMP             W0, #0x82
+0x62148: ADRP            X9, #off_17E790@PAGE
+0x6214C: CSET            W8, LT
+0x62150: ADD             X9, X9, #off_17E790@PAGEOFF
+0x62154: LDR             X8, [X9,W8,UXTW#3]
+0x62158: LDUR            X9, [X29,#-0x78]
+0x6215C: SUB             X9, X19, X9
+0x62160: LSR             X27, X9, #1
+0x62164: BR              X8
+0x62168: CMP             W0, #0xC1
+0x6216C: ADRP            X9, #off_17E7A0@PAGE
+0x62170: CSET            W8, LT
+0x62174: ADD             X9, X9, #off_17E7A0@PAGEOFF
+0x62178: LDR             X8, [X9,W8,UXTW#3]
+0x6217C: BR              X8
+0x62180: CMP             W0, #0xE0
+0x62184: ADRP            X9, #off_17E7B0@PAGE
+0x62188: CSET            W8, LT
+0x6218C: ADD             X9, X9, #off_17E7B0@PAGEOFF
+0x62190: LDR             X8, [X9,W8,UXTW#3]
+0x62194: BR              X8
+0x62198: CMP             W0, #0xF0
+0x6219C: ADRP            X9, #off_17E7C0@PAGE
+0x621A0: CSET            W8, LT
+0x621A4: ADD             X9, X9, #off_17E7C0@PAGEOFF
+0x621A8: LDR             X8, [X9,W8,UXTW#3]
+0x621AC: BR              X8
+0x621B0: CMP             W0, #0xF8
+0x621B4: ADRP            X9, #off_17E7D0@PAGE
+0x621B8: CSET            W8, LT
+0x621BC: ADD             X9, X9, #off_17E7D0@PAGEOFF
+0x621C0: LDR             X8, [X9,W8,UXTW#3]
+0x621C4: BR              X8
+0x621C8: CMP             W0, #0xFC
+0x621CC: ADRP            X9, #off_17E7E0@PAGE
+0x621D0: CSET            W8, LT
+0x621D4: ADD             X9, X9, #off_17E7E0@PAGEOFF
+0x621D8: LDR             X8, [X9,W8,UXTW#3]
+0x621DC: BR              X8
+0x621E0: CMP             W0, #0xFE
+0x621E4: ADRP            X9, #off_17E7F0@PAGE
+0x621E8: CSET            W8, LT
+0x621EC: ADD             X9, X9, #off_17E7F0@PAGEOFF
+0x621F0: LDR             X8, [X9,W8,UXTW#3]
+0x621F4: BR              X8
+0x621F8: CMP             W0, #0xFD
+0x621FC: ADRP            X9, #off_17E820@PAGE
+0x62200: CSET            W8, LT
+0x62204: ADD             X9, X9, #off_17E820@PAGEOFF
+0x62208: LDR             X8, [X9,W8,UXTW#3]
+0x6220C: BR              X8
+0x62210: ADRP            X8, #off_17F8B8@PAGE
+0x62214: LDR             X8, [X8,#off_17F8B8@PAGEOFF]; loc_62234
+0x62218: BR              X8 ; loc_62234
+0x6221C: MOV             W1, #1
+0x62220: MOV             X0, X23
+0x62224: UBFX            W19, W26, #8, #8
+0x62228: BL              sub_84218
+0x6222C: LDR             X8, [X21,#0x30]
+0x62230: STR             W0, [X8,W19,UXTW#2]
+
+-- window target 0x62168 owner=0x62168-0x62180 --
+0x62168: CMP             W0, #0xC1
+0x6216C: ADRP            X9, #off_17E7A0@PAGE
+0x62170: CSET            W8, LT
+0x62174: ADD             X9, X9, #off_17E7A0@PAGEOFF
+0x62178: LDR             X8, [X9,W8,UXTW#3]
+0x6217C: BR              X8
+0x62180: CMP             W0, #0xE0
+0x62184: ADRP            X9, #off_17E7B0@PAGE
+0x62188: CSET            W8, LT
+0x6218C: ADD             X9, X9, #off_17E7B0@PAGEOFF
+0x62190: LDR             X8, [X9,W8,UXTW#3]
+0x62194: BR              X8
+0x62198: CMP             W0, #0xF0
+0x6219C: ADRP            X9, #off_17E7C0@PAGE
+0x621A0: CSET            W8, LT
+0x621A4: ADD             X9, X9, #off_17E7C0@PAGEOFF
+0x621A8: LDR             X8, [X9,W8,UXTW#3]
+0x621AC: BR              X8
+0x621B0: CMP             W0, #0xF8
+0x621B4: ADRP            X9, #off_17E7D0@PAGE
+0x621B8: CSET            W8, LT
+0x621BC: ADD             X9, X9, #off_17E7D0@PAGEOFF
+0x621C0: LDR             X8, [X9,W8,UXTW#3]
+0x621C4: BR              X8
+0x621C8: CMP             W0, #0xFC
+0x621CC: ADRP            X9, #off_17E7E0@PAGE
+0x621D0: CSET            W8, LT
+0x621D4: ADD             X9, X9, #off_17E7E0@PAGEOFF
+0x621D8: LDR             X8, [X9,W8,UXTW#3]
+0x621DC: BR              X8
+0x621E0: CMP             W0, #0xFE
+0x621E4: ADRP            X9, #off_17E7F0@PAGE
+0x621E8: CSET            W8, LT
+0x621EC: ADD             X9, X9, #off_17E7F0@PAGEOFF
+0x621F0: LDR             X8, [X9,W8,UXTW#3]
+0x621F4: BR              X8
+0x621F8: CMP             W0, #0xFD
+0x621FC: ADRP            X9, #off_17E820@PAGE
+0x62200: CSET            W8, LT
+0x62204: ADD             X9, X9, #off_17E820@PAGEOFF
+0x62208: LDR             X8, [X9,W8,UXTW#3]
+0x6220C: BR              X8
+0x62210: ADRP            X8, #off_17F8B8@PAGE
+0x62214: LDR             X8, [X8,#off_17F8B8@PAGEOFF]; loc_62234
+0x62218: BR              X8 ; loc_62234
+0x6221C: MOV             W1, #1
+0x62220: MOV             X0, X23
+0x62224: UBFX            W19, W26, #8, #8
+0x62228: BL              sub_84218
+0x6222C: LDR             X8, [X21,#0x30]
+0x62230: STR             W0, [X8,W19,UXTW#2]
+0x62234: MOV             W1, #1
+0x62238: MOV             X0, X23
+0x6223C: UBFX            W24, W26, #8, #8
+0x62240: BL              sub_84218
+0x62244: LDR             X8, [X21,#0x30]
+0x62248: STR             W0, [X8,W24,UXTW#2]
+0x6224C: ADRP            X8, #off_17F8C0@PAGE
+0x62250: LDR             X8, [X8,#off_17F8C0@PAGEOFF]; loc_62258
+0x62254: BR              X8 ; loc_62258
+
+-- window target 0x62180 owner=0x62180-0x62198 --
+0x62180: CMP             W0, #0xE0
+0x62184: ADRP            X9, #off_17E7B0@PAGE
+0x62188: CSET            W8, LT
+0x6218C: ADD             X9, X9, #off_17E7B0@PAGEOFF
+0x62190: LDR             X8, [X9,W8,UXTW#3]
+0x62194: BR              X8
+0x62198: CMP             W0, #0xF0
+0x6219C: ADRP            X9, #off_17E7C0@PAGE
+0x621A0: CSET            W8, LT
+0x621A4: ADD             X9, X9, #off_17E7C0@PAGEOFF
+0x621A8: LDR             X8, [X9,W8,UXTW#3]
+0x621AC: BR              X8
+0x621B0: CMP             W0, #0xF8
+0x621B4: ADRP            X9, #off_17E7D0@PAGE
+0x621B8: CSET            W8, LT
+0x621BC: ADD             X9, X9, #off_17E7D0@PAGEOFF
+0x621C0: LDR             X8, [X9,W8,UXTW#3]
+0x621C4: BR              X8
+0x621C8: CMP             W0, #0xFC
+0x621CC: ADRP            X9, #off_17E7E0@PAGE
+0x621D0: CSET            W8, LT
+0x621D4: ADD             X9, X9, #off_17E7E0@PAGEOFF
+0x621D8: LDR             X8, [X9,W8,UXTW#3]
+0x621DC: BR              X8
+0x621E0: CMP             W0, #0xFE
+0x621E4: ADRP            X9, #off_17E7F0@PAGE
+0x621E8: CSET            W8, LT
+0x621EC: ADD             X9, X9, #off_17E7F0@PAGEOFF
+0x621F0: LDR             X8, [X9,W8,UXTW#3]
+0x621F4: BR              X8
+0x621F8: CMP             W0, #0xFD
+0x621FC: ADRP            X9, #off_17E820@PAGE
+0x62200: CSET            W8, LT
+0x62204: ADD             X9, X9, #off_17E820@PAGEOFF
+0x62208: LDR             X8, [X9,W8,UXTW#3]
+0x6220C: BR              X8
+0x62210: ADRP            X8, #off_17F8B8@PAGE
+0x62214: LDR             X8, [X8,#off_17F8B8@PAGEOFF]; loc_62234
+0x62218: BR              X8 ; loc_62234
+0x6221C: MOV             W1, #1
+0x62220: MOV             X0, X23
+0x62224: UBFX            W19, W26, #8, #8
+0x62228: BL              sub_84218
+0x6222C: LDR             X8, [X21,#0x30]
+0x62230: STR             W0, [X8,W19,UXTW#2]
+0x62234: MOV             W1, #1
+0x62238: MOV             X0, X23
+0x6223C: UBFX            W24, W26, #8, #8
+0x62240: BL              sub_84218
+0x62244: LDR             X8, [X21,#0x30]
+0x62248: STR             W0, [X8,W24,UXTW#2]
+0x6224C: ADRP            X8, #off_17F8C0@PAGE
+0x62250: LDR             X8, [X8,#off_17F8C0@PAGEOFF]; loc_62258
+0x62254: BR              X8 ; loc_62258
+0x62258: CMP             W0, #0
+0x6225C: ADRP            X9, #off_17F8D0@PAGE
+0x62260: CSET            W8, EQ
+0x62264: ADD             X9, X9, #off_17F8D0@PAGEOFF
+0x62268: LDR             X8, [X9,W8,UXTW#3]
+0x6226C: BR              X8
+
+-- window target 0x62198 owner=0x62198-0x621B0 --
+0x62198: CMP             W0, #0xF0
+0x6219C: ADRP            X9, #off_17E7C0@PAGE
+0x621A0: CSET            W8, LT
+0x621A4: ADD             X9, X9, #off_17E7C0@PAGEOFF
+0x621A8: LDR             X8, [X9,W8,UXTW#3]
+0x621AC: BR              X8
+0x621B0: CMP             W0, #0xF8
+0x621B4: ADRP            X9, #off_17E7D0@PAGE
+0x621B8: CSET            W8, LT
+0x621BC: ADD             X9, X9, #off_17E7D0@PAGEOFF
+0x621C0: LDR             X8, [X9,W8,UXTW#3]
+0x621C4: BR              X8
+0x621C8: CMP             W0, #0xFC
+0x621CC: ADRP            X9, #off_17E7E0@PAGE
+0x621D0: CSET            W8, LT
+0x621D4: ADD             X9, X9, #off_17E7E0@PAGEOFF
+0x621D8: LDR             X8, [X9,W8,UXTW#3]
+0x621DC: BR              X8
+0x621E0: CMP             W0, #0xFE
+0x621E4: ADRP            X9, #off_17E7F0@PAGE
+0x621E8: CSET            W8, LT
+0x621EC: ADD             X9, X9, #off_17E7F0@PAGEOFF
+0x621F0: LDR             X8, [X9,W8,UXTW#3]
+0x621F4: BR              X8
+0x621F8: CMP             W0, #0xFD
+0x621FC: ADRP            X9, #off_17E820@PAGE
+0x62200: CSET            W8, LT
+0x62204: ADD             X9, X9, #off_17E820@PAGEOFF
+0x62208: LDR             X8, [X9,W8,UXTW#3]
+0x6220C: BR              X8
+0x62210: ADRP            X8, #off_17F8B8@PAGE
+0x62214: LDR             X8, [X8,#off_17F8B8@PAGEOFF]; loc_62234
+0x62218: BR              X8 ; loc_62234
+0x6221C: MOV             W1, #1
+0x62220: MOV             X0, X23
+0x62224: UBFX            W19, W26, #8, #8
+0x62228: BL              sub_84218
+0x6222C: LDR             X8, [X21,#0x30]
+0x62230: STR             W0, [X8,W19,UXTW#2]
+0x62234: MOV             W1, #1
+0x62238: MOV             X0, X23
+0x6223C: UBFX            W24, W26, #8, #8
+0x62240: BL              sub_84218
+0x62244: LDR             X8, [X21,#0x30]
+0x62248: STR             W0, [X8,W24,UXTW#2]
+0x6224C: ADRP            X8, #off_17F8C0@PAGE
+0x62250: LDR             X8, [X8,#off_17F8C0@PAGEOFF]; loc_62258
+0x62254: BR              X8 ; loc_62258
+0x62258: CMP             W0, #0
+0x6225C: ADRP            X9, #off_17F8D0@PAGE
+0x62260: CSET            W8, EQ
+0x62264: ADD             X9, X9, #off_17F8D0@PAGEOFF
+0x62268: LDR             X8, [X9,W8,UXTW#3]
+0x6226C: BR              X8
+0x62270: ADRP            X8, #off_17F8E8@PAGE
+0x62274: LDR             X8, [X8,#off_17F8E8@PAGEOFF]; sub_64308
+0x62278: BR              X8 ; sub_64308
+0x6227C: CMP             W0, #0x42 ; 'B'
+0x62280: ADRP            X9, #off_17EF80@PAGE
+0x62284: CSET            W8, LT
+
+-- window target 0x621B0 owner=0x621B0-0x621C8 --
+0x621B0: CMP             W0, #0xF8
+0x621B4: ADRP            X9, #off_17E7D0@PAGE
+0x621B8: CSET            W8, LT
+0x621BC: ADD             X9, X9, #off_17E7D0@PAGEOFF
+0x621C0: LDR             X8, [X9,W8,UXTW#3]
+0x621C4: BR              X8
+0x621C8: CMP             W0, #0xFC
+0x621CC: ADRP            X9, #off_17E7E0@PAGE
+0x621D0: CSET            W8, LT
+0x621D4: ADD             X9, X9, #off_17E7E0@PAGEOFF
+0x621D8: LDR             X8, [X9,W8,UXTW#3]
+0x621DC: BR              X8
+0x621E0: CMP             W0, #0xFE
+0x621E4: ADRP            X9, #off_17E7F0@PAGE
+0x621E8: CSET            W8, LT
+0x621EC: ADD             X9, X9, #off_17E7F0@PAGEOFF
+0x621F0: LDR             X8, [X9,W8,UXTW#3]
+0x621F4: BR              X8
+0x621F8: CMP             W0, #0xFD
+0x621FC: ADRP            X9, #off_17E820@PAGE
+0x62200: CSET            W8, LT
+0x62204: ADD             X9, X9, #off_17E820@PAGEOFF
+0x62208: LDR             X8, [X9,W8,UXTW#3]
+0x6220C: BR              X8
+0x62210: ADRP            X8, #off_17F8B8@PAGE
+0x62214: LDR             X8, [X8,#off_17F8B8@PAGEOFF]; loc_62234
+0x62218: BR              X8 ; loc_62234
+0x6221C: MOV             W1, #1
+0x62220: MOV             X0, X23
+0x62224: UBFX            W19, W26, #8, #8
+0x62228: BL              sub_84218
+0x6222C: LDR             X8, [X21,#0x30]
+0x62230: STR             W0, [X8,W19,UXTW#2]
+0x62234: MOV             W1, #1
+0x62238: MOV             X0, X23
+0x6223C: UBFX            W24, W26, #8, #8
+0x62240: BL              sub_84218
+0x62244: LDR             X8, [X21,#0x30]
+0x62248: STR             W0, [X8,W24,UXTW#2]
+0x6224C: ADRP            X8, #off_17F8C0@PAGE
+0x62250: LDR             X8, [X8,#off_17F8C0@PAGEOFF]; loc_62258
+0x62254: BR              X8 ; loc_62258
+0x62258: CMP             W0, #0
+0x6225C: ADRP            X9, #off_17F8D0@PAGE
+0x62260: CSET            W8, EQ
+0x62264: ADD             X9, X9, #off_17F8D0@PAGEOFF
+0x62268: LDR             X8, [X9,W8,UXTW#3]
+0x6226C: BR              X8
+0x62270: ADRP            X8, #off_17F8E8@PAGE
+0x62274: LDR             X8, [X8,#off_17F8E8@PAGEOFF]; sub_64308
+0x62278: BR              X8 ; sub_64308
+0x6227C: CMP             W0, #0x42 ; 'B'
+0x62280: ADRP            X9, #off_17EF80@PAGE
+0x62284: CSET            W8, LT
+0x62288: ADD             X9, X9, #off_17EF80@PAGEOFF
+0x6228C: LDR             X8, [X9,W8,UXTW#3]
+0x62290: BR              X8
+0x62294: CMP             W0, #0x61 ; 'a'
+0x62298: ADRP            X9, #off_17EF90@PAGE
+0x6229C: CSET            W8, LT
+
+-- window target 0x6227C owner=0x6227C-0x62294 --
+0x6227C: CMP             W0, #0x42 ; 'B'
+0x62280: ADRP            X9, #off_17EF80@PAGE
+0x62284: CSET            W8, LT
+0x62288: ADD             X9, X9, #off_17EF80@PAGEOFF
+0x6228C: LDR             X8, [X9,W8,UXTW#3]
+0x62290: BR              X8
+0x62294: CMP             W0, #0x61 ; 'a'
+0x62298: ADRP            X9, #off_17EF90@PAGE
+0x6229C: CSET            W8, LT
+0x622A0: ADD             X9, X9, #off_17EF90@PAGEOFF
+0x622A4: LDR             X8, [X9,W8,UXTW#3]
+0x622A8: BR              X8
+0x622AC: CMP             W0, #0x72 ; 'r'
+0x622B0: ADRP            X9, #off_17EFA0@PAGE
+0x622B4: CSET            W8, LT
+0x622B8: ADD             X9, X9, #off_17EFA0@PAGEOFF
+0x622BC: LDR             X8, [X9,W8,UXTW#3]
+0x622C0: BR              X8
+0x622C4: CMP             W0, #0x7A ; 'z'
+0x622C8: ADRP            X9, #off_17EFB0@PAGE
+0x622CC: CSET            W8, LT
+0x622D0: ADD             X9, X9, #off_17EFB0@PAGEOFF
+0x622D4: LDR             X8, [X9,W8,UXTW#3]
+0x622D8: BR              X8
+0x622DC: CMP             W0, #0x7E ; '~'
+0x622E0: ADRP            X9, #off_17EFC0@PAGE
+0x622E4: CSET            W8, LT
+0x622E8: ADD             X9, X9, #off_17EFC0@PAGEOFF
+0x622EC: LDR             X8, [X9,W8,UXTW#3]
+0x622F0: BR              X8
+0x622F4: CMP             W0, #0x80
+0x622F8: ADRP            X9, #off_17EFD0@PAGE
+0x622FC: CSET            W8, LT
+0x62300: ADD             X9, X9, #off_17EFD0@PAGEOFF
+0x62304: LDR             X8, [X9,W8,UXTW#3]
+0x62308: BR              X8
+0x6230C: CMP             W0, #0x7F
+0x62310: ADRP            X9, #off_17EFF0@PAGE
+0x62314: CSET            W8, LT
+0x62318: ADD             X9, X9, #off_17EFF0@PAGEOFF
+0x6231C: LDR             X8, [X9,W8,UXTW#3]
+0x62320: BR              X8
+0x62324: LDR             X9, [X21,#0x30]
+0x62328: AND             W8, W26, #0xFFFF
+0x6232C: UBFX            W10, W26, #0xC, #4
+0x62330: UBFX            W8, W8, #8, #4
+0x62334: LSL             X10, X10, #2
+0x62338: LSL             X8, X8, #2
+0x6233C: LDR             D0, [X9,X8]
+0x62340: LDR             D1, [X9,X10]
+0x62344: FSUB            D0, D0, D1
+0x62348: STR             D0, [X9,X8]
+0x6234C: LDR             X8, [X23]
+0x62350: LDR             X9, [X25,#0x778]
+0x62354: ADD             X8, X8, #2
+0x62358: STR             X8, [X23]
+0x6235C: BR              X9
+0x62360: CMP             W0, #0xA1
+0x62364: ADRP            X9, #off_17EBA0@PAGE
+0x62368: CSET            W8, LT
+
+-- window target 0x62360 owner=0x62360-0x62378 --
+0x62360: CMP             W0, #0xA1
+0x62364: ADRP            X9, #off_17EBA0@PAGE
+0x62368: CSET            W8, LT
+0x6236C: ADD             X9, X9, #off_17EBA0@PAGEOFF
+0x62370: LDR             X8, [X9,W8,UXTW#3]
+0x62374: BR              X8
+0x62378: CMP             W0, #0xB1
+0x6237C: ADRP            X9, #off_17EBB0@PAGE
+0x62380: CSET            W8, LT
+0x62384: ADD             X9, X9, #off_17EBB0@PAGEOFF
+0x62388: LDR             X8, [X9,W8,UXTW#3]
+0x6238C: BR              X8
+0x62390: CMP             W0, #0xB9
+0x62394: ADRP            X9, #off_17EBC0@PAGE
+0x62398: CSET            W8, LT
+0x6239C: ADD             X9, X9, #off_17EBC0@PAGEOFF
+0x623A0: LDR             X8, [X9,W8,UXTW#3]
+0x623A4: BR              X8
+0x623A8: CMP             W0, #0xBD
+0x623AC: ADRP            X9, #off_17EBD0@PAGE
+0x623B0: CSET            W8, LT
+0x623B4: ADD             X9, X9, #off_17EBD0@PAGEOFF
+0x623B8: LDR             X8, [X9,W8,UXTW#3]
+0x623BC: BR              X8
+0x623C0: CMP             W0, #0xBF
+0x623C4: ADRP            X9, #off_17EBE0@PAGE
+0x623C8: CSET            W8, LT
+0x623CC: ADD             X9, X9, #off_17EBE0@PAGEOFF
+0x623D0: LDR             X8, [X9,W8,UXTW#3]
+0x623D4: BR              X8
+0x623D8: CMP             W0, #0xC0
+0x623DC: ADRP            X9, #off_17EBF0@PAGE
+0x623E0: CSET            W8, LT
+0x623E4: ADD             X9, X9, #off_17EBF0@PAGEOFF
+0x623E8: LDR             X8, [X9,W8,UXTW#3]
+0x623EC: BR              X8
+0x623F0: LDR             X8, [X21,#0x30]
+0x623F4: AND             W9, W26, #0xFFFF
+0x623F8: UBFX            W10, W26, #0xC, #4
+0x623FC: UBFX            W9, W9, #8, #4
+0x62400: LDR             W9, [X8,W9,UXTW#2]
+0x62404: LDR             W8, [X8,W10,UXTW#2]
+0x62408: CMP             W9, W8
+0x6240C: ADRP            X9, #off_181100@PAGE
+0x62410: CSET            W8, LE
+0x62414: ADD             X9, X9, #off_181100@PAGEOFF
+0x62418: LDR             X8, [X9,W8,UXTW#3]
+0x6241C: BR              X8
+0x62420: LDR             X8, [X23]
+0x62424: LDR             X9, [X25,#0x778]
+0x62428: ADD             X8, X8, #4
+0x6242C: STR             X8, [X23]
+0x62430: BR              X9
+0x62434: CMP             W0, #0x20 ; ' '
+0x62438: ADRP            X9, #off_17F370@PAGE
+0x6243C: CSET            W8, LT
+0x62440: ADD             X9, X9, #off_17F370@PAGEOFF
+0x62444: LDR             X8, [X9,W8,UXTW#3]
+0x62448: LDUR            X19, [X29,#-0x90]
+0x6244C: BR              X8
+
+-- window target 0x6250C owner=0x6250C-0x62524 --
+0x6250C: CMP             W0, #0xD0
+0x62510: ADRP            X9, #off_17E9C0@PAGE
+0x62514: CSET            W8, LT
+0x62518: ADD             X9, X9, #off_17E9C0@PAGEOFF
+0x6251C: LDR             X8, [X9,W8,UXTW#3]
+0x62520: BR              X8
+0x62524: CMP             W0, #0xD8
+0x62528: ADRP            X9, #off_17E9D0@PAGE
+0x6252C: CSET            W8, LT
+0x62530: ADD             X9, X9, #off_17E9D0@PAGEOFF
+0x62534: LDR             X8, [X9,W8,UXTW#3]
+0x62538: BR              X8
+0x6253C: CMP             W0, #0xDC
+0x62540: ADRP            X9, #off_17E9E0@PAGE
+0x62544: CSET            W8, LT
+0x62548: ADD             X9, X9, #off_17E9E0@PAGEOFF
+0x6254C: LDR             X8, [X9,W8,UXTW#3]
+0x62550: BR              X8
+0x62554: CMP             W0, #0xDA
+0x62558: ADRP            X9, #off_17EA20@PAGE
+0x6255C: CSET            W8, LT
+0x62560: ADD             X9, X9, #off_17EA20@PAGEOFF
+0x62564: LDR             X8, [X9,W8,UXTW#3]
+0x62568: BR              X8
+0x6256C: CMP             W0, #0xDB
+0x62570: ADRP            X9, #off_17EA30@PAGE
+0x62574: CSET            W8, LT
+0x62578: ADD             X9, X9, #off_17EA30@PAGEOFF
+0x6257C: LDR             X8, [X9,W8,UXTW#3]
+0x62580: BR              X8
+0x62584: MOV             W1, #1
+0x62588: MOV             X0, X23
+0x6258C: BL              loc_8B26C
+0x62590: LDR             X8, [X23]
+0x62594: LDR             X9, [X25,#0x778]
+0x62598: ADD             X8, X8, W0,SXTH#1
+0x6259C: STR             X8, [X23]
+0x625A0: BR              X9
+0x625A4: CMP             W0, #0x51 ; 'Q'
+0x625A8: ADRP            X9, #off_17F190@PAGE
+0x625AC: CSET            W8, LT
+0x625B0: ADD             X9, X9, #off_17F190@PAGEOFF
+0x625B4: LDR             X8, [X9,W8,UXTW#3]
+0x625B8: SUB             X9, X29, #0x118
+0x625BC: LDUR            X19, [X9,#-0x100]
+0x625C0: BR              X8
+0x625C4: CMP             W0, #0x59 ; 'Y'
+0x625C8: ADRP            X9, #off_17F1A0@PAGE
+0x625CC: CSET            W8, LT
+0x625D0: ADD             X9, X9, #off_17F1A0@PAGEOFF
+0x625D4: LDR             X8, [X9,W8,UXTW#3]
+0x625D8: BR              X8
+0x625DC: CMP             W0, #0x5D ; ']'
+0x625E0: ADRP            X9, #off_17F1B0@PAGE
+0x625E4: CSET            W8, LT
+0x625E8: ADD             X9, X9, #off_17F1B0@PAGEOFF
+0x625EC: LDR             X8, [X9,W8,UXTW#3]
+0x625F0: BR              X8
+0x625F4: CMP             W0, #0x5F ; '_'
+0x625F8: ADRP            X9, #off_17F1C0@PAGE
+
+-- window target 0x7DD4C owner=0x7DD4C-0x7DD94 --
+0x7DD4C: MOV             W0, #0x20 ; ' '; unsigned __int64
+0x7DD50: BL              j__Znwm; operator new(ulong)
+0x7DD54: LDUR            X10, [X29,#-0x78]
+0x7DD58: LDRB            W8, [X21,#0x48]
+0x7DD5C: MOV             W9, #0x2C ; ','
+0x7DD60: STR             W24, [X0,#0x18]
+0x7DD64: STR             X10, [X0]
+0x7DD68: LDUR            X10, [X29,#-0x88]
+0x7DD6C: EOR             W8, W8, W9
+0x7DD70: STRB            W8, [X0,#8]
+0x7DD74: STR             X0, [X28]
+0x7DD78: STR             X10, [X0,#0x10]
+0x7DD7C: MOV             W0, #0x18; unsigned __int64
+0x7DD80: BL              j__Znwm; operator new(ulong)
+0x7DD84: LDUR            X8, [X29,#-0x80]
+0x7DD88: STR             X22, [X0]
+0x7DD8C: STRB            WZR, [X0,#0x10]
+0x7DD90: STR             X0, [X8]
+0x7DD94: MOV             W0, #0x20 ; ' '; unsigned __int64
+0x7DD98: BL              j__Znwm; operator new(ulong)
+0x7DD9C: LDUR            X10, [X29,#-0x78]
+0x7DDA0: LDRB            W8, [X21,#0x48]
+0x7DDA4: MOV             W9, #0x2C ; ','
+0x7DDA8: MOV             X23, X0
+0x7DDAC: STR             X10, [X0]
+0x7DDB0: LDUR            X10, [X29,#-0x88]
+0x7DDB4: EOR             W8, W8, W9
+0x7DDB8: STR             W24, [X0,#0x18]
+0x7DDBC: STRB            W8, [X0,#8]
+0x7DDC0: STR             X10, [X0,#0x10]
+0x7DDC4: STR             X0, [X28]
+0x7DDC8: MOV             W0, #0x18; unsigned __int64
+0x7DDCC: BL              j__Znwm; operator new(ulong)
+0x7DDD0: ADRP            X8, #off_17E768@PAGE
+0x7DDD4: LDR             X8, [X8,#off_17E768@PAGEOFF]; loc_620AC
+0x7DDD8: LDUR            X9, [X29,#-0x80]
+0x7DDDC: STR             X22, [X0]
+0x7DDE0: STRB            WZR, [X0,#0x10]
+0x7DDE4: STUR            X0, [X29,#-0x98]
+0x7DDE8: STR             X0, [X9]
+0x7DDEC: BR              X8; loc_620AC
+0x7DDF0: UBFX            W1, W26, #8, #8
+0x7DDF4: MOV             X0, X21
+0x7DDF8: BL              sub_7DFE0
+0x7DDFC: LDP             X9, X8, [X22]
+0x7DE00: MOV             X1, X0
+0x7DE04: LDR             X9, [X9,#0x660]
+0x7DE08: MOV             X0, X8
+0x7DE0C: BLR             X9
+0x7DE10: UBFX            W1, W26, #8, #8
+0x7DE14: MOV             X0, X21
+0x7DE18: BL              sub_7DFE0
+0x7DE1C: LDP             X9, X8, [X22]
+0x7DE20: MOV             X1, X0
+0x7DE24: LDR             X9, [X9,#0x660]
+0x7DE28: MOV             X0, X8
+0x7DE2C: BLR             X9
+0x7DE30: ADRP            X8, #off_17F848@PAGE
+0x7DE34: LDR             X8, [X8,#off_17F848@PAGEOFF]; loc_7DCD4
+0x7DE38: BR              X8 ; loc_7DCD4
+
+-- window target 0x7DD94 owner=0x6208C-0x620B8 --
+0x7DD94: MOV             W0, #0x20 ; ' '; unsigned __int64
+0x7DD98: BL              j__Znwm; operator new(ulong)
+0x7DD9C: LDUR            X10, [X29,#-0x78]
+0x7DDA0: LDRB            W8, [X21,#0x48]
+0x7DDA4: MOV             W9, #0x2C ; ','
+0x7DDA8: MOV             X23, X0
+0x7DDAC: STR             X10, [X0]
+0x7DDB0: LDUR            X10, [X29,#-0x88]
+0x7DDB4: EOR             W8, W8, W9
+0x7DDB8: STR             W24, [X0,#0x18]
+0x7DDBC: STRB            W8, [X0,#8]
+0x7DDC0: STR             X10, [X0,#0x10]
+0x7DDC4: STR             X0, [X28]
+0x7DDC8: MOV             W0, #0x18; unsigned __int64
+0x7DDCC: BL              j__Znwm; operator new(ulong)
+0x7DDD0: ADRP            X8, #off_17E768@PAGE
+0x7DDD4: LDR             X8, [X8,#off_17E768@PAGEOFF]; loc_620AC
+0x7DDD8: LDUR            X9, [X29,#-0x80]
+0x7DDDC: STR             X22, [X0]
+0x7DDE0: STRB            WZR, [X0,#0x10]
+0x7DDE4: STUR            X0, [X29,#-0x98]
+0x7DDE8: STR             X0, [X9]
+0x7DDEC: BR              X8; loc_620AC
+0x7DDF0: UBFX            W1, W26, #8, #8
+0x7DDF4: MOV             X0, X21
+0x7DDF8: BL              sub_7DFE0
+0x7DDFC: LDP             X9, X8, [X22]
+0x7DE00: MOV             X1, X0
+0x7DE04: LDR             X9, [X9,#0x660]
+0x7DE08: MOV             X0, X8
+0x7DE0C: BLR             X9
+0x7DE10: UBFX            W1, W26, #8, #8
+0x7DE14: MOV             X0, X21
+0x7DE18: BL              sub_7DFE0
+0x7DE1C: LDP             X9, X8, [X22]
+0x7DE20: MOV             X1, X0
+0x7DE24: LDR             X9, [X9,#0x660]
+0x7DE28: MOV             X0, X8
+0x7DE2C: BLR             X9
+0x7DE30: ADRP            X8, #off_17F848@PAGE
+0x7DE34: LDR             X8, [X8,#off_17F848@PAGEOFF]; loc_7DCD4
+0x7DE38: BR              X8 ; loc_7DCD4
+0x7DE3C: MOV             X0, X20
+0x7DE40: MOV             X1, XZR
+0x7DE44: BL              sub_87D04
+0x7DE48: MOV             X0, X28
+0x7DE4C: MOV             X1, XZR
+0x7DE50: BL              sub_87CDC
+0x7DE54: MOV             X0, X20
+0x7DE58: MOV             X1, XZR
+0x7DE5C: BL              sub_87D04
+0x7DE60: MOV             X0, X28
+0x7DE64: MOV             X1, XZR
+0x7DE68: BL              sub_87CDC
+0x7DE6C: ADRP            X8, #off_186E68@PAGE
+0x7DE70: LDR             X8, [X8,#off_186E68@PAGEOFF]; loc_7DCEC
+0x7DE74: BR              X8 ; loc_7DCEC
+0x7DE78: MOV             X8, XZR
+0x7DE7C: LDRB            W9, [X0,X8]
+0x7DE80: SUB             W9, W9, #4
+
+==== QWORDS 0x17E788 ====
+0x17E788 -> 0x62144
+0x17E790 -> 0x62168
+0x17E798 -> 0x6227C
+0x17E7A0 -> 0x62180
+0x17E7A8 -> 0x62360
+0x17E7B0 -> 0x62198
+0x17E7B8 -> 0x6250C
+0x17E7C0 -> 0x621B0
+0x17E7C8 -> 0x627C8
+0x17E7D0 -> 0x621C8
+0x17E7D8 -> 0x62D0C
+0x17E7E0 -> 0x621E0
+0x17E7E8 -> 0x64A10
+0x17E7F0 -> 0x663B0
+0x17E7F8 -> 0x621F8
+0x17E800 -> 0x663C8
+0x17E808 -> 0x7DC8C
+0x17E810 -> 0x620AC
+0x17E818 -> 0x663DC
+0x17E820 -> 0x62210
+
+-- window target 0x620AC owner=0x6208C-0x620B8 --
+0x620AC: ADRP            X25, #off_17E778@PAGE
+0x620B0: LDR             X8, [X25,#off_17E778@PAGEOFF]; loc_62118
+0x620B4: BR              X8; loc_62118
+0x620B8: MOV             X0, X23
+0x620BC: MOV             X1, XZR
+0x620C0: BL              loc_8B52C
+0x620C4: MOV             W1, W0
+0x620C8: MOV             X0, X23
+0x620CC: BL              sub_7DF0C
+0x620D0: B               loc_62118
+0x620D4: MOV             W1, #1
+0x620D8: MOV             X0, X23
+0x620DC: UBFX            W19, W26, #8, #8
+0x620E0: BL              loc_8B26C
+0x620E4: LDR             X8, [X21,#0x30]
+0x620E8: LSL             W9, W0, #0x10
+0x620EC: STR             W9, [X8,W19,UXTW#2]
+0x620F0: MOV             W1, #1
+0x620F4: MOV             X0, X23
+0x620F8: UBFX            W24, W26, #8, #8
+0x620FC: BL              loc_8B26C
+0x62100: LDR             X8, [X21,#0x30]
+0x62104: LSL             W9, W0, #0x10
+0x62108: STR             W9, [X8,W24,UXTW#2]
+0x6210C: ADRP            X8, #off_17F910@PAGE
+0x62110: LDR             X8, [X8,#off_17F910@PAGEOFF]; loc_6423C
+0x62114: BR              X8 ; loc_6423C
+0x62118: LDR             X19, [X23]
+0x6211C: MOV             X0, X23
+0x62120: MOV             X1, XZR
+0x62124: BL              loc_8B52C
+0x62128: MOV             W26, W0
+0x6212C: MOV             X0, X23
+0x62130: MOV             W1, W26
+0x62134: BL              sub_7DF0C
+0x62138: ADRP            X8, #off_17E788@PAGE
+0x6213C: LDR             X8, [X8,#off_17E788@PAGEOFF]; loc_62144
+0x62140: BR              X8 ; loc_62144
+0x62144: CMP             W0, #0x82
+0x62148: ADRP            X9, #off_17E790@PAGE
+0x6214C: CSET            W8, LT
+0x62150: ADD             X9, X9, #off_17E790@PAGEOFF
+0x62154: LDR             X8, [X9,W8,UXTW#3]
+0x62158: LDUR            X9, [X29,#-0x78]
+0x6215C: SUB             X9, X19, X9
+0x62160: LSR             X27, X9, #1
+0x62164: BR              X8
+0x62168: CMP             W0, #0xC1
+0x6216C: ADRP            X9, #off_17E7A0@PAGE
+0x62170: CSET            W8, LT
+0x62174: ADD             X9, X9, #off_17E7A0@PAGEOFF
+0x62178: LDR             X8, [X9,W8,UXTW#3]
+0x6217C: BR              X8
+0x62180: CMP             W0, #0xE0
+0x62184: ADRP            X9, #off_17E7B0@PAGE
+0x62188: CSET            W8, LT
+0x6218C: ADD             X9, X9, #off_17E7B0@PAGEOFF
+0x62190: LDR             X8, [X9,W8,UXTW#3]
+0x62194: BR              X8
+0x62198: CMP             W0, #0xF0
+
+-- window target 0x62144 owner=0x6208C-0x620B8 --
+0x62144: CMP             W0, #0x82
+0x62148: ADRP            X9, #off_17E790@PAGE
+0x6214C: CSET            W8, LT
+0x62150: ADD             X9, X9, #off_17E790@PAGEOFF
+0x62154: LDR             X8, [X9,W8,UXTW#3]
+0x62158: LDUR            X9, [X29,#-0x78]
+0x6215C: SUB             X9, X19, X9
+0x62160: LSR             X27, X9, #1
+0x62164: BR              X8
+0x62168: CMP             W0, #0xC1
+0x6216C: ADRP            X9, #off_17E7A0@PAGE
+0x62170: CSET            W8, LT
+0x62174: ADD             X9, X9, #off_17E7A0@PAGEOFF
+0x62178: LDR             X8, [X9,W8,UXTW#3]
+0x6217C: BR              X8
+0x62180: CMP             W0, #0xE0
+0x62184: ADRP            X9, #off_17E7B0@PAGE
+0x62188: CSET            W8, LT
+0x6218C: ADD             X9, X9, #off_17E7B0@PAGEOFF
+0x62190: LDR             X8, [X9,W8,UXTW#3]
+0x62194: BR              X8
+0x62198: CMP             W0, #0xF0
+0x6219C: ADRP            X9, #off_17E7C0@PAGE
+0x621A0: CSET            W8, LT
+0x621A4: ADD             X9, X9, #off_17E7C0@PAGEOFF
+0x621A8: LDR             X8, [X9,W8,UXTW#3]
+0x621AC: BR              X8
+0x621B0: CMP             W0, #0xF8
+0x621B4: ADRP            X9, #off_17E7D0@PAGE
+0x621B8: CSET            W8, LT
+0x621BC: ADD             X9, X9, #off_17E7D0@PAGEOFF
+0x621C0: LDR             X8, [X9,W8,UXTW#3]
+0x621C4: BR              X8
+0x621C8: CMP             W0, #0xFC
+0x621CC: ADRP            X9, #off_17E7E0@PAGE
+0x621D0: CSET            W8, LT
+0x621D4: ADD             X9, X9, #off_17E7E0@PAGEOFF
+0x621D8: LDR             X8, [X9,W8,UXTW#3]
+0x621DC: BR              X8
+0x621E0: CMP             W0, #0xFE
+0x621E4: ADRP            X9, #off_17E7F0@PAGE
+0x621E8: CSET            W8, LT
+0x621EC: ADD             X9, X9, #off_17E7F0@PAGEOFF
+0x621F0: LDR             X8, [X9,W8,UXTW#3]
+0x621F4: BR              X8
+0x621F8: CMP             W0, #0xFD
+0x621FC: ADRP            X9, #off_17E820@PAGE
+0x62200: CSET            W8, LT
+0x62204: ADD             X9, X9, #off_17E820@PAGEOFF
+0x62208: LDR             X8, [X9,W8,UXTW#3]
+0x6220C: BR              X8
+0x62210: ADRP            X8, #off_17F8B8@PAGE
+0x62214: LDR             X8, [X8,#off_17F8B8@PAGEOFF]; loc_62234
+0x62218: BR              X8 ; loc_62234
+0x6221C: MOV             W1, #1
+0x62220: MOV             X0, X23
+0x62224: UBFX            W19, W26, #8, #8
+0x62228: BL              sub_84218
+0x6222C: LDR             X8, [X21,#0x30]
+0x62230: STR             W0, [X8,W19,UXTW#2]
+
+-- window target 0x62168 owner=0x62168-0x62180 --
+0x62168: CMP             W0, #0xC1
+0x6216C: ADRP            X9, #off_17E7A0@PAGE
+0x62170: CSET            W8, LT
+0x62174: ADD             X9, X9, #off_17E7A0@PAGEOFF
+0x62178: LDR             X8, [X9,W8,UXTW#3]
+0x6217C: BR              X8
+0x62180: CMP             W0, #0xE0
+0x62184: ADRP            X9, #off_17E7B0@PAGE
+0x62188: CSET            W8, LT
+0x6218C: ADD             X9, X9, #off_17E7B0@PAGEOFF
+0x62190: LDR             X8, [X9,W8,UXTW#3]
+0x62194: BR              X8
+0x62198: CMP             W0, #0xF0
+0x6219C: ADRP            X9, #off_17E7C0@PAGE
+0x621A0: CSET            W8, LT
+0x621A4: ADD             X9, X9, #off_17E7C0@PAGEOFF
+0x621A8: LDR             X8, [X9,W8,UXTW#3]
+0x621AC: BR              X8
+0x621B0: CMP             W0, #0xF8
+0x621B4: ADRP            X9, #off_17E7D0@PAGE
+0x621B8: CSET            W8, LT
+0x621BC: ADD             X9, X9, #off_17E7D0@PAGEOFF
+0x621C0: LDR             X8, [X9,W8,UXTW#3]
+0x621C4: BR              X8
+0x621C8: CMP             W0, #0xFC
+0x621CC: ADRP            X9, #off_17E7E0@PAGE
+0x621D0: CSET            W8, LT
+0x621D4: ADD             X9, X9, #off_17E7E0@PAGEOFF
+0x621D8: LDR             X8, [X9,W8,UXTW#3]
+0x621DC: BR              X8
+0x621E0: CMP             W0, #0xFE
+0x621E4: ADRP            X9, #off_17E7F0@PAGE
+0x621E8: CSET            W8, LT
+0x621EC: ADD             X9, X9, #off_17E7F0@PAGEOFF
+0x621F0: LDR             X8, [X9,W8,UXTW#3]
+0x621F4: BR              X8
+0x621F8: CMP             W0, #0xFD
+0x621FC: ADRP            X9, #off_17E820@PAGE
+0x62200: CSET            W8, LT
+0x62204: ADD             X9, X9, #off_17E820@PAGEOFF
+0x62208: LDR             X8, [X9,W8,UXTW#3]
+0x6220C: BR              X8
+0x62210: ADRP            X8, #off_17F8B8@PAGE
+0x62214: LDR             X8, [X8,#off_17F8B8@PAGEOFF]; loc_62234
+0x62218: BR              X8 ; loc_62234
+0x6221C: MOV             W1, #1
+0x62220: MOV             X0, X23
+0x62224: UBFX            W19, W26, #8, #8
+0x62228: BL              sub_84218
+0x6222C: LDR             X8, [X21,#0x30]
+0x62230: STR             W0, [X8,W19,UXTW#2]
+0x62234: MOV             W1, #1
+0x62238: MOV             X0, X23
+0x6223C: UBFX            W24, W26, #8, #8
+0x62240: BL              sub_84218
+0x62244: LDR             X8, [X21,#0x30]
+0x62248: STR             W0, [X8,W24,UXTW#2]
+0x6224C: ADRP            X8, #off_17F8C0@PAGE
+0x62250: LDR             X8, [X8,#off_17F8C0@PAGEOFF]; loc_62258
+0x62254: BR              X8 ; loc_62258
+
+-- window target 0x62180 owner=0x62180-0x62198 --
+0x62180: CMP             W0, #0xE0
+0x62184: ADRP            X9, #off_17E7B0@PAGE
+0x62188: CSET            W8, LT
+0x6218C: ADD             X9, X9, #off_17E7B0@PAGEOFF
+0x62190: LDR             X8, [X9,W8,UXTW#3]
+0x62194: BR              X8
+0x62198: CMP             W0, #0xF0
+0x6219C: ADRP            X9, #off_17E7C0@PAGE
+0x621A0: CSET            W8, LT
+0x621A4: ADD             X9, X9, #off_17E7C0@PAGEOFF
+0x621A8: LDR             X8, [X9,W8,UXTW#3]
+0x621AC: BR              X8
+0x621B0: CMP             W0, #0xF8
+0x621B4: ADRP            X9, #off_17E7D0@PAGE
+0x621B8: CSET            W8, LT
+0x621BC: ADD             X9, X9, #off_17E7D0@PAGEOFF
+0x621C0: LDR             X8, [X9,W8,UXTW#3]
+0x621C4: BR              X8
+0x621C8: CMP             W0, #0xFC
+0x621CC: ADRP            X9, #off_17E7E0@PAGE
+0x621D0: CSET            W8, LT
+0x621D4: ADD             X9, X9, #off_17E7E0@PAGEOFF
+0x621D8: LDR             X8, [X9,W8,UXTW#3]
+0x621DC: BR              X8
+0x621E0: CMP             W0, #0xFE
+0x621E4: ADRP            X9, #off_17E7F0@PAGE
+0x621E8: CSET            W8, LT
+0x621EC: ADD             X9, X9, #off_17E7F0@PAGEOFF
+0x621F0: LDR             X8, [X9,W8,UXTW#3]
+0x621F4: BR              X8
+0x621F8: CMP             W0, #0xFD
+0x621FC: ADRP            X9, #off_17E820@PAGE
+0x62200: CSET            W8, LT
+0x62204: ADD             X9, X9, #off_17E820@PAGEOFF
+0x62208: LDR             X8, [X9,W8,UXTW#3]
+0x6220C: BR              X8
+0x62210: ADRP            X8, #off_17F8B8@PAGE
+0x62214: LDR             X8, [X8,#off_17F8B8@PAGEOFF]; loc_62234
+0x62218: BR              X8 ; loc_62234
+0x6221C: MOV             W1, #1
+0x62220: MOV             X0, X23
+0x62224: UBFX            W19, W26, #8, #8
+0x62228: BL              sub_84218
+0x6222C: LDR             X8, [X21,#0x30]
+0x62230: STR             W0, [X8,W19,UXTW#2]
+0x62234: MOV             W1, #1
+0x62238: MOV             X0, X23
+0x6223C: UBFX            W24, W26, #8, #8
+0x62240: BL              sub_84218
+0x62244: LDR             X8, [X21,#0x30]
+0x62248: STR             W0, [X8,W24,UXTW#2]
+0x6224C: ADRP            X8, #off_17F8C0@PAGE
+0x62250: LDR             X8, [X8,#off_17F8C0@PAGEOFF]; loc_62258
+0x62254: BR              X8 ; loc_62258
+0x62258: CMP             W0, #0
+0x6225C: ADRP            X9, #off_17F8D0@PAGE
+0x62260: CSET            W8, EQ
+0x62264: ADD             X9, X9, #off_17F8D0@PAGEOFF
+0x62268: LDR             X8, [X9,W8,UXTW#3]
+0x6226C: BR              X8
+
+-- window target 0x62198 owner=0x62198-0x621B0 --
+0x62198: CMP             W0, #0xF0
+0x6219C: ADRP            X9, #off_17E7C0@PAGE
+0x621A0: CSET            W8, LT
+0x621A4: ADD             X9, X9, #off_17E7C0@PAGEOFF
+0x621A8: LDR             X8, [X9,W8,UXTW#3]
+0x621AC: BR              X8
+0x621B0: CMP             W0, #0xF8
+0x621B4: ADRP            X9, #off_17E7D0@PAGE
+0x621B8: CSET            W8, LT
+0x621BC: ADD             X9, X9, #off_17E7D0@PAGEOFF
+0x621C0: LDR             X8, [X9,W8,UXTW#3]
+0x621C4: BR              X8
+0x621C8: CMP             W0, #0xFC
+0x621CC: ADRP            X9, #off_17E7E0@PAGE
+0x621D0: CSET            W8, LT
+0x621D4: ADD             X9, X9, #off_17E7E0@PAGEOFF
+0x621D8: LDR             X8, [X9,W8,UXTW#3]
+0x621DC: BR              X8
+0x621E0: CMP             W0, #0xFE
+0x621E4: ADRP            X9, #off_17E7F0@PAGE
+0x621E8: CSET            W8, LT
+0x621EC: ADD             X9, X9, #off_17E7F0@PAGEOFF
+0x621F0: LDR             X8, [X9,W8,UXTW#3]
+0x621F4: BR              X8
+0x621F8: CMP             W0, #0xFD
+0x621FC: ADRP            X9, #off_17E820@PAGE
+0x62200: CSET            W8, LT
+0x62204: ADD             X9, X9, #off_17E820@PAGEOFF
+0x62208: LDR             X8, [X9,W8,UXTW#3]
+0x6220C: BR              X8
+0x62210: ADRP            X8, #off_17F8B8@PAGE
+0x62214: LDR             X8, [X8,#off_17F8B8@PAGEOFF]; loc_62234
+0x62218: BR              X8 ; loc_62234
+0x6221C: MOV             W1, #1
+0x62220: MOV             X0, X23
+0x62224: UBFX            W19, W26, #8, #8
+0x62228: BL              sub_84218
+0x6222C: LDR             X8, [X21,#0x30]
+0x62230: STR             W0, [X8,W19,UXTW#2]
+0x62234: MOV             W1, #1
+0x62238: MOV             X0, X23
+0x6223C: UBFX            W24, W26, #8, #8
+0x62240: BL              sub_84218
+0x62244: LDR             X8, [X21,#0x30]
+0x62248: STR             W0, [X8,W24,UXTW#2]
+0x6224C: ADRP            X8, #off_17F8C0@PAGE
+0x62250: LDR             X8, [X8,#off_17F8C0@PAGEOFF]; loc_62258
+0x62254: BR              X8 ; loc_62258
+0x62258: CMP             W0, #0
+0x6225C: ADRP            X9, #off_17F8D0@PAGE
+0x62260: CSET            W8, EQ
+0x62264: ADD             X9, X9, #off_17F8D0@PAGEOFF
+0x62268: LDR             X8, [X9,W8,UXTW#3]
+0x6226C: BR              X8
+0x62270: ADRP            X8, #off_17F8E8@PAGE
+0x62274: LDR             X8, [X8,#off_17F8E8@PAGEOFF]; sub_64308
+0x62278: BR              X8 ; sub_64308
+0x6227C: CMP             W0, #0x42 ; 'B'
+0x62280: ADRP            X9, #off_17EF80@PAGE
+0x62284: CSET            W8, LT
+
+-- window target 0x621B0 owner=0x621B0-0x621C8 --
+0x621B0: CMP             W0, #0xF8
+0x621B4: ADRP            X9, #off_17E7D0@PAGE
+0x621B8: CSET            W8, LT
+0x621BC: ADD             X9, X9, #off_17E7D0@PAGEOFF
+0x621C0: LDR             X8, [X9,W8,UXTW#3]
+0x621C4: BR              X8
+0x621C8: CMP             W0, #0xFC
+0x621CC: ADRP            X9, #off_17E7E0@PAGE
+0x621D0: CSET            W8, LT
+0x621D4: ADD             X9, X9, #off_17E7E0@PAGEOFF
+0x621D8: LDR             X8, [X9,W8,UXTW#3]
+0x621DC: BR              X8
+0x621E0: CMP             W0, #0xFE
+0x621E4: ADRP            X9, #off_17E7F0@PAGE
+0x621E8: CSET            W8, LT
+0x621EC: ADD             X9, X9, #off_17E7F0@PAGEOFF
+0x621F0: LDR             X8, [X9,W8,UXTW#3]
+0x621F4: BR              X8
+0x621F8: CMP             W0, #0xFD
+0x621FC: ADRP            X9, #off_17E820@PAGE
+0x62200: CSET            W8, LT
+0x62204: ADD             X9, X9, #off_17E820@PAGEOFF
+0x62208: LDR             X8, [X9,W8,UXTW#3]
+0x6220C: BR              X8
+0x62210: ADRP            X8, #off_17F8B8@PAGE
+0x62214: LDR             X8, [X8,#off_17F8B8@PAGEOFF]; loc_62234
+0x62218: BR              X8 ; loc_62234
+0x6221C: MOV             W1, #1
+0x62220: MOV             X0, X23
+0x62224: UBFX            W19, W26, #8, #8
+0x62228: BL              sub_84218
+0x6222C: LDR             X8, [X21,#0x30]
+0x62230: STR             W0, [X8,W19,UXTW#2]
+0x62234: MOV             W1, #1
+0x62238: MOV             X0, X23
+0x6223C: UBFX            W24, W26, #8, #8
+0x62240: BL              sub_84218
+0x62244: LDR             X8, [X21,#0x30]
+0x62248: STR             W0, [X8,W24,UXTW#2]
+0x6224C: ADRP            X8, #off_17F8C0@PAGE
+0x62250: LDR             X8, [X8,#off_17F8C0@PAGEOFF]; loc_62258
+0x62254: BR              X8 ; loc_62258
+0x62258: CMP             W0, #0
+0x6225C: ADRP            X9, #off_17F8D0@PAGE
+0x62260: CSET            W8, EQ
+0x62264: ADD             X9, X9, #off_17F8D0@PAGEOFF
+0x62268: LDR             X8, [X9,W8,UXTW#3]
+0x6226C: BR              X8
+0x62270: ADRP            X8, #off_17F8E8@PAGE
+0x62274: LDR             X8, [X8,#off_17F8E8@PAGEOFF]; sub_64308
+0x62278: BR              X8 ; sub_64308
+0x6227C: CMP             W0, #0x42 ; 'B'
+0x62280: ADRP            X9, #off_17EF80@PAGE
+0x62284: CSET            W8, LT
+0x62288: ADD             X9, X9, #off_17EF80@PAGEOFF
+0x6228C: LDR             X8, [X9,W8,UXTW#3]
+0x62290: BR              X8
+0x62294: CMP             W0, #0x61 ; 'a'
+0x62298: ADRP            X9, #off_17EF90@PAGE
+0x6229C: CSET            W8, LT
+
+-- window target 0x621C8 owner=0x621C8-0x621E0 --
+0x621C8: CMP             W0, #0xFC
+0x621CC: ADRP            X9, #off_17E7E0@PAGE
+0x621D0: CSET            W8, LT
+0x621D4: ADD             X9, X9, #off_17E7E0@PAGEOFF
+0x621D8: LDR             X8, [X9,W8,UXTW#3]
+0x621DC: BR              X8
+0x621E0: CMP             W0, #0xFE
+0x621E4: ADRP            X9, #off_17E7F0@PAGE
+0x621E8: CSET            W8, LT
+0x621EC: ADD             X9, X9, #off_17E7F0@PAGEOFF
+0x621F0: LDR             X8, [X9,W8,UXTW#3]
+0x621F4: BR              X8
+0x621F8: CMP             W0, #0xFD
+0x621FC: ADRP            X9, #off_17E820@PAGE
+0x62200: CSET            W8, LT
+0x62204: ADD             X9, X9, #off_17E820@PAGEOFF
+0x62208: LDR             X8, [X9,W8,UXTW#3]
+0x6220C: BR              X8
+0x62210: ADRP            X8, #off_17F8B8@PAGE
+0x62214: LDR             X8, [X8,#off_17F8B8@PAGEOFF]; loc_62234
+0x62218: BR              X8 ; loc_62234
+0x6221C: MOV             W1, #1
+0x62220: MOV             X0, X23
+0x62224: UBFX            W19, W26, #8, #8
+0x62228: BL              sub_84218
+0x6222C: LDR             X8, [X21,#0x30]
+0x62230: STR             W0, [X8,W19,UXTW#2]
+0x62234: MOV             W1, #1
+0x62238: MOV             X0, X23
+0x6223C: UBFX            W24, W26, #8, #8
+0x62240: BL              sub_84218
+0x62244: LDR             X8, [X21,#0x30]
+0x62248: STR             W0, [X8,W24,UXTW#2]
+0x6224C: ADRP            X8, #off_17F8C0@PAGE
+0x62250: LDR             X8, [X8,#off_17F8C0@PAGEOFF]; loc_62258
+0x62254: BR              X8 ; loc_62258
+0x62258: CMP             W0, #0
+0x6225C: ADRP            X9, #off_17F8D0@PAGE
+0x62260: CSET            W8, EQ
+0x62264: ADD             X9, X9, #off_17F8D0@PAGEOFF
+0x62268: LDR             X8, [X9,W8,UXTW#3]
+0x6226C: BR              X8
+0x62270: ADRP            X8, #off_17F8E8@PAGE
+0x62274: LDR             X8, [X8,#off_17F8E8@PAGEOFF]; sub_64308
+0x62278: BR              X8 ; sub_64308
+0x6227C: CMP             W0, #0x42 ; 'B'
+0x62280: ADRP            X9, #off_17EF80@PAGE
+0x62284: CSET            W8, LT
+0x62288: ADD             X9, X9, #off_17EF80@PAGEOFF
+0x6228C: LDR             X8, [X9,W8,UXTW#3]
+0x62290: BR              X8
+0x62294: CMP             W0, #0x61 ; 'a'
+0x62298: ADRP            X9, #off_17EF90@PAGE
+0x6229C: CSET            W8, LT
+0x622A0: ADD             X9, X9, #off_17EF90@PAGEOFF
+0x622A4: LDR             X8, [X9,W8,UXTW#3]
+0x622A8: BR              X8
+0x622AC: CMP             W0, #0x72 ; 'r'
+0x622B0: ADRP            X9, #off_17EFA0@PAGE
+0x622B4: CSET            W8, LT
+
+-- window target 0x621E0 owner=0x621E0-0x621F8 --
+0x621E0: CMP             W0, #0xFE
+0x621E4: ADRP            X9, #off_17E7F0@PAGE
+0x621E8: CSET            W8, LT
+0x621EC: ADD             X9, X9, #off_17E7F0@PAGEOFF
+0x621F0: LDR             X8, [X9,W8,UXTW#3]
+0x621F4: BR              X8
+0x621F8: CMP             W0, #0xFD
+0x621FC: ADRP            X9, #off_17E820@PAGE
+0x62200: CSET            W8, LT
+0x62204: ADD             X9, X9, #off_17E820@PAGEOFF
+0x62208: LDR             X8, [X9,W8,UXTW#3]
+0x6220C: BR              X8
+0x62210: ADRP            X8, #off_17F8B8@PAGE
+0x62214: LDR             X8, [X8,#off_17F8B8@PAGEOFF]; loc_62234
+0x62218: BR              X8 ; loc_62234
+0x6221C: MOV             W1, #1
+0x62220: MOV             X0, X23
+0x62224: UBFX            W19, W26, #8, #8
+0x62228: BL              sub_84218
+0x6222C: LDR             X8, [X21,#0x30]
+0x62230: STR             W0, [X8,W19,UXTW#2]
+0x62234: MOV             W1, #1
+0x62238: MOV             X0, X23
+0x6223C: UBFX            W24, W26, #8, #8
+0x62240: BL              sub_84218
+0x62244: LDR             X8, [X21,#0x30]
+0x62248: STR             W0, [X8,W24,UXTW#2]
+0x6224C: ADRP            X8, #off_17F8C0@PAGE
+0x62250: LDR             X8, [X8,#off_17F8C0@PAGEOFF]; loc_62258
+0x62254: BR              X8 ; loc_62258
+0x62258: CMP             W0, #0
+0x6225C: ADRP            X9, #off_17F8D0@PAGE
+0x62260: CSET            W8, EQ
+0x62264: ADD             X9, X9, #off_17F8D0@PAGEOFF
+0x62268: LDR             X8, [X9,W8,UXTW#3]
+0x6226C: BR              X8
+0x62270: ADRP            X8, #off_17F8E8@PAGE
+0x62274: LDR             X8, [X8,#off_17F8E8@PAGEOFF]; sub_64308
+0x62278: BR              X8 ; sub_64308
+0x6227C: CMP             W0, #0x42 ; 'B'
+0x62280: ADRP            X9, #off_17EF80@PAGE
+0x62284: CSET            W8, LT
+0x62288: ADD             X9, X9, #off_17EF80@PAGEOFF
+0x6228C: LDR             X8, [X9,W8,UXTW#3]
+0x62290: BR              X8
+0x62294: CMP             W0, #0x61 ; 'a'
+0x62298: ADRP            X9, #off_17EF90@PAGE
+0x6229C: CSET            W8, LT
+0x622A0: ADD             X9, X9, #off_17EF90@PAGEOFF
+0x622A4: LDR             X8, [X9,W8,UXTW#3]
+0x622A8: BR              X8
+0x622AC: CMP             W0, #0x72 ; 'r'
+0x622B0: ADRP            X9, #off_17EFA0@PAGE
+0x622B4: CSET            W8, LT
+0x622B8: ADD             X9, X9, #off_17EFA0@PAGEOFF
+0x622BC: LDR             X8, [X9,W8,UXTW#3]
+0x622C0: BR              X8
+0x622C4: CMP             W0, #0x7A ; 'z'
+0x622C8: ADRP            X9, #off_17EFB0@PAGE
+0x622CC: CSET            W8, LT
+
+-- window target 0x621F8 owner=0x621F8-0x62210 --
+0x621F8: CMP             W0, #0xFD
+0x621FC: ADRP            X9, #off_17E820@PAGE
+0x62200: CSET            W8, LT
+0x62204: ADD             X9, X9, #off_17E820@PAGEOFF
+0x62208: LDR             X8, [X9,W8,UXTW#3]
+0x6220C: BR              X8
+0x62210: ADRP            X8, #off_17F8B8@PAGE
+0x62214: LDR             X8, [X8,#off_17F8B8@PAGEOFF]; loc_62234
+0x62218: BR              X8 ; loc_62234
+0x6221C: MOV             W1, #1
+0x62220: MOV             X0, X23
+0x62224: UBFX            W19, W26, #8, #8
+0x62228: BL              sub_84218
+0x6222C: LDR             X8, [X21,#0x30]
+0x62230: STR             W0, [X8,W19,UXTW#2]
+0x62234: MOV             W1, #1
+0x62238: MOV             X0, X23
+0x6223C: UBFX            W24, W26, #8, #8
+0x62240: BL              sub_84218
+0x62244: LDR             X8, [X21,#0x30]
+0x62248: STR             W0, [X8,W24,UXTW#2]
+0x6224C: ADRP            X8, #off_17F8C0@PAGE
+0x62250: LDR             X8, [X8,#off_17F8C0@PAGEOFF]; loc_62258
+0x62254: BR              X8 ; loc_62258
+0x62258: CMP             W0, #0
+0x6225C: ADRP            X9, #off_17F8D0@PAGE
+0x62260: CSET            W8, EQ
+0x62264: ADD             X9, X9, #off_17F8D0@PAGEOFF
+0x62268: LDR             X8, [X9,W8,UXTW#3]
+0x6226C: BR              X8
+0x62270: ADRP            X8, #off_17F8E8@PAGE
+0x62274: LDR             X8, [X8,#off_17F8E8@PAGEOFF]; sub_64308
+0x62278: BR              X8 ; sub_64308
+0x6227C: CMP             W0, #0x42 ; 'B'
+0x62280: ADRP            X9, #off_17EF80@PAGE
+0x62284: CSET            W8, LT
+0x62288: ADD             X9, X9, #off_17EF80@PAGEOFF
+0x6228C: LDR             X8, [X9,W8,UXTW#3]
+0x62290: BR              X8
+0x62294: CMP             W0, #0x61 ; 'a'
+0x62298: ADRP            X9, #off_17EF90@PAGE
+0x6229C: CSET            W8, LT
+0x622A0: ADD             X9, X9, #off_17EF90@PAGEOFF
+0x622A4: LDR             X8, [X9,W8,UXTW#3]
+0x622A8: BR              X8
+0x622AC: CMP             W0, #0x72 ; 'r'
+0x622B0: ADRP            X9, #off_17EFA0@PAGE
+0x622B4: CSET            W8, LT
+0x622B8: ADD             X9, X9, #off_17EFA0@PAGEOFF
+0x622BC: LDR             X8, [X9,W8,UXTW#3]
+0x622C0: BR              X8
+0x622C4: CMP             W0, #0x7A ; 'z'
+0x622C8: ADRP            X9, #off_17EFB0@PAGE
+0x622CC: CSET            W8, LT
+0x622D0: ADD             X9, X9, #off_17EFB0@PAGEOFF
+0x622D4: LDR             X8, [X9,W8,UXTW#3]
+0x622D8: BR              X8
+0x622DC: CMP             W0, #0x7E ; '~'
+0x622E0: ADRP            X9, #off_17EFC0@PAGE
+0x622E4: CSET            W8, LT
+
+-- window target 0x62210 owner=0x62210-0x62270 --
+0x62210: ADRP            X8, #off_17F8B8@PAGE
+0x62214: LDR             X8, [X8,#off_17F8B8@PAGEOFF]; loc_62234
+0x62218: BR              X8 ; loc_62234
+0x6221C: MOV             W1, #1
+0x62220: MOV             X0, X23
+0x62224: UBFX            W19, W26, #8, #8
+0x62228: BL              sub_84218
+0x6222C: LDR             X8, [X21,#0x30]
+0x62230: STR             W0, [X8,W19,UXTW#2]
+0x62234: MOV             W1, #1
+0x62238: MOV             X0, X23
+0x6223C: UBFX            W24, W26, #8, #8
+0x62240: BL              sub_84218
+0x62244: LDR             X8, [X21,#0x30]
+0x62248: STR             W0, [X8,W24,UXTW#2]
+0x6224C: ADRP            X8, #off_17F8C0@PAGE
+0x62250: LDR             X8, [X8,#off_17F8C0@PAGEOFF]; loc_62258
+0x62254: BR              X8 ; loc_62258
+0x62258: CMP             W0, #0
+0x6225C: ADRP            X9, #off_17F8D0@PAGE
+0x62260: CSET            W8, EQ
+0x62264: ADD             X9, X9, #off_17F8D0@PAGEOFF
+0x62268: LDR             X8, [X9,W8,UXTW#3]
+0x6226C: BR              X8
+0x62270: ADRP            X8, #off_17F8E8@PAGE
+0x62274: LDR             X8, [X8,#off_17F8E8@PAGEOFF]; sub_64308
+0x62278: BR              X8 ; sub_64308
+0x6227C: CMP             W0, #0x42 ; 'B'
+0x62280: ADRP            X9, #off_17EF80@PAGE
+0x62284: CSET            W8, LT
+0x62288: ADD             X9, X9, #off_17EF80@PAGEOFF
+0x6228C: LDR             X8, [X9,W8,UXTW#3]
+0x62290: BR              X8
+0x62294: CMP             W0, #0x61 ; 'a'
+0x62298: ADRP            X9, #off_17EF90@PAGE
+0x6229C: CSET            W8, LT
+0x622A0: ADD             X9, X9, #off_17EF90@PAGEOFF
+0x622A4: LDR             X8, [X9,W8,UXTW#3]
+0x622A8: BR              X8
+0x622AC: CMP             W0, #0x72 ; 'r'
+0x622B0: ADRP            X9, #off_17EFA0@PAGE
+0x622B4: CSET            W8, LT
+0x622B8: ADD             X9, X9, #off_17EFA0@PAGEOFF
+0x622BC: LDR             X8, [X9,W8,UXTW#3]
+0x622C0: BR              X8
+0x622C4: CMP             W0, #0x7A ; 'z'
+0x622C8: ADRP            X9, #off_17EFB0@PAGE
+0x622CC: CSET            W8, LT
+0x622D0: ADD             X9, X9, #off_17EFB0@PAGEOFF
+0x622D4: LDR             X8, [X9,W8,UXTW#3]
+0x622D8: BR              X8
+0x622DC: CMP             W0, #0x7E ; '~'
+0x622E0: ADRP            X9, #off_17EFC0@PAGE
+0x622E4: CSET            W8, LT
+0x622E8: ADD             X9, X9, #off_17EFC0@PAGEOFF
+0x622EC: LDR             X8, [X9,W8,UXTW#3]
+0x622F0: BR              X8
+0x622F4: CMP             W0, #0x80
+0x622F8: ADRP            X9, #off_17EFD0@PAGE
+0x622FC: CSET            W8, LT
+
+-- window target 0x6227C owner=0x6227C-0x62294 --
+0x6227C: CMP             W0, #0x42 ; 'B'
+0x62280: ADRP            X9, #off_17EF80@PAGE
+0x62284: CSET            W8, LT
+0x62288: ADD             X9, X9, #off_17EF80@PAGEOFF
+0x6228C: LDR             X8, [X9,W8,UXTW#3]
+0x62290: BR              X8
+0x62294: CMP             W0, #0x61 ; 'a'
+0x62298: ADRP            X9, #off_17EF90@PAGE
+0x6229C: CSET            W8, LT
+0x622A0: ADD             X9, X9, #off_17EF90@PAGEOFF
+0x622A4: LDR             X8, [X9,W8,UXTW#3]
+0x622A8: BR              X8
+0x622AC: CMP             W0, #0x72 ; 'r'
+0x622B0: ADRP            X9, #off_17EFA0@PAGE
+0x622B4: CSET            W8, LT
+0x622B8: ADD             X9, X9, #off_17EFA0@PAGEOFF
+0x622BC: LDR             X8, [X9,W8,UXTW#3]
+0x622C0: BR              X8
+0x622C4: CMP             W0, #0x7A ; 'z'
+0x622C8: ADRP            X9, #off_17EFB0@PAGE
+0x622CC: CSET            W8, LT
+0x622D0: ADD             X9, X9, #off_17EFB0@PAGEOFF
+0x622D4: LDR             X8, [X9,W8,UXTW#3]
+0x622D8: BR              X8
+0x622DC: CMP             W0, #0x7E ; '~'
+0x622E0: ADRP            X9, #off_17EFC0@PAGE
+0x622E4: CSET            W8, LT
+0x622E8: ADD             X9, X9, #off_17EFC0@PAGEOFF
+0x622EC: LDR             X8, [X9,W8,UXTW#3]
+0x622F0: BR              X8
+0x622F4: CMP             W0, #0x80
+0x622F8: ADRP            X9, #off_17EFD0@PAGE
+0x622FC: CSET            W8, LT
+0x62300: ADD             X9, X9, #off_17EFD0@PAGEOFF
+0x62304: LDR             X8, [X9,W8,UXTW#3]
+0x62308: BR              X8
+0x6230C: CMP             W0, #0x7F
+0x62310: ADRP            X9, #off_17EFF0@PAGE
+0x62314: CSET            W8, LT
+0x62318: ADD             X9, X9, #off_17EFF0@PAGEOFF
+0x6231C: LDR             X8, [X9,W8,UXTW#3]
+0x62320: BR              X8
+0x62324: LDR             X9, [X21,#0x30]
+0x62328: AND             W8, W26, #0xFFFF
+0x6232C: UBFX            W10, W26, #0xC, #4
+0x62330: UBFX            W8, W8, #8, #4
+0x62334: LSL             X10, X10, #2
+0x62338: LSL             X8, X8, #2
+0x6233C: LDR             D0, [X9,X8]
+0x62340: LDR             D1, [X9,X10]
+0x62344: FSUB            D0, D0, D1
+0x62348: STR             D0, [X9,X8]
+0x6234C: LDR             X8, [X23]
+0x62350: LDR             X9, [X25,#0x778]
+0x62354: ADD             X8, X8, #2
+0x62358: STR             X8, [X23]
+0x6235C: BR              X9
+0x62360: CMP             W0, #0xA1
+0x62364: ADRP            X9, #off_17EBA0@PAGE
+0x62368: CSET            W8, LT
+
+-- window target 0x62360 owner=0x62360-0x62378 --
+0x62360: CMP             W0, #0xA1
+0x62364: ADRP            X9, #off_17EBA0@PAGE
+0x62368: CSET            W8, LT
+0x6236C: ADD             X9, X9, #off_17EBA0@PAGEOFF
+0x62370: LDR             X8, [X9,W8,UXTW#3]
+0x62374: BR              X8
+0x62378: CMP             W0, #0xB1
+0x6237C: ADRP            X9, #off_17EBB0@PAGE
+0x62380: CSET            W8, LT
+0x62384: ADD             X9, X9, #off_17EBB0@PAGEOFF
+0x62388: LDR             X8, [X9,W8,UXTW#3]
+0x6238C: BR              X8
+0x62390: CMP             W0, #0xB9
+0x62394: ADRP            X9, #off_17EBC0@PAGE
+0x62398: CSET            W8, LT
+0x6239C: ADD             X9, X9, #off_17EBC0@PAGEOFF
+0x623A0: LDR             X8, [X9,W8,UXTW#3]
+0x623A4: BR              X8
+0x623A8: CMP             W0, #0xBD
+0x623AC: ADRP            X9, #off_17EBD0@PAGE
+0x623B0: CSET            W8, LT
+0x623B4: ADD             X9, X9, #off_17EBD0@PAGEOFF
+0x623B8: LDR             X8, [X9,W8,UXTW#3]
+0x623BC: BR              X8
+0x623C0: CMP             W0, #0xBF
+0x623C4: ADRP            X9, #off_17EBE0@PAGE
+0x623C8: CSET            W8, LT
+0x623CC: ADD             X9, X9, #off_17EBE0@PAGEOFF
+0x623D0: LDR             X8, [X9,W8,UXTW#3]
+0x623D4: BR              X8
+0x623D8: CMP             W0, #0xC0
+0x623DC: ADRP            X9, #off_17EBF0@PAGE
+0x623E0: CSET            W8, LT
+0x623E4: ADD             X9, X9, #off_17EBF0@PAGEOFF
+0x623E8: LDR             X8, [X9,W8,UXTW#3]
+0x623EC: BR              X8
+0x623F0: LDR             X8, [X21,#0x30]
+0x623F4: AND             W9, W26, #0xFFFF
+0x623F8: UBFX            W10, W26, #0xC, #4
+0x623FC: UBFX            W9, W9, #8, #4
+0x62400: LDR             W9, [X8,W9,UXTW#2]
+0x62404: LDR             W8, [X8,W10,UXTW#2]
+0x62408: CMP             W9, W8
+0x6240C: ADRP            X9, #off_181100@PAGE
+0x62410: CSET            W8, LE
+0x62414: ADD             X9, X9, #off_181100@PAGEOFF
+0x62418: LDR             X8, [X9,W8,UXTW#3]
+0x6241C: BR              X8
+0x62420: LDR             X8, [X23]
+0x62424: LDR             X9, [X25,#0x778]
+0x62428: ADD             X8, X8, #4
+0x6242C: STR             X8, [X23]
+0x62430: BR              X9
+0x62434: CMP             W0, #0x20 ; ' '
+0x62438: ADRP            X9, #off_17F370@PAGE
+0x6243C: CSET            W8, LT
+0x62440: ADD             X9, X9, #off_17F370@PAGEOFF
+0x62444: LDR             X8, [X9,W8,UXTW#3]
+0x62448: LDUR            X19, [X29,#-0x90]
+0x6244C: BR              X8
+
+-- window target 0x6250C owner=0x6250C-0x62524 --
+0x6250C: CMP             W0, #0xD0
+0x62510: ADRP            X9, #off_17E9C0@PAGE
+0x62514: CSET            W8, LT
+0x62518: ADD             X9, X9, #off_17E9C0@PAGEOFF
+0x6251C: LDR             X8, [X9,W8,UXTW#3]
+0x62520: BR              X8
+0x62524: CMP             W0, #0xD8
+0x62528: ADRP            X9, #off_17E9D0@PAGE
+0x6252C: CSET            W8, LT
+0x62530: ADD             X9, X9, #off_17E9D0@PAGEOFF
+0x62534: LDR             X8, [X9,W8,UXTW#3]
+0x62538: BR              X8
+0x6253C: CMP             W0, #0xDC
+0x62540: ADRP            X9, #off_17E9E0@PAGE
+0x62544: CSET            W8, LT
+0x62548: ADD             X9, X9, #off_17E9E0@PAGEOFF
+0x6254C: LDR             X8, [X9,W8,UXTW#3]
+0x62550: BR              X8
+0x62554: CMP             W0, #0xDA
+0x62558: ADRP            X9, #off_17EA20@PAGE
+0x6255C: CSET            W8, LT
+0x62560: ADD             X9, X9, #off_17EA20@PAGEOFF
+0x62564: LDR             X8, [X9,W8,UXTW#3]
+0x62568: BR              X8
+0x6256C: CMP             W0, #0xDB
+0x62570: ADRP            X9, #off_17EA30@PAGE
+0x62574: CSET            W8, LT
+0x62578: ADD             X9, X9, #off_17EA30@PAGEOFF
+0x6257C: LDR             X8, [X9,W8,UXTW#3]
+0x62580: BR              X8
+0x62584: MOV             W1, #1
+0x62588: MOV             X0, X23
+0x6258C: BL              loc_8B26C
+0x62590: LDR             X8, [X23]
+0x62594: LDR             X9, [X25,#0x778]
+0x62598: ADD             X8, X8, W0,SXTH#1
+0x6259C: STR             X8, [X23]
+0x625A0: BR              X9
+0x625A4: CMP             W0, #0x51 ; 'Q'
+0x625A8: ADRP            X9, #off_17F190@PAGE
+0x625AC: CSET            W8, LT
+0x625B0: ADD             X9, X9, #off_17F190@PAGEOFF
+0x625B4: LDR             X8, [X9,W8,UXTW#3]
+0x625B8: SUB             X9, X29, #0x118
+0x625BC: LDUR            X19, [X9,#-0x100]
+0x625C0: BR              X8
+0x625C4: CMP             W0, #0x59 ; 'Y'
+0x625C8: ADRP            X9, #off_17F1A0@PAGE
+0x625CC: CSET            W8, LT
+0x625D0: ADD             X9, X9, #off_17F1A0@PAGEOFF
+0x625D4: LDR             X8, [X9,W8,UXTW#3]
+0x625D8: BR              X8
+0x625DC: CMP             W0, #0x5D ; ']'
+0x625E0: ADRP            X9, #off_17F1B0@PAGE
+0x625E4: CSET            W8, LT
+0x625E8: ADD             X9, X9, #off_17F1B0@PAGEOFF
+0x625EC: LDR             X8, [X9,W8,UXTW#3]
+0x625F0: BR              X8
+0x625F4: CMP             W0, #0x5F ; '_'
+0x625F8: ADRP            X9, #off_17F1C0@PAGE
+
+-- window target 0x627C8 owner=0x627C8-0x627E0 --
+0x627C8: CMP             W0, #0xE8
+0x627CC: ADRP            X9, #off_17E8D0@PAGE
+0x627D0: CSET            W8, LT
+0x627D4: ADD             X9, X9, #off_17E8D0@PAGEOFF
+0x627D8: LDR             X8, [X9,W8,UXTW#3]
+0x627DC: BR              X8
+0x627E0: CMP             W0, #0xEC
+0x627E4: ADRP            X9, #off_17E8E0@PAGE
+0x627E8: CSET            W8, LT
+0x627EC: ADD             X9, X9, #off_17E8E0@PAGEOFF
+0x627F0: LDR             X8, [X9,W8,UXTW#3]
+0x627F4: BR              X8
+0x627F8: CMP             W0, #0xEA
+0x627FC: ADRP            X9, #off_17E920@PAGE
+0x62800: CSET            W8, LT
+0x62804: ADD             X9, X9, #off_17E920@PAGEOFF
+0x62808: LDR             X8, [X9,W8,UXTW#3]
+0x6280C: BR              X8
+0x62810: CMP             W0, #0xEB
+0x62814: ADRP            X9, #off_17E930@PAGE
+0x62818: CSET            W8, LT
+0x6281C: ADD             X9, X9, #off_17E930@PAGEOFF
+0x62820: LDR             X8, [X9,W8,UXTW#3]
+0x62824: BR              X8
+0x62828: MOV             W1, #1
+0x6282C: MOV             X0, X23
+0x62830: UBFX            W19, W26, #8, #8
+0x62834: BL              loc_8B26C
+0x62838: LDR             X8, [X21,#0x30]
+0x6283C: AND             X9, X0, #0xFF
+0x62840: LSL             X9, X9, #2
+0x62844: MOV             W1, #1
+0x62848: LDR             D8, [X8,X9]
+0x6284C: MOV             X0, X23
+0x62850: BL              loc_8B26C
+0x62854: LDR             X8, [X21,#0x30]
+0x62858: UBFX            W9, W0, #8, #8
+0x6285C: LSL             X9, X9, #2
+0x62860: LDR             D0, [X8,X9]
+0x62864: LSL             X9, X19, #2
+0x62868: FDIV            D0, D8, D0
+0x6286C: STR             D0, [X8,X9]
+0x62870: LDR             X8, [X23]
+0x62874: LDR             X9, [X25,#0x778]
+0x62878: ADD             X8, X8, #4
+0x6287C: STR             X8, [X23]
+0x62880: BR              X9
+0x62884: CMP             W0, #0x69 ; 'i'
+0x62888: ADRP            X9, #off_17F0A0@PAGE
+0x6288C: CSET            W8, LT
+0x62890: ADD             X9, X9, #off_17F0A0@PAGEOFF
+0x62894: LDR             X8, [X9,W8,UXTW#3]
+0x62898: BR              X8
+0x6289C: CMP             W0, #0x6E ; 'n'
+0x628A0: ADRP            X9, #off_17F0B0@PAGE
+0x628A4: CSET            W8, LT
+0x628A8: ADD             X9, X9, #off_17F0B0@PAGEOFF
+0x628AC: LDR             X8, [X9,W8,UXTW#3]
+0x628B0: BR              X8
+0x628B4: CMP             W0, #0x70 ; 'p'
+
+-- window target 0x62D0C owner=0x62D0C-0x62D24 --
+0x62D0C: CMP             W0, #0xF4
+0x62D10: ADRP            X9, #off_17E860@PAGE
+0x62D14: CSET            W8, LT
+0x62D18: ADD             X9, X9, #off_17E860@PAGEOFF
+0x62D1C: LDR             X8, [X9,W8,UXTW#3]
+0x62D20: BR              X8
+0x62D24: CMP             W0, #0xF6
+0x62D28: ADRP            X9, #off_17E870@PAGE
+0x62D2C: CSET            W8, LT
+0x62D30: ADD             X9, X9, #off_17E870@PAGEOFF
+0x62D34: LDR             X8, [X9,W8,UXTW#3]
+0x62D38: BR              X8
+0x62D3C: CMP             W0, #0xF5
+0x62D40: ADRP            X9, #off_17E890@PAGE
+0x62D44: CSET            W8, LT
+0x62D48: ADD             X9, X9, #off_17E890@PAGEOFF
+0x62D4C: LDR             X8, [X9,W8,UXTW#3]
+0x62D50: BR              X8
+0x62D54: MOV             W1, #1
+0x62D58: MOV             X0, X23
+0x62D5C: UBFX            W19, W26, #8, #8
+0x62D60: BL              loc_8B26C
+0x62D64: LDR             X8, [X21,#0x30]
+0x62D68: AND             X9, X0, #0xFF
+0x62D6C: LSL             X9, X9, #2
+0x62D70: MOV             W1, #1
+0x62D74: LDR             D8, [X8,X9]
+0x62D78: MOV             X0, X23
+0x62D7C: BL              loc_8B26C
+0x62D80: LDR             X8, [X21,#0x30]
+0x62D84: UBFX            W9, W0, #8, #8
+0x62D88: LSL             X9, X9, #2
+0x62D8C: LDR             D0, [X8,X9]
+0x62D90: LSL             X9, X19, #2
+0x62D94: FMUL            D0, D8, D0
+0x62D98: STR             D0, [X8,X9]
+0x62D9C: LDR             X8, [X23]
+0x62DA0: LDR             X9, [X25,#0x778]
+0x62DA4: ADD             X8, X8, #4
+0x62DA8: STR             X8, [X23]
+0x62DAC: BR              X9
+0x62DB0: CMP             W0, #0x76 ; 'v'
+0x62DB4: ADRP            X9, #off_17F030@PAGE
+0x62DB8: CSET            W8, LT
+0x62DBC: ADD             X9, X9, #off_17F030@PAGEOFF
+0x62DC0: LDR             X8, [X9,W8,UXTW#3]
+0x62DC4: BR              X8
+0x62DC8: CMP             W0, #0x78 ; 'x'
+0x62DCC: ADRP            X9, #off_17F040@PAGE
+0x62DD0: CSET            W8, LT
+0x62DD4: ADD             X9, X9, #off_17F040@PAGEOFF
+0x62DD8: LDR             X8, [X9,W8,UXTW#3]
+0x62DDC: BR              X8
+0x62DE0: CMP             W0, #0x79 ; 'y'
+0x62DE4: ADRP            X9, #off_17F050@PAGE
+0x62DE8: CSET            W8, LT
+0x62DEC: ADD             X9, X9, #off_17F050@PAGEOFF
+0x62DF0: LDR             X8, [X9,W8,UXTW#3]
+0x62DF4: BR              X8
+0x62DF8: LDR             X8, [X21,#0x30]
+
+-- window target 0x64A10 owner=0x64478-0x688FC --
+0x64A10: CMP             W0, #0xFA
+0x64A14: ADRP            X9, #off_17E830@PAGE
+0x64A18: CSET            W8, LT
+0x64A1C: ADD             X9, X9, #off_17E830@PAGEOFF
+0x64A20: LDR             X8, [X9,W8,UXTW#3]
+0x64A24: BR              X8
+0x64A28: CMP             W0, #0xFB
+0x64A2C: ADRP            X9, #off_17E840@PAGE
+0x64A30: CSET            W8, LT
+0x64A34: ADD             X9, X9, #off_17E840@PAGEOFF
+0x64A38: LDR             X8, [X9,W8,UXTW#3]
+0x64A3C: BR              X8
+0x64A40: ADRP            X8, #off_181568@PAGE
+0x64A44: LDR             X8, [X8,#off_181568@PAGEOFF]; loc_64A64
+0x64A48: BR              X8 ; loc_64A64
+0x64A4C: MOV             W1, #1
+0x64A50: MOV             X0, X23
+0x64A54: BL              loc_8B26C
+0x64A58: AND             X1, X0, #0xFF
+0x64A5C: MOV             X0, X21
+0x64A60: BL              sub_7DFE0
+0x64A64: MOV             W1, #1
+0x64A68: MOV             X0, X23
+0x64A6C: BL              loc_8B26C
+0x64A70: AND             X1, X0, #0xFF
+0x64A74: MOV             X0, X21
+0x64A78: BL              sub_7DFE0
+0x64A7C: ADRP            X8, #off_181578@PAGE
+0x64A80: LDR             X8, [X8,#off_181578@PAGEOFF]; loc_64A88
+0x64A84: BR              X8 ; loc_64A88
+0x64A88: CMP             X0, #0
+0x64A8C: ADRP            X9, #off_181580@PAGE
+0x64A90: CSET            W8, EQ
+0x64A94: ADD             X9, X9, #off_181580@PAGEOFF
+0x64A98: LDR             X8, [X9,W8,UXTW#3]
+0x64A9C: MOV             X24, X0
+0x64AA0: BR              X8
+0x64AA4: ADRP            X8, #off_181670@PAGE
+0x64AA8: LDR             X8, [X8,#off_181670@PAGEOFF]; loc_79258
+0x64AAC: BR              X8 ; loc_79258
+0x64AB0: CMP             W0, #0x8B
+0x64AB4: ADRP            X9, #off_17EEF0@PAGE
+0x64AB8: CSET            W8, LT
+0x64ABC: ADD             X9, X9, #off_17EEF0@PAGEOFF
+0x64AC0: LDR             X8, [X9,W8,UXTW#3]
+0x64AC4: LDUR            X19, [X29,#-0x88]
+0x64AC8: BR              X8
+0x64ACC: CMP             W0, #0x8C
+0x64AD0: ADRP            X9, #off_17EF00@PAGE
+0x64AD4: CSET            W8, LT
+0x64AD8: ADD             X9, X9, #off_17EF00@PAGEOFF
+0x64ADC: LDR             X8, [X9,W8,UXTW#3]
+0x64AE0: BR              X8
+0x64AE4: LDR             X8, [X21,#0x30]
+0x64AE8: UBFX            W9, W26, #0xC, #4
+0x64AEC: MOV             W1, #1
+0x64AF0: MOV             X0, X23
+0x64AF4: LDR             W24, [X8,W9,UXTW#2]
+0x64AF8: BL              loc_8B26C
+0x64AFC: AND             W2, W0, #0xFFFF
+
+-- window target 0x663B0 owner=0x64478-0x688FC --
+0x663B0: CMP             W0, #0xFF
+0x663B4: ADRP            X9, #off_17E800@PAGE
+0x663B8: CSET            W8, LT
+0x663BC: ADD             X9, X9, #off_17E800@PAGEOFF
+0x663C0: LDR             X8, [X9,W8,UXTW#3]
+0x663C4: BR              X8
+0x663C8: ADRP            X9, #off_17E810@PAGE
+0x663CC: CSET            W8, EQ
+0x663D0: ADD             X9, X9, #off_17E810@PAGEOFF
+0x663D4: LDR             X8, [X9,W8,UXTW#3]
+0x663D8: BR              X8
+0x663DC: ADRP            X8, #off_1866E0@PAGE
+0x663E0: LDR             X8, [X8,#off_1866E0@PAGEOFF]; loc_66418
+0x663E4: BR              X8 ; loc_66418
+0x663E8: LDR             X9, [X21,#0x30]
+0x663EC: AND             W8, W26, #0xFFFF
+0x663F0: UBFX            W8, W8, #8, #4
+0x663F4: UBFX            W10, W26, #0xC, #4
+0x663F8: LSL             X8, X8, #2
+0x663FC: LDR             X11, [X9,X8]
+0x66400: LDR             W10, [X9,W10,UXTW#2]
+0x66404: LSL             X10, X11, X10
+0x66408: STR             X10, [X9,X8]
+0x6640C: LDR             X8, [X23]
+0x66410: ADD             X8, X8, #2
+0x66414: STR             X8, [X23]
+0x66418: LDR             X9, [X21,#0x30]
+0x6641C: AND             W8, W26, #0xFFFF
+0x66420: UBFX            W8, W8, #8, #4
+0x66424: UBFX            W10, W26, #0xC, #4
+0x66428: LSL             X8, X8, #2
+0x6642C: LDR             X11, [X9,X8]
+0x66430: LDR             W10, [X9,W10,UXTW#2]
+0x66434: LSL             X10, X11, X10
+0x66438: STR             X10, [X9,X8]
+0x6643C: LDR             X8, [X23]
+0x66440: ADRP            X9, #off_1866F8@PAGE
+0x66444: LDR             X9, [X9,#off_1866F8@PAGEOFF]; loc_620AC
+0x66448: ADD             X8, X8, #2
+0x6644C: STR             X8, [X23]
+0x66450: BR              X9; loc_620AC
+0x66454: CMP             W0, #0x88
+0x66458: ADRP            X9, #off_17EF40@PAGE
+0x6645C: CSET            W8, LT
+0x66460: ADD             X9, X9, #off_17EF40@PAGEOFF
+0x66464: LDR             X8, [X9,W8,UXTW#3]
+0x66468: BR              X8
+0x6646C: ADRP            X8, #off_186E30@PAGE
+0x66470: LDR             X8, [X8,#off_186E30@PAGEOFF]; loc_66484
+0x66474: BR              X8 ; loc_66484
+0x66478: LDR             X8, [X23]
+0x6647C: ADD             X8, X8, #2
+0x66480: STR             X8, [X23]
+0x66484: LDR             X8, [X23]
+0x66488: ADRP            X9, #off_186E40@PAGE
+0x6648C: LDR             X9, [X9,#off_186E40@PAGEOFF]; loc_620AC
+0x66490: ADD             X8, X8, #2
+0x66494: STR             X8, [X23]
+0x66498: BR              X9; loc_620AC
+0x6649C: CMP             W0, #0x77 ; 'w'
+
+-- window target 0x663C8 owner=0x64478-0x688FC --
+0x663C8: ADRP            X9, #off_17E810@PAGE
+0x663CC: CSET            W8, EQ
+0x663D0: ADD             X9, X9, #off_17E810@PAGEOFF
+0x663D4: LDR             X8, [X9,W8,UXTW#3]
+0x663D8: BR              X8
+0x663DC: ADRP            X8, #off_1866E0@PAGE
+0x663E0: LDR             X8, [X8,#off_1866E0@PAGEOFF]; loc_66418
+0x663E4: BR              X8 ; loc_66418
+0x663E8: LDR             X9, [X21,#0x30]
+0x663EC: AND             W8, W26, #0xFFFF
+0x663F0: UBFX            W8, W8, #8, #4
+0x663F4: UBFX            W10, W26, #0xC, #4
+0x663F8: LSL             X8, X8, #2
+0x663FC: LDR             X11, [X9,X8]
+0x66400: LDR             W10, [X9,W10,UXTW#2]
+0x66404: LSL             X10, X11, X10
+0x66408: STR             X10, [X9,X8]
+0x6640C: LDR             X8, [X23]
+0x66410: ADD             X8, X8, #2
+0x66414: STR             X8, [X23]
+0x66418: LDR             X9, [X21,#0x30]
+0x6641C: AND             W8, W26, #0xFFFF
+0x66420: UBFX            W8, W8, #8, #4
+0x66424: UBFX            W10, W26, #0xC, #4
+0x66428: LSL             X8, X8, #2
+0x6642C: LDR             X11, [X9,X8]
+0x66430: LDR             W10, [X9,W10,UXTW#2]
+0x66434: LSL             X10, X11, X10
+0x66438: STR             X10, [X9,X8]
+0x6643C: LDR             X8, [X23]
+0x66440: ADRP            X9, #off_1866F8@PAGE
+0x66444: LDR             X9, [X9,#off_1866F8@PAGEOFF]; loc_620AC
+0x66448: ADD             X8, X8, #2
+0x6644C: STR             X8, [X23]
+0x66450: BR              X9; loc_620AC
+0x66454: CMP             W0, #0x88
+0x66458: ADRP            X9, #off_17EF40@PAGE
+0x6645C: CSET            W8, LT
+0x66460: ADD             X9, X9, #off_17EF40@PAGEOFF
+0x66464: LDR             X8, [X9,W8,UXTW#3]
+0x66468: BR              X8
+0x6646C: ADRP            X8, #off_186E30@PAGE
+0x66470: LDR             X8, [X8,#off_186E30@PAGEOFF]; loc_66484
+0x66474: BR              X8 ; loc_66484
+0x66478: LDR             X8, [X23]
+0x6647C: ADD             X8, X8, #2
+0x66480: STR             X8, [X23]
+0x66484: LDR             X8, [X23]
+0x66488: ADRP            X9, #off_186E40@PAGE
+0x6648C: LDR             X9, [X9,#off_186E40@PAGEOFF]; loc_620AC
+0x66490: ADD             X8, X8, #2
+0x66494: STR             X8, [X23]
+0x66498: BR              X9; loc_620AC
+0x6649C: CMP             W0, #0x77 ; 'w'
+0x664A0: ADRP            X9, #off_17F060@PAGE
+0x664A4: CSET            W8, LT
+0x664A8: ADD             X9, X9, #off_17F060@PAGEOFF
+0x664AC: LDR             X8, [X9,W8,UXTW#3]
+0x664B0: BR              X8
+0x664B4: ADRP            X8, #off_186BA8@PAGE
+
+-- window target 0x663DC owner=0x64478-0x688FC --
+0x663DC: ADRP            X8, #off_1866E0@PAGE
+0x663E0: LDR             X8, [X8,#off_1866E0@PAGEOFF]; loc_66418
+0x663E4: BR              X8 ; loc_66418
+0x663E8: LDR             X9, [X21,#0x30]
+0x663EC: AND             W8, W26, #0xFFFF
+0x663F0: UBFX            W8, W8, #8, #4
+0x663F4: UBFX            W10, W26, #0xC, #4
+0x663F8: LSL             X8, X8, #2
+0x663FC: LDR             X11, [X9,X8]
+0x66400: LDR             W10, [X9,W10,UXTW#2]
+0x66404: LSL             X10, X11, X10
+0x66408: STR             X10, [X9,X8]
+0x6640C: LDR             X8, [X23]
+0x66410: ADD             X8, X8, #2
+0x66414: STR             X8, [X23]
+0x66418: LDR             X9, [X21,#0x30]
+0x6641C: AND             W8, W26, #0xFFFF
+0x66420: UBFX            W8, W8, #8, #4
+0x66424: UBFX            W10, W26, #0xC, #4
+0x66428: LSL             X8, X8, #2
+0x6642C: LDR             X11, [X9,X8]
+0x66430: LDR             W10, [X9,W10,UXTW#2]
+0x66434: LSL             X10, X11, X10
+0x66438: STR             X10, [X9,X8]
+0x6643C: LDR             X8, [X23]
+0x66440: ADRP            X9, #off_1866F8@PAGE
+0x66444: LDR             X9, [X9,#off_1866F8@PAGEOFF]; loc_620AC
+0x66448: ADD             X8, X8, #2
+0x6644C: STR             X8, [X23]
+0x66450: BR              X9; loc_620AC
+0x66454: CMP             W0, #0x88
+0x66458: ADRP            X9, #off_17EF40@PAGE
+0x6645C: CSET            W8, LT
+0x66460: ADD             X9, X9, #off_17EF40@PAGEOFF
+0x66464: LDR             X8, [X9,W8,UXTW#3]
+0x66468: BR              X8
+0x6646C: ADRP            X8, #off_186E30@PAGE
+0x66470: LDR             X8, [X8,#off_186E30@PAGEOFF]; loc_66484
+0x66474: BR              X8 ; loc_66484
+0x66478: LDR             X8, [X23]
+0x6647C: ADD             X8, X8, #2
+0x66480: STR             X8, [X23]
+0x66484: LDR             X8, [X23]
+0x66488: ADRP            X9, #off_186E40@PAGE
+0x6648C: LDR             X9, [X9,#off_186E40@PAGEOFF]; loc_620AC
+0x66490: ADD             X8, X8, #2
+0x66494: STR             X8, [X23]
+0x66498: BR              X9; loc_620AC
+0x6649C: CMP             W0, #0x77 ; 'w'
+0x664A0: ADRP            X9, #off_17F060@PAGE
+0x664A4: CSET            W8, LT
+0x664A8: ADD             X9, X9, #off_17F060@PAGEOFF
+0x664AC: LDR             X8, [X9,W8,UXTW#3]
+0x664B0: BR              X8
+0x664B4: ADRP            X8, #off_186BA8@PAGE
+0x664B8: LDR             X8, [X8,#off_186BA8@PAGEOFF]; loc_7DA34
+0x664BC: BR              X8 ; loc_7DA34
+0x664C0: CMP             W0, #0x5C ; '\'
+0x664C4: ADRP            X9, #off_17F200@PAGE
+0x664C8: CSET            W8, LT
+
+-- window target 0x7DC8C owner=0x7DC40-0x7DCC4 --
+0x7DC8C: LDR             X9, [X21,#0x30]
+0x7DC90: UBFX            W8, W26, #8, #8
+0x7DC94: LSL             X8, X8, #2
+0x7DC98: ADRP            X10, #off_17F828@PAGE
+0x7DC9C: LDR             X10, [X10,#off_17F828@PAGEOFF]; loc_7DCAC
+0x7DCA0: LDR             X8, [X9,X8]
+0x7DCA4: STUR            X8, [X29,#-0xC0]
+0x7DCA8: BR              X10; loc_7DCAC
+0x7DCAC: ADRP            X8, #off_186E50@PAGE
+0x7DCB0: LDR             X8, [X8,#off_186E50@PAGEOFF]; loc_7DE54
+0x7DCB4: SUB             X9, X29, #0x120
+0x7DCB8: LDUR            X19, [X9,#-0x100]
+0x7DCBC: LDUR            X20, [X29,#-0x80]
+0x7DCC0: BR              X8; loc_7DE54
+0x7DCC4: ADRP            X8, #off_17F838@PAGE
+0x7DCC8: LDR             X8, [X8,#off_17F838@PAGEOFF]; loc_7DE10
+0x7DCCC: LDUR            X20, [X29,#-0x80]
+0x7DCD0: BR              X8; loc_7DE10
+0x7DCD4: ADRP            X8, #off_186E50@PAGE
+0x7DCD8: LDR             X8, [X8,#off_186E50@PAGEOFF]; loc_7DE54
+0x7DCDC: SUB             X9, X29, #0x120
+0x7DCE0: LDUR            X19, [X9,#-0x100]
+0x7DCE4: STUR            X0, [X29,#-0xC0]
+0x7DCE8: BR              X8; loc_7DE54
+0x7DCEC: LDR             X8, [X19,#0x28]
+0x7DCF0: LDUR            X9, [X29,#-0x70]
+0x7DCF4: CMP             X8, X9
+0x7DCF8: B.NE            loc_7DD24
+0x7DCFC: LDUR            X0, [X29,#-0xC0]
+0x7DD00: SUB             SP, X29, #0x60 ; '`'
+0x7DD04: LDP             X29, X30, [SP,#arg_60]
+0x7DD08: LDP             X20, X19, [SP,#arg_50]
+0x7DD0C: LDP             X22, X21, [SP,#arg_40]
+0x7DD10: LDP             X24, X23, [SP,#arg_30]
+0x7DD14: LDP             X26, X25, [SP,#arg_20]
+0x7DD18: LDP             X28, X27, [SP,#arg_10]
+0x7DD1C: LDR             D8, [SP+arg_0],#0x70
+0x7DD20: RET
+0x7DD24: BL              __stack_chk_fail
+0x7DD28: LDP             X8, X0, [X22]
+0x7DD2C: LDR             X8, [X8,#0x378]
+0x7DD30: BLR             X8
+0x7DD34: LDP             X8, X0, [X22]
+0x7DD38: LDR             X8, [X8,#0x378]
+0x7DD3C: BLR             X8
+0x7DD40: ADRP            X8, #off_17E700@PAGE
+0x7DD44: LDR             X8, [X8,#off_17E700@PAGEOFF]; loc_62020
+0x7DD48: BR              X8 ; loc_62020
+0x7DD4C: MOV             W0, #0x20 ; ' '; unsigned __int64
+0x7DD50: BL              j__Znwm; operator new(ulong)
+0x7DD54: LDUR            X10, [X29,#-0x78]
+0x7DD58: LDRB            W8, [X21,#0x48]
+0x7DD5C: MOV             W9, #0x2C ; ','
+0x7DD60: STR             W24, [X0,#0x18]
+0x7DD64: STR             X10, [X0]
+0x7DD68: LDUR            X10, [X29,#-0x88]
+0x7DD6C: EOR             W8, W8, W9
+0x7DD70: STRB            W8, [X0,#8]
+0x7DD74: STR             X0, [X28]
+0x7DD78: STR             X10, [X0,#0x10]
+
+==== XREFS FROM 0x62118..0x62280 ====
+0x62124 BL              loc_8B52C                     -> 0x8B52C
+0x62134 BL              sub_7DF0C                     -> 0x7DF0C
+0x62138 ADRP            X8, #off_17E788@PAGE          -> 0x17E788
+0x6213C LDR             X8, [X8,#off_17E788@PAGEOFF]; loc_62144 -> 0x62144, 0x17E788
+0x62140 BR              X8 ; loc_62144                -> 0x62144
+0x62148 ADRP            X9, #off_17E790@PAGE          -> 0x17E790
+0x62150 ADD             X9, X9, #off_17E790@PAGEOFF   -> 0x17E790
+0x6216C ADRP            X9, #off_17E7A0@PAGE          -> 0x17E7A0
+0x62174 ADD             X9, X9, #off_17E7A0@PAGEOFF   -> 0x17E7A0
+0x62184 ADRP            X9, #off_17E7B0@PAGE          -> 0x17E7B0
+0x6218C ADD             X9, X9, #off_17E7B0@PAGEOFF   -> 0x17E7B0
+0x6219C ADRP            X9, #off_17E7C0@PAGE          -> 0x17E7C0
+0x621A4 ADD             X9, X9, #off_17E7C0@PAGEOFF   -> 0x17E7C0
+0x621B4 ADRP            X9, #off_17E7D0@PAGE          -> 0x17E7D0
+0x621BC ADD             X9, X9, #off_17E7D0@PAGEOFF   -> 0x17E7D0
+0x621CC ADRP            X9, #off_17E7E0@PAGE          -> 0x17E7E0
+0x621D4 ADD             X9, X9, #off_17E7E0@PAGEOFF   -> 0x17E7E0
+0x621E4 ADRP            X9, #off_17E7F0@PAGE          -> 0x17E7F0
+0x621EC ADD             X9, X9, #off_17E7F0@PAGEOFF   -> 0x17E7F0
+0x621FC ADRP            X9, #off_17E820@PAGE          -> 0x17E820
+0x62204 ADD             X9, X9, #off_17E820@PAGEOFF   -> 0x17E820
+0x62210 ADRP            X8, #off_17F8B8@PAGE          -> 0x17F8B8
+0x62214 LDR             X8, [X8,#off_17F8B8@PAGEOFF]; loc_62234 -> 0x62234, 0x17F8B8
+0x62218 BR              X8 ; loc_62234                -> 0x62234
+0x62228 BL              sub_84218                     -> 0x84218
+0x62240 BL              sub_84218                     -> 0x84218
+0x6224C ADRP            X8, #off_17F8C0@PAGE          -> 0x17F8C0
+0x62250 LDR             X8, [X8,#off_17F8C0@PAGEOFF]; loc_62258 -> 0x62258, 0x17F8C0
+0x62254 BR              X8 ; loc_62258                -> 0x62258
+0x6225C ADRP            X9, #off_17F8D0@PAGE          -> 0x17F8D0
+0x62264 ADD             X9, X9, #off_17F8D0@PAGEOFF   -> 0x17F8D0
+0x62270 ADRP            X8, #off_17F8E8@PAGE          -> 0x17F8E8
+0x62274 LDR             X8, [X8,#off_17F8E8@PAGEOFF]; sub_64308 -> 0x64308, 0x17F8E8
+0x62278 BR              X8 ; sub_64308                -> 0x64308

@@ -1,0 +1,1 @@
+(window.webpackJsonp=window.webpackJsonp||[]).push([["iMWP"],{iMWP:function(n,t,e){"use strict";e.r(t);var i=e("KHd+"),s=Object(i.a)({},function(){var n=this.$createElement;return(this._self._c||n)("div",{staticStyle:{padding:"30px"}},[this._v("\n  三级的第二个菜单拉开到静安寺了肯德基奥斯卡了\n")])},[],!1,null,null,null);s.options.__file="index2.vue",t.default=s.exports}}]);

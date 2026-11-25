@@ -1,0 +1,2526 @@
+input=D:\Desktop\360jiagu\temp\real_libjiagu_ida.so imagebase=0x0
+
+
+================ 0x2EA00 memcmp [0x2EA00,0x2EA10) ================
+CALLEES:
+  0x2EA04 -> 0x188E28 __imp_memcmp
+PSEUDOCODE:
+// attributes: thunk
+int memcmp(const void *s1, const void *s2, size_t n)
+{
+  return off_17C4E8(s1, s2, n);
+}
+
+
+
+================ 0x2EB70 j_interpreter_wrap_int64_t [0x2EB70,0x2EB80) ================
+CALLEES:
+  0x2EB74 -> 0xABE88 interpreter_wrap_int64_t
+PSEUDOCODE:
+// attributes: thunk
+__int64 j_interpreter_wrap_int64_t()
+{
+  return off_17C5A0();
+}
+
+
+
+================ 0x2EC70 j_strcmp [0x2EC70,0x2EC80) ================
+CALLEES:
+  0x2EC74 -> 0x57DE8 strcmp
+PSEUDOCODE:
+// attributes: thunk
+int j_strcmp(const char *a1, const char *a2)
+{
+  return off_17C620(a1, a2);
+}
+
+
+
+================ 0x2ECE0 memset [0x2ECE0,0x2ECF0) ================
+CALLEES:
+  0x2ECE4 -> 0x188F38 __imp_memset
+PSEUDOCODE:
+// attributes: thunk
+void *memset(void *s, int c, size_t n)
+{
+  return off_17C658(s, c, n);
+}
+
+
+
+================ 0x2ED20 j__Znwm [0x2ED20,0x2ED30) ================
+CALLEES:
+  0x2ED24 -> 0xDCEF0 _Znwm
+PSEUDOCODE:
+// attributes: thunk
+__int64 __fastcall operator new(unsigned __int64 a1)
+{
+  return off_17C678(a1);
+}
+
+
+
+================ 0x2ED60 malloc [0x2ED60,0x2ED70) ================
+CALLEES:
+  0x2ED64 -> 0x188F68 __imp_malloc
+PSEUDOCODE:
+// attributes: thunk
+void *malloc(size_t size)
+{
+  return off_17C698(size);
+}
+
+
+
+================ 0x2F520 j__ZdlPv [0x2F520,0x2F530) ================
+CALLEES:
+  0x2F524 -> 0xDCFB0 _ZdlPv
+PSEUDOCODE:
+// attributes: thunk
+void __fastcall operator delete(void *a1)
+{
+  off_17CA78(a1);
+}
+
+
+
+================ 0x2F6D0 free [0x2F6D0,0x2F6E0) ================
+CALLEES:
+  0x2F6D4 -> 0x189300 __imp_free
+PSEUDOCODE:
+// attributes: thunk
+void free(void *p)
+{
+  off_17CB50(p);
+}
+
+
+
+================ 0x2F720 atoi [0x2F720,0x2F730) ================
+CALLEES:
+  0x2F724 -> 0x189320 __imp_atoi
+PSEUDOCODE:
+// attributes: thunk
+int atoi(const char *a1)
+{
+  return off_17CB78(a1);
+}
+
+
+
+================ 0x2F900 memcpy [0x2F900,0x2F910) ================
+CALLEES:
+  0x2F904 -> 0x1893C8 __imp_memcpy
+PSEUDOCODE:
+// attributes: thunk
+void *memcpy(void *a1, const void *a2, size_t a3)
+{
+  return off_17CC68(a1, a2, a3);
+}
+
+
+
+================ 0x2F960 strlen [0x2F960,0x2F970) ================
+CALLEES:
+  0x2F964 -> 0x1893E8 __imp_strlen
+PSEUDOCODE:
+// attributes: thunk
+size_t strlen(const char *a1)
+{
+  return off_17CC98(a1);
+}
+
+
+
+================ 0x2F9B0 __stack_chk_fail [0x2F9B0,0x2F9C0) ================
+CALLEES:
+  0x2F9B4 -> 0x189408 __imp___stack_chk_fail
+PSEUDOCODE:
+// attributes: thunk
+void __noreturn _stack_chk_fail()
+{
+  off_17CCC0();
+}
+
+
+
+================ 0x2F9D0 mmap [0x2F9D0,0x2F9E0) ================
+CALLEES:
+  0x2F9D4 -> 0x189418 __imp_mmap
+PSEUDOCODE:
+// attributes: thunk
+void *mmap(void *addr, size_t len, int prot, int flags, int fd, __off_t offset)
+{
+  return off_17CCD0(addr, len, prot, flags, fd, offset);
+}
+
+
+
+================ 0x446E8 sub_446E8 [0x446E8,0x44AC0) ================
+CALLEES:
+  0x4471C -> 0x2F900 memcpy
+  0x44730 -> 0x5E940 sub_5E940
+  0x4473C -> 0x5EB90 sub_5EB90
+  0x4474C -> 0x2F960 strlen
+  0x4477C -> 0x2ED20 j__Znwm
+  0x447D4 -> 0x2F520 j__ZdlPv
+  0x4481C -> 0x2EA00 memcmp
+  0x44830 -> 0x2F720 atoi
+  0x44868 -> 0xB9B30 sub_B9B30
+  0x4487C -> 0x44FCC sub_44FCC
+  0x4488C -> 0xBFD14 sub_BFD14
+  0x448A0 -> 0xB9FE0 sub_B9FE0
+  0x448C8 -> 0xBFD98 sub_BFD98
+  0x44940 -> 0xBFE10 sub_BFE10
+  0x4497C -> 0xAC068 sub_AC068
+  0x449E8 -> 0x2F6D0 free
+  0x44ABC -> 0x2F9B0 __stack_chk_fail
+PSEUDOCODE:
+__int64 __fastcall sub_446E8(__int64 a1)
+{
+  unsigned int *v1; // x19
+  __int64 v2; // x21
+  void *v3; // x0
+  int v4; // w26
+  __int64 v5; // x20
+  size_t v6; // x0
+  size_t v7; // x23
+  char *v8; // x24
+  unsigned __int64 v9; // x22
+  size_t v10; // x0
+  void *v11; // x8
+  char *v12; // x23
+  size_t v13; // x2
+  int v14; // w27
+  int v15; // w0
+  int v16; // w8
+  _BOOL4 v17; // w23
+  __int64 v18; // x21
+  __int64 *v19; // x19
+  __int64 v20; // x8
+  unsigned int v21; // w21
+  __int64 v22; // x22
+  __int64 v23; // x23
+  __int64 v24; // x0
+  __int64 v25; // x19
+  __int64 v26; // x22
+  __int64 v27; // x20
+  __int64 v28; // x0
+  int v29; // w0
+  unsigned int v30; // w26
+  int v31; // w23
+  char *v32; // x24
+  __int64 v33; // x19
+  __int64 v35; // x8
+  __int64 v36; // x0
+  void *s1[4]; // [xsp+8h] [xbp-C8h] BYREF
+  int v38; // [xsp+2Ch] [xbp-A4h] BYREF
+  void *v39; // [xsp+30h] [xbp-A0h] BYREF
+  _QWORD v40[2]; // [xsp+38h] [xbp-98h] BYREF
+  void *v41; // [xsp+48h] [xbp-88h]
+  void *v42[2]; // [xsp+50h] [xbp-80h] BYREF
+  void *v43; // [xsp+60h] [xbp-70h]
+  unsigned int v44; // [xsp+6Ch] [xbp-64h] BYREF
+  void *v45[2]; // [xsp+70h] [xbp-60h] BYREF
+
+  v45[1] = *(void **)(_ReadStatusReg(TPIDR_EL0) + 40);
+  v1 = *(unsigned int **)a1;
+  v2 = *(_QWORD *)(a1 + 8);
+  v3 = memcpy(&v38, (const void *)v2, sizeof(v38));
+  v4 = v38;
+  v45[0] = 0;
+  v44 = 0;
+  if ( !v1 )
+    v1 = (unsigned int *)sub_5E940(v3);
+  v5 = sub_5EB90(v1);
+  v6 = strlen("fastLevel");
+  v7 = v6;
+  if ( v6 > 0x16 )
+  {
+    v9 = (v6 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v8 = (char *)operator new(v9);
+    v40[1] = v7;
+    v41 = v8;
+    v40[0] = v9 | 1;
+  }
+  else
+  {
+    LOBYTE(v40[0]) = 2 * v6;
+    v8 = (char *)v40 + 1;
+  }
+  memcpy(v8, "fastLevel", v7);
+  v8[v7] = 0;
+  (*(void (__fastcall **)(void **__return_ptr, unsigned int *, _QWORD *))(*(_QWORD *)v1 + 24LL))(v42, v1, v40);
+  if ( (v40[0] & 1) != 0 )
+    operator delete(v41);
+  v10 = strlen("");
+  if ( ((__int64)v42[0] & 1) != 0 )
+    v11 = v42[1];
+  else
+    v11 = (void *)((unsigned __int64)LOBYTE(v42[0]) >> 1);
+  if ( ((__int64)v42[0] & 1) != 0 )
+    v12 = (char *)v43;
+  else
+    v12 = (char *)v42 + 1;
+  if ( (unsigned __int64)v11 <= v10 )
+    v13 = (size_t)v11;
+  else
+    v13 = v10;
+  if ( (unsigned __int64)v11 < v10 )
+    v14 = -1;
+  else
+    v14 = (unsigned __int64)v11 > v10;
+  v15 = memcmp(v12, "", v13);
+  if ( v15 )
+    v16 = v15;
+  else
+    v16 = v14;
+  if ( v16 )
+    v17 = atoi(v12) == 2;
+  else
+    v17 = 0;
+  memcpy(s1, (const void *)(v2 + 4), 4u);
+  v18 = v2 + 8;
+  if ( !v17 )
+  {
+    v26 = LODWORD(s1[0]);
+    v27 = sub_BFE10(v5);
+    v28 = (*(__int64 (__fastcall **)(__int64, __int64, _QWORD, void **, unsigned int *))(*(_QWORD *)v27 + 16LL))(
+            v27,
+            v18,
+            (unsigned int)v26,
+            v45,
+            &v44);
+    if ( (v28 & 0x80000000) != 0 )
+      goto LABEL_47;
+    if ( v27 )
+      v28 = (*(__int64 (__fastcall **)(__int64))(*(_QWORD *)v27 + 8LL))(v27);
+    v27 = sub_AC068(v28);
+    v29 = (*(__int64 (__fastcall **)(__int64, void *, _QWORD))(*(_QWORD *)v27 + 16LL))(v27, v45[0], v44);
+    v30 = v4 - 4 - v26;
+    if ( !(v29 + v30) || (v31 = v29, (sub_B9B30(v29 + v30) & 0x80000000) != 0) )
+    {
+LABEL_47:
+      if ( !v27 )
+        goto LABEL_50;
+    }
+    else
+    {
+      v32 = (char *)s1[0];
+      if ( ((*(__int64 (__fastcall **)(__int64, void *, _QWORD, void *))(*(_QWORD *)v27 + 24LL))(
+              v27,
+              v45[0],
+              v44,
+              s1[0])
+          & 0x80000000) == 0 )
+      {
+        free(v45[0]);
+        (*(void (__fastcall **)(__int64))(*(_QWORD *)v27 + 8LL))(v27);
+        sub_44FCC(&v32[v31], v18 + v26, v30);
+        sub_BFD14(v32, 112, v1[7]);
+        goto LABEL_39;
+      }
+    }
+    v35 = *(_QWORD *)v27;
+    v36 = v27;
+LABEL_49:
+    (*(void (__fastcall **)(__int64))(v35 + 8))(v36);
+LABEL_50:
+    LODWORD(v25) = 0;
+    if ( ((__int64)v42[0] & 1) == 0 )
+      goto LABEL_42;
+    goto LABEL_41;
+  }
+  if ( (sub_B9B30((unsigned int)(v4 - 4)) & 0x80000000) != 0 )
+    goto LABEL_50;
+  sub_44FCC(s1[0], v18, (unsigned int)(v4 - 4));
+  sub_BFD14(s1[0], 112, v1[7]);
+  v19 = (__int64 *)operator new(0x178u);
+  sub_B9FE0((int)v19, s1[0]);
+  v20 = v19[5];
+  v21 = *(_DWORD *)(v20 + 56);
+  if ( v21 >= 2 )
+  {
+    v22 = *v19;
+    v23 = *(unsigned int *)(v20 + 60);
+    v24 = sub_BFD98("rc4", v5);
+    v25 = v24;
+    if ( !v24 )
+      goto LABEL_40;
+    if ( ((*(__int64 (__fastcall **)(__int64, char *, _QWORD, void **, unsigned int *))(*(_QWORD *)v24 + 16LL))(
+            v24,
+            (char *)s1[0] + *(unsigned int *)(v22 + v23),
+            (unsigned int)(*(_DWORD *)(v22 + v23 + 4LL * (v21 - 1)) - *(_DWORD *)(v22 + v23)),
+            &v39,
+            &v44)
+        & 0x80000000) == 0 )
+    {
+      memcpy((char *)s1[0] + *(unsigned int *)(v22 + v23), v39, v44);
+      (*(void (__fastcall **)(__int64))(*(_QWORD *)v25 + 8LL))(v25);
+      goto LABEL_39;
+    }
+    v35 = *(_QWORD *)v25;
+    v36 = v25;
+    goto LABEL_49;
+  }
+LABEL_39:
+  LODWORD(v25) = 1;
+LABEL_40:
+  if ( ((__int64)v42[0] & 1) != 0 )
+LABEL_41:
+    operator delete(v43);
+LABEL_42:
+  if ( !(_DWORD)v25 || (((__int64 (__fastcall *)(void *))loc_BA154)(s1[0]) & 1) == 0 )
+    return 0;
+  v33 = operator new(0x178u);
+  sub_B9FE0(v33, s1[0]);
+  return v33;
+}
+
+
+
+================ 0x44FCC sub_44FCC [0x44FCC,0x452AC) ================
+CALLEES:
+PSEUDOCODE:
+char *__fastcall sub_44FCC(char *result, char *a2, unsigned __int64 a3)
+{
+  unsigned __int64 v3; // x9
+  char *v5; // x8
+  char *v6; // x10
+  unsigned __int64 v7; // x11
+  char v8; // t1
+  unsigned __int64 v9; // x9
+  char *v10; // x8
+  char *v11; // x11
+  __int64 v12; // x10
+  __int64 v13; // t1
+  __int64 v14; // x8
+  char v15; // t1
+  unsigned __int64 v16; // x9
+  char *v17; // x8
+  unsigned __int64 v19; // x12
+  unsigned __int64 v20; // x10
+  char *v21; // x11
+  unsigned __int64 v22; // x13
+  unsigned __int64 v23; // x16
+  unsigned __int64 v24; // x14
+  __int128 *v25; // x12
+  char *v26; // x15
+  __int128 v27; // q0
+  __int128 v28; // q1
+  char *v29; // x8
+  char *v30; // x9
+  char v31; // t1
+  unsigned __int64 v32; // x14
+  __int64 v33; // x11
+  unsigned __int64 v34; // x10
+  char *v35; // x13
+  __int64 v36; // x12
+  char *v37; // x13
+  __int64 *v38; // x9
+  __int64 v39; // t1
+  char *v40; // x8
+  char *v41; // x9
+  __int64 v42; // x10
+  char v43; // t1
+  __int128 *v44; // x13
+  _OWORD *v45; // x14
+  unsigned __int64 v46; // x15
+  __int128 v47; // q0
+  __int128 v48; // q1
+  unsigned __int64 v49; // x15
+  __int128 *v50; // x13
+  _OWORD *v51; // x14
+  unsigned __int64 v52; // x12
+  __int128 v53; // q0
+  __int128 v54; // q1
+  unsigned __int64 v55; // x17
+  __int128 *v56; // x15
+  char *v57; // x16
+  unsigned __int64 v58; // x14
+  __int128 v59; // q0
+  __int128 v60; // q1
+
+  if ( result == a2 || !a3 )
+    return result;
+  if ( result < a2 )
+  {
+    if ( (((unsigned __int8)a2 | (unsigned __int8)result) & 7) == 0 )
+      goto LABEL_16;
+    v3 = 8LL - ((unsigned __int8)a2 & 7);
+    if ( (((unsigned __int8)a2 ^ (unsigned __int8)result) & 7) != 0 || a3 < 8 )
+      v3 = a3;
+    v5 = &a2[v3];
+    if ( v3 >= 0x20 && (v5 <= result || &result[v3] <= a2) )
+    {
+      v44 = (__int128 *)(a2 + 16);
+      v6 = &result[v3 & 0xFFFFFFFFFFFFFFE0LL];
+      a2 += v3 & 0xFFFFFFFFFFFFFFE0LL;
+      v7 = v3 - (v3 & 0xFFFFFFFFFFFFFFE0LL);
+      v45 = result + 16;
+      v46 = v3 & 0xFFFFFFFFFFFFFFE0LL;
+      do
+      {
+        v47 = *(v44 - 1);
+        v48 = *v44;
+        v44 += 2;
+        v46 -= 32LL;
+        *(v45 - 1) = v47;
+        *v45 = v48;
+        v45 += 2;
+      }
+      while ( v46 );
+      if ( v3 == (v3 & 0xFFFFFFFFFFFFFFE0LL) )
+        goto LABEL_15;
+    }
+    else
+    {
+      v6 = result;
+      v7 = v3;
+    }
+    do
+    {
+      v8 = *a2++;
+      --v7;
+      *v6++ = v8;
+    }
+    while ( v7 );
+LABEL_15:
+    a3 -= v3;
+    result += v3;
+    a2 = v5;
+LABEL_16:
+    if ( !(a3 >> 3) )
+      goto LABEL_23;
+    v9 = a3 & 0xFFFFFFFFFFFFFFF8LL;
+    v10 = &a2[a3 & 0xFFFFFFFFFFFFFFF8LL];
+    if ( a3 >= 0x20 && (result >= v10 || a2 >= &result[v9]) )
+    {
+      v12 = (a3 >> 3) & 3;
+      v49 = (a3 & 0xFFFFFFFFFFFFFFF8LL) - 8 * v12;
+      v50 = (__int128 *)(a2 + 16);
+      v51 = result + 16;
+      v11 = &result[v49];
+      a2 += v49;
+      v52 = (a3 >> 3) - v12;
+      do
+      {
+        v53 = *(v50 - 1);
+        v54 = *v50;
+        v50 += 2;
+        v52 -= 4LL;
+        *(v51 - 1) = v53;
+        *v51 = v54;
+        v51 += 2;
+      }
+      while ( v52 );
+      if ( !v12 )
+        goto LABEL_22;
+    }
+    else
+    {
+      v11 = result;
+      v12 = a3 >> 3;
+    }
+    do
+    {
+      v13 = *(_QWORD *)a2;
+      a2 += 8;
+      --v12;
+      *(_QWORD *)v11 = v13;
+      v11 += 8;
+    }
+    while ( v12 );
+LABEL_22:
+    result += v9;
+    a2 = v10;
+LABEL_23:
+    if ( (a3 & 7) != 0 )
+    {
+      v14 = -(__int64)(a3 & 7);
+      do
+      {
+        v15 = *a2++;
+        ++v14;
+        *result++ = v15;
+      }
+      while ( v14 );
+    }
+    return result;
+  }
+  v16 = (unsigned __int64)&a2[a3];
+  v17 = &result[a3];
+  if ( (((unsigned __int8)((_BYTE)a2 + a3) | (unsigned __int8)((_BYTE)result + a3)) & 7) != 0 )
+  {
+    if ( (((unsigned __int8)v16 ^ (unsigned __int8)v17) & 7) == 0 && a3 >= 9 )
+      v19 = v16 & 7;
+    else
+      v19 = a3;
+    v20 = a3 - v19;
+    v21 = &a2[a3 - v19];
+    if ( v19 < 0x20 || (unsigned __int64)&result[v20] < v16 && v21 < v17 )
+      goto LABEL_40;
+    v22 = v19 & 0x1F;
+    v23 = v22 - v19;
+    v24 = v19 - v22;
+    v25 = (__int128 *)&a2[a3 - 16];
+    v17 += v23;
+    v16 += v23;
+    v26 = &result[a3 - 16];
+    do
+    {
+      v28 = *(v25 - 1);
+      v27 = *v25;
+      v24 -= 32LL;
+      v25 -= 2;
+      *((_OWORD *)v26 - 1) = v28;
+      *(_OWORD *)v26 = v27;
+      v26 -= 32;
+    }
+    while ( v24 );
+    v19 = v22;
+    if ( v22 )
+    {
+LABEL_40:
+      v29 = v17 - 1;
+      v30 = (char *)(v16 - 1);
+      do
+      {
+        v31 = *v30--;
+        --v19;
+        *v29-- = v31;
+      }
+      while ( v19 );
+    }
+    v17 = &result[v20];
+    a3 = v20;
+    v16 = (unsigned __int64)v21;
+  }
+  v32 = a3 >> 3;
+  if ( a3 >> 3 )
+  {
+    v33 = -8LL * v32;
+    v34 = v16 - 8 * v32;
+    if ( a3 >= 0x20 && ((unsigned __int64)&v17[-8 * v32] >= v16 || v34 >= (unsigned __int64)v17) )
+    {
+      v36 = (a3 >> 3) & 3;
+      v55 = 8 * v36 - (a3 & 0xFFFFFFFFFFFFFFF8LL);
+      v56 = (__int128 *)(v16 - 16);
+      v57 = v17 - 16;
+      v35 = &v17[v55];
+      v16 += v55;
+      v58 = v32 - v36;
+      do
+      {
+        v60 = *(v56 - 1);
+        v59 = *v56;
+        v56 -= 2;
+        v58 -= 4LL;
+        *((_OWORD *)v57 - 1) = v60;
+        *(_OWORD *)v57 = v59;
+        v57 -= 32;
+      }
+      while ( v58 );
+      if ( !v36 )
+        goto LABEL_50;
+    }
+    else
+    {
+      v35 = v17;
+      v36 = a3 >> 3;
+    }
+    v37 = v35 - 8;
+    v38 = (__int64 *)(v16 - 8);
+    do
+    {
+      v39 = *v38--;
+      --v36;
+      *(_QWORD *)v37 = v39;
+      v37 -= 8;
+    }
+    while ( v36 );
+LABEL_50:
+    v17 += v33;
+    v16 = v34;
+  }
+  if ( (a3 & 7) != 0 )
+  {
+    v40 = v17 - 1;
+    v41 = (char *)(v16 - 1);
+    v42 = -(__int64)(a3 & 7);
+    do
+    {
+      v43 = *v41--;
+      ++v42;
+      *v40-- = v43;
+    }
+    while ( v42 );
+  }
+  return result;
+}
+
+
+
+================ 0x4DA68 sub_4DA68 [0x4DA68,0x4DB30) ================
+CALLEES:
+  0x4DAE4 -> 0x2EDD0 memmove
+  0x4DB14 -> 0x39A40 sub_39A40
+PSEUDOCODE:
+unsigned __int8 *__fastcall sub_4DA68(unsigned __int8 *a1, unsigned __int8 *a2)
+{
+  unsigned __int64 v3; // x9
+  unsigned __int64 v4; // x8
+  const void *v5; // x7
+  size_t v6; // x20
+  unsigned __int64 v7; // x1
+  size_t v8; // x2
+  void *v9; // x21
+  unsigned __int64 v10; // x3
+
+  if ( a1 == a2 )
+    return a1;
+  v3 = *a2;
+  v4 = *a1;
+  if ( (v3 & 1) != 0 )
+    v5 = (const void *)*((_QWORD *)a2 + 2);
+  else
+    v5 = a2 + 1;
+  if ( (v3 & 1) != 0 )
+    v6 = *((_QWORD *)a2 + 1);
+  else
+    v6 = v3 >> 1;
+  if ( (v4 & 1) != 0 )
+  {
+    v7 = (*(_QWORD *)a1 & 0xFFFFFFFFFFFFFFFELL) - 1;
+    v8 = v6 - v7;
+    if ( v6 <= v7 )
+      goto LABEL_10;
+  }
+  else
+  {
+    v7 = 22;
+    v8 = v6 - 22;
+    if ( v6 <= 0x16 )
+    {
+LABEL_10:
+      if ( (v4 & 1) != 0 )
+        v9 = (void *)*((_QWORD *)a1 + 2);
+      else
+        v9 = a1 + 1;
+      memmove(v9, v5, v6);
+      *((_BYTE *)v9 + v6) = 0;
+      if ( (*a1 & 1) != 0 )
+        *((_QWORD *)a1 + 1) = v6;
+      else
+        *a1 = 2 * v6;
+      return a1;
+    }
+  }
+  if ( (v4 & 1) != 0 )
+    v10 = *((_QWORD *)a1 + 1);
+  else
+    v10 = v4 >> 1;
+  sub_39A40(a1, v7, v8, v10, 0, v10, v6, v5);
+  return a1;
+}
+
+
+
+================ 0x5E940 sub_5E940 [0x5E940,0x5E978) ================
+CALLEES:
+  0x5E958 -> 0x2ED20 j__Znwm
+  0x5E960 -> 0x5EBA4 sub_5EBA4
+PSEUDOCODE:
+__int64 sub_5E940()
+{
+  __int64 v0; // x19
+
+  v0 = qword_187CF8;
+  if ( !qword_187CF8 )
+  {
+    v0 = operator new(0x98u);
+    sub_5EBA4();
+    qword_187CF8 = v0;
+  }
+  return v0;
+}
+
+
+
+================ 0x5EB90 sub_5EB90 [0x5EB90,0x5EB98) ================
+CALLEES:
+PSEUDOCODE:
+__int64 __fastcall sub_5EB90(__int64 a1)
+{
+  return a1 + 10;
+}
+
+
+
+================ 0x5EBA4 sub_5EBA4 [0x5EBA4,0x5EBE8) ================
+CALLEES:
+PSEUDOCODE:
+long double __fastcall sub_5EBA4(__int64 a1)
+{
+  long double result; // q0
+
+  *(_QWORD *)a1 = off_17A838;
+  *(_WORD *)(a1 + 8) = 0;
+  *(_DWORD *)(a1 + 44) = 0;
+  *(_OWORD *)(a1 + 56) = 0u;
+  *(_OWORD *)(a1 + 72) = 0u;
+  *(_QWORD *)(a1 + 88) = 0;
+  *(_QWORD *)(a1 + 48) = a1 + 56;
+  *(_DWORD *)(a1 + 112) = 0;
+  *(_OWORD *)(a1 + 116) = 0u;
+  *(_OWORD *)(a1 + 132) = 0u;
+  *(_DWORD *)(a1 + 148) = 0;
+  *(_BYTE *)(a1 + 116) = 0;
+  *(_OWORD *)&result = 0u;
+  return result;
+}
+
+
+
+================ 0x5F078 sub_5F078 [0x5F078,0x5F1B8) ================
+CALLEES:
+  0x5F0AC -> 0x60448 sub_60448
+  0x5F0C0 -> 0x2ED20 j__Znwm
+  0x5F130 -> 0x2F900 memcpy
+  0x5F174 -> 0x3725C sub_3725C
+  0x5F1B4 -> 0x2F9B0 __stack_chk_fail
+PSEUDOCODE:
+__int64 __fastcall sub_5F078(__int64 **a1, __int128 *a2)
+{
+  __int64 *v4; // x0
+  __int64 v5; // x20
+  __int64 *v6; // x21
+  __int64 v7; // x0
+  __int128 v8; // q0
+  const void *v9; // x22
+  size_t v10; // x23
+  void *v11; // x24
+  __int64 v12; // x8
+  __int64 *v13; // x8
+  __int64 v14; // x1
+  _QWORD v16[2]; // [xsp+0h] [xbp-60h] BYREF
+
+  v16[1] = *(_QWORD *)(_ReadStatusReg(TPIDR_EL0) + 40);
+  v4 = (__int64 *)sub_60448(a1, v16, a2);
+  v5 = *v4;
+  if ( !*v4 )
+  {
+    v6 = v4;
+    v7 = operator new(0x50u);
+    v5 = v7;
+    if ( (*(_BYTE *)a2 & 1) != 0 )
+    {
+      v10 = *((_QWORD *)a2 + 1);
+      v9 = (const void *)*((_QWORD *)a2 + 2);
+      if ( v10 > 0x16 )
+      {
+        v11 = (void *)operator new((v10 + 16) & 0xFFFFFFFFFFFFFFF0LL);
+        *(_QWORD *)(v5 + 40) = v10;
+        *(_QWORD *)(v5 + 48) = v11;
+        *(_QWORD *)(v5 + 32) = (v10 + 16) & 0xFFFFFFFFFFFFFFF0LL | 1;
+      }
+      else
+      {
+        *(_BYTE *)(v7 + 32) = 2 * v10;
+        v11 = (void *)(v7 + 33);
+      }
+      memcpy(v11, v9, v10);
+      *((_BYTE *)v11 + v10) = 0;
+    }
+    else
+    {
+      v8 = *a2;
+      *(_QWORD *)(v7 + 48) = *((_QWORD *)a2 + 2);
+      *(_OWORD *)(v7 + 32) = v8;
+    }
+    v12 = v16[0];
+    *(_QWORD *)(v5 + 72) = 0;
+    *(_OWORD *)(v5 + 56) = 0u;
+    *(_OWORD *)v5 = 0u;
+    *(_QWORD *)(v5 + 16) = v12;
+    *v6 = v5;
+    v13 = (__int64 *)**a1;
+    if ( v13 )
+    {
+      *a1 = v13;
+      v14 = *v6;
+    }
+    else
+    {
+      v14 = v5;
+    }
+    sub_3725C(a1[1], v14);
+    a1[2] = (__int64 *)((char *)a1[2] + 1);
+  }
+  return v5 + 56;
+}
+
+
+
+================ 0xAC068 sub_AC068 [0xAC068,0xAC08C) ================
+CALLEES:
+  0xAC070 -> 0x2ED20 j__Znwm
+PSEUDOCODE:
+_QWORD *sub_AC068()
+{
+  _QWORD *result; // x0
+
+  result = (_QWORD *)operator new(8u);
+  *result = (char *)off_17CEC8 + 16;
+  return result;
+}
+
+
+
+================ 0xAC08C sub_AC08C [0xAC08C,0xAC100) ================
+CALLEES:
+  0xAC0BC -> 0x2F900 memcpy
+  0xAC0FC -> 0x2F9B0 __stack_chk_fail
+PSEUDOCODE:
+__int64 __fastcall sub_AC08C(__int64 a1, __int64 a2, unsigned int a3)
+{
+  _QWORD v6[2]; // [xsp+0h] [xbp-30h] BYREF
+
+  v6[1] = *(_QWORD *)(_ReadStatusReg(TPIDR_EL0) + 40);
+  v6[0] = 0;
+  memcpy((char *)v6 + 4, (const void *)(a2 + 5), 4u);
+  memcpy(v6, (const void *)(a2 + 9), 4u);
+  if ( LODWORD(v6[0]) <= a3 )
+    return HIDWORD(v6[0]);
+  else
+    return 0;
+}
+
+
+
+================ 0xAC100 sub_AC100 [0xAC100,0xAC1CC) ================
+CALLEES:
+  0xAC134 -> 0x2F900 memcpy
+  0xAC198 -> 0xADAEC sub_ADAEC
+  0xAC1C8 -> 0x2F9B0 __stack_chk_fail
+PSEUDOCODE:
+__int64 __fastcall sub_AC100(__int64 a1, __int64 a2, unsigned int a3, __int64 a4)
+{
+  _BYTE v8[4]; // [xsp+Ch] [xbp-54h] BYREF
+  __int64 v9; // [xsp+10h] [xbp-50h] BYREF
+  __int64 v10; // [xsp+18h] [xbp-48h] BYREF
+  _BYTE v11[8]; // [xsp+20h] [xbp-40h] BYREF
+  __int64 v12; // [xsp+28h] [xbp-38h]
+
+  v12 = *(_QWORD *)(_ReadStatusReg(TPIDR_EL0) + 40);
+  v9 = 0;
+  v10 = 0;
+  memcpy(v11, (const void *)a2, 5u);
+  memcpy(&v10, (const void *)(a2 + 5), 4u);
+  memcpy(&v9, (const void *)(a2 + 9), 4u);
+  if ( (unsigned int)v9 > (unsigned __int64)a3 )
+    return 0xFFFFFFFFLL;
+  if ( (unsigned int)sub_ADAEC(a4, &v10, a2 + 13, &v9, v11, 5, 0, v8, off_186ED0) )
+    return 0xFFFFFFFFLL;
+  return 0;
+}
+
+
+
+================ 0xAC1CC nullsub_11 [0xAC1CC,0xAC1D0) ================
+CALLEES:
+PSEUDOCODE:
+void nullsub_11()
+{
+  ;
+}
+
+
+
+================ 0xAC1D0 j_j__ZdlPv_5 [0xAC1D0,0xAC1D4) ================
+CALLEES:
+  0xAC1D0 -> 0x2F520 j__ZdlPv
+PSEUDOCODE:
+// attributes: thunk
+void __fastcall j_operator delete(void *a1)
+{
+  operator delete(a1);
+}
+
+
+
+================ 0xAC1F8 sub_AC1F8 [0xAC1F8,0xAC684) ================
+CALLEES:
+  0xAC514 -> 0xAC684 sub_AC684
+  0xAC53C -> 0xACD10 sub_ACD10
+  0xAC65C -> 0x2F900 memcpy
+PSEUDOCODE:
+__int64 __fastcall sub_AC1F8(__int64 a1, unsigned __int64 a2, _BYTE *a3, size_t *a4, int a5, int *a6)
+{
+  size_t v6; // x25
+  unsigned __int64 v7; // x13
+  __int64 v12; // x8
+  __int64 v13; // x10
+  __int64 v14; // x9
+  unsigned __int64 v15; // x11
+  unsigned int v16; // w12
+  int v17; // w14
+  int v18; // w15
+  unsigned int v19; // w13
+  unsigned __int64 v20; // x15
+  __int64 v21; // x16
+  int v22; // w8
+  int *v23; // x27
+  int v24; // w8
+  __int64 result; // x0
+  _BYTE *v26; // x26
+  long double v27; // q0
+  __int64 v28; // x9
+  __int64 v29; // x10
+  char v30; // w12
+  unsigned int v31; // w9
+  int v32; // w29
+  int v33; // w8
+  unsigned int v34; // w9
+  __int64 v35; // x8
+  __int64 v36; // x10
+  __int64 v37; // x19
+  size_t v38; // x22
+  _BOOL4 v39; // w29
+  long double *v40; // x11
+  __int64 v41; // x12
+  __int64 v42; // x9
+  _WORD *v43; // x8
+  __int64 v44; // x2
+  int v45; // w0
+  _BYTE *v46; // x8
+  __int64 v47; // x9
+  int v48; // w8
+  size_t v49; // x8
+  int *v50; // [xsp+8h] [xbp-88h]
+
+  v6 = *a4;
+  *a4 = 0;
+  v7 = *(unsigned int *)(a1 + 92);
+  if ( (unsigned int)(v7 - 1) <= 0x110 )
+  {
+    v12 = *(_QWORD *)(a1 + 48);
+    v13 = *(_QWORD *)(a1 + 56);
+    v14 = *(_QWORD *)(a1 + 24);
+    v15 = *(unsigned int *)(a1 + 76);
+    v16 = a2 - v12;
+    if ( a2 - v12 >= v7 )
+      v16 = *(_DWORD *)(a1 + 92);
+    if ( *(_DWORD *)(a1 + 68) )
+    {
+      v17 = *(_DWORD *)(a1 + 64);
+    }
+    else
+    {
+      v18 = *(_DWORD *)(a1 + 12);
+      v17 = *(_DWORD *)(a1 + 64);
+      if ( v18 - v17 <= v16 )
+        *(_DWORD *)(a1 + 68) = v18;
+    }
+    *(_DWORD *)(a1 + 64) = v17 + v16;
+    *(_DWORD *)(a1 + 92) = v7 - v16;
+    if ( v16 )
+    {
+      v19 = v16 - 1;
+      v20 = v12;
+      do
+      {
+        if ( v20 >= v15 )
+          v21 = 0;
+        else
+          v21 = v13;
+        --v16;
+        *(_BYTE *)(v14 + v20) = *(_BYTE *)(v14 - v15 + v21 + v20);
+        ++v20;
+      }
+      while ( v16 );
+      v12 += v19 + 1LL;
+    }
+    *(_QWORD *)(a1 + 48) = v12;
+  }
+  *a6 = 0;
+  v22 = *(_DWORD *)(a1 + 92);
+  if ( v22 != 274 )
+  {
+    v23 = (int *)(a1 + 44);
+    v26 = (_BYTE *)(a1 + 112);
+    *(_QWORD *)&v27 = 0x400040004000400LL;
+    *((_QWORD *)&v27 + 1) = 0x400040004000400LL;
+    v50 = a6;
+    while ( 1 )
+    {
+      if ( *(_DWORD *)(a1 + 96) )
+      {
+        v28 = *(unsigned int *)(a1 + 108);
+        if ( v6 )
+        {
+          v29 = 0;
+          while ( (unsigned int)(v28 + v29) <= 4 )
+          {
+            v30 = a3[v29];
+            *(_DWORD *)(a1 + 108) = v28 + v29 + 1;
+            v26[v28 + v29++] = v30;
+            ++*a4;
+            if ( v6 == v29 )
+            {
+              LODWORD(v28) = v28 + v29;
+              a3 += v29;
+              goto LABEL_27;
+            }
+          }
+          a3 += v29;
+          v6 -= v29;
+          if ( *v26 )
+            return 1;
+        }
+        else
+        {
+LABEL_27:
+          if ( (unsigned int)v28 <= 4 )
+          {
+            result = 0;
+            v48 = 3;
+            goto LABEL_79;
+          }
+          v6 = 0;
+          if ( *v26 )
+            return 1;
+        }
+        v31 = *(_DWORD *)(a1 + 113);
+        *(_DWORD *)(a1 + 96) = 0;
+        *(_DWORD *)(a1 + 108) = 0;
+        *(_DWORD *)(a1 + 40) = -1;
+        *(_DWORD *)(a1 + 44) = bswap32(v31);
+      }
+      if ( *(_QWORD *)(a1 + 48) >= a2 )
+      {
+        if ( !v22 && !*v23 )
+        {
+          result = 0;
+          v48 = 4;
+          goto LABEL_79;
+        }
+        if ( !a5 )
+        {
+          result = 0;
+          v48 = 2;
+LABEL_79:
+          *v50 = v48;
+          return result;
+        }
+        if ( v22 )
+          goto LABEL_74;
+        v32 = 1;
+        if ( !*(_DWORD *)(a1 + 100) )
+        {
+LABEL_42:
+          v37 = *(unsigned int *)(a1 + 108);
+          if ( (_DWORD)v37 )
+            goto LABEL_43;
+          goto LABEL_57;
+        }
+      }
+      else
+      {
+        v32 = 0;
+        if ( !*(_DWORD *)(a1 + 100) )
+          goto LABEL_42;
+      }
+      v33 = 768 << (*(_DWORD *)(a1 + 4) + *(_DWORD *)a1);
+      v34 = v33 + 1846;
+      if ( v33 != -1846 )
+      {
+        v35 = *(_QWORD *)(a1 + 16);
+        if ( v34 < 0x10 )
+        {
+          v36 = 0;
+LABEL_54:
+          v42 = v34 - v36;
+          v43 = (_WORD *)(v35 + 2 * v36);
+          do
+          {
+            --v42;
+            *v43++ = 1024;
+          }
+          while ( v42 );
+          goto LABEL_56;
+        }
+        v36 = v34 & 0xFFFFFFF0;
+        v40 = (long double *)(v35 + 16);
+        v41 = v36;
+        do
+        {
+          *(v40 - 1) = v27;
+          *v40 = v27;
+          v41 -= 16;
+          v40 += 2;
+        }
+        while ( v41 );
+        if ( v36 != v34 )
+          goto LABEL_54;
+      }
+LABEL_56:
+      v27 = *(long double *)&xmmword_14ECB0;
+      *(_DWORD *)(a1 + 88) = 1;
+      *(_DWORD *)(a1 + 100) = 0;
+      *(_OWORD *)(a1 + 72) = xmmword_14ECB0;
+      v37 = *(unsigned int *)(a1 + 108);
+      if ( (_DWORD)v37 )
+      {
+LABEL_43:
+        if ( (unsigned int)v37 > 0x13 )
+        {
+          LODWORD(v38) = 0;
+          *(_DWORD *)(a1 + 108) = v37;
+          if ( v32 )
+          {
+LABEL_50:
+            v39 = 1;
+LABEL_66:
+            result = sub_AC684(a1, a1 + 112, (unsigned int)v37, v27);
+            if ( !(_DWORD)result )
+            {
+              v49 = *a4 + (unsigned int)v38;
+              goto LABEL_81;
+            }
+            if ( v39 && (_DWORD)result != 2 )
+              goto LABEL_74;
+          }
+        }
+        else
+        {
+          v38 = 0;
+          do
+          {
+            if ( v6 <= v38 )
+            {
+              LODWORD(v37) = v37 + v38;
+              *(_DWORD *)(a1 + 108) = v37;
+              v39 = v32 != 0;
+              goto LABEL_66;
+            }
+            v26[v37 + v38] = a3[v38];
+            ++v38;
+          }
+          while ( v37 + v38 < 0x14 );
+          LODWORD(v37) = v37 + v38;
+          *(_DWORD *)(a1 + 108) = v37;
+          if ( v32 )
+            goto LABEL_50;
+        }
+        *(_QWORD *)(a1 + 32) = v26;
+        if ( (unsigned int)sub_ACD10(a1, a2, a1 + 112, v27) )
+          return 1;
+        v47 = (unsigned int)(v38 - v37 + *(_DWORD *)(a1 + 32) - (_DWORD)v26);
+        a3 += v47;
+        *a4 += v47;
+        *(_DWORD *)(a1 + 108) = 0;
+        goto LABEL_70;
+      }
+LABEL_57:
+      if ( v6 < 0x14 || v32 )
+      {
+        v45 = sub_AC684(a1, a3, v6, v27);
+        if ( !v45 )
+        {
+          memcpy((void *)(a1 + 112), a3, v6);
+          *(_DWORD *)(a1 + 108) = v6;
+          result = 0;
+          v49 = *a4 + v6;
+LABEL_81:
+          *a4 = v49;
+          *v50 = 3;
+          return result;
+        }
+        v44 = (__int64)a3;
+        if ( v32 )
+        {
+          v44 = (__int64)a3;
+          if ( v45 != 2 )
+          {
+LABEL_74:
+            *v50 = 2;
+            return 1;
+          }
+        }
+      }
+      else
+      {
+        v44 = (__int64)&a3[v6 - 20];
+      }
+      *(_QWORD *)(a1 + 32) = a3;
+      if ( (unsigned int)sub_ACD10(a1, a2, v44, v27) )
+        return 1;
+      v46 = *(_BYTE **)(a1 + 32);
+      v47 = v46 - a3;
+      *a4 += v46 - a3;
+      a3 = v46;
+LABEL_70:
+      v22 = *(_DWORD *)(a1 + 92);
+      v6 -= v47;
+      *(_QWORD *)&v27 = 0x400040004000400LL;
+      *((_QWORD *)&v27 + 1) = 0x400040004000400LL;
+      if ( v22 == 274 )
+      {
+        a6 = v50;
+        v24 = *v23;
+        if ( *v23 )
+          return v24 != 0;
+        goto LABEL_18;
+      }
+    }
+  }
+  v23 = (int *)(a1 + 44);
+  v24 = *(_DWORD *)(a1 + 44);
+  if ( !v24 )
+  {
+LABEL_18:
+    *a6 = 1;
+    v24 = *v23;
+  }
+  return v24 != 0;
+}
+
+
+
+================ 0xADAEC sub_ADAEC [0xADAEC,0xADCF0) ================
+CALLEES:
+  0xADCA8 -> 0xAC1F8 sub_AC1F8
+  0xADCEC -> 0x2F9B0 __stack_chk_fail
+PSEUDOCODE:
+__int64 __fastcall sub_ADAEC(
+        __int64 a1,
+        unsigned __int64 *a2,
+        _BYTE *a3,
+        size_t *a4,
+        unsigned __int8 *a5,
+        unsigned int a6,
+        int a7,
+        int *a8,
+        __int64 a9)
+{
+  size_t v9; // x28
+  unsigned __int64 v10; // x25
+  unsigned int v11; // w21
+  unsigned int v12; // w8
+  unsigned int v13; // w29
+  unsigned int v20; // [xsp+14h] [xbp-10Ch]
+  char v21; // [xsp+18h] [xbp-108h]
+  unsigned int v22; // [xsp+1Ch] [xbp-104h]
+  _DWORD v24[4]; // [xsp+30h] [xbp-F0h] BYREF
+  __int64 v25; // [xsp+40h] [xbp-E0h]
+  __int64 v26; // [xsp+48h] [xbp-D8h]
+  unsigned __int64 v27; // [xsp+60h] [xbp-C0h]
+  unsigned __int64 v28; // [xsp+68h] [xbp-B8h]
+  __int64 v29; // [xsp+70h] [xbp-B0h]
+  __int64 v30; // [xsp+8Ch] [xbp-94h]
+  int v31; // [xsp+94h] [xbp-8Ch]
+  int v32; // [xsp+98h] [xbp-88h]
+  int v33; // [xsp+9Ch] [xbp-84h]
+  __int64 v34; // [xsp+B8h] [xbp-68h]
+
+  v34 = *(_QWORD *)(_ReadStatusReg(TPIDR_EL0) + 40);
+  v9 = *a4;
+  v10 = *a2;
+  *a2 = 0;
+  *a4 = 0;
+  if ( v9 >= 5 )
+  {
+    v25 = 0;
+    v26 = 0;
+    if ( a6 < 5 )
+      return 4;
+    v12 = *(_DWORD *)(a5 + 1);
+    v13 = *a5;
+    if ( v12 <= 0x1000 )
+      v12 = 4096;
+    if ( v13 <= 0xE0 )
+    {
+      v22 = v12;
+      v20 = v13 / 9 % 5;
+      v21 = *a5 % 9u;
+      (*(void (__fastcall **)(__int64, _QWORD))(a9 + 8))(a9, 0);
+      v25 = (*(__int64 (__fastcall **)(__int64, __int64))a9)(a9, 2LL * (unsigned int)((768 << (v20 + v21)) + 1846));
+      v32 = (768 << (v20 + v21)) + 1846;
+      if ( v25 )
+      {
+        v24[0] = v13 % 9;
+        v24[1] = v13 / 9 % 5;
+        v24[2] = v13 / 0x2D;
+        v24[3] = v22;
+        v26 = a1;
+        v27 = 0;
+        v28 = v10;
+        v30 = 0x100000000LL;
+        v33 = 0;
+        v29 = 0;
+        v31 = 1;
+        *a4 = v9;
+        v11 = sub_AC1F8((__int64)v24, v10, a3, a4, a7, a8);
+        if ( !v11 )
+        {
+          if ( *a8 == 3 )
+            v11 = 6;
+          else
+            v11 = 0;
+        }
+        *a2 = v27;
+        (*(void (__fastcall **)(__int64, __int64))(a9 + 8))(a9, v25);
+        v25 = 0;
+      }
+      else
+      {
+        return 2;
+      }
+    }
+    else
+    {
+      return 4;
+    }
+  }
+  else
+  {
+    return 6;
+  }
+  return v11;
+}
+
+
+
+================ 0xB9B30 sub_B9B30 [0xB9B30,0xB9B88) ================
+CALLEES:
+  0xB9B5C -> 0x2F9D0 mmap
+PSEUDOCODE:
+__int64 __fastcall sub_B9B30(size_t len, _QWORD *a2)
+{
+  unsigned int v4; // w21
+  void *v5; // x0
+
+  v4 = -1;
+  v5 = mmap(0, len, 7, 34, -1, 0);
+  if ( (unsigned __int64)v5 + 1 >= 2 )
+  {
+    v4 = 0;
+    a2[2] = v5;
+    a2[3] = len;
+    *a2 = v5;
+    a2[1] = len;
+  }
+  return v4;
+}
+
+
+
+================ 0xB9FE0 sub_B9FE0 [0xB9FE0,0xBAA24) ================
+CALLEES:
+  0xBA0D4 -> 0x2EA00 memcmp
+  0xBA220 -> 0x2F960 strlen
+  0xBA250 -> 0x2ED20 j__Znwm
+  0xBA274 -> 0x2F900 memcpy
+  0xBA2EC -> 0x5F078 sub_5F078
+  0xBA2F4 -> 0x4DA68 sub_4DA68
+  0xBA304 -> 0x2F520 j__ZdlPv
+  0xBAA20 -> 0x2F9B0 __stack_chk_fail
+PSEUDOCODE:
+void __fastcall sub_B9FE0(__int64 a1, _BYTE *s1)
+{
+  unsigned int v2; // w21
+  __int64 v5; // x8
+  char *v6; // x8
+  char *v7; // x8
+  __int64 v8; // x9
+  size_t v9; // x0
+  size_t v10; // x20
+  char *v11; // x21
+  unsigned __int64 v12; // x22
+  size_t v13; // x0
+  size_t v14; // x20
+  char *v15; // x21
+  unsigned __int64 v16; // x22
+  __int64 **v17; // x19
+  unsigned __int8 *v18; // x0
+  size_t v19; // x0
+  size_t v20; // x20
+  char *v21; // x21
+  unsigned __int64 v22; // x22
+  size_t v23; // x0
+  size_t v24; // x20
+  char *v25; // x21
+  unsigned __int64 v26; // x22
+  unsigned __int8 *v27; // x0
+  size_t v28; // x0
+  size_t v29; // x20
+  char *v30; // x21
+  unsigned __int64 v31; // x22
+  size_t v32; // x0
+  size_t v33; // x20
+  char *v34; // x21
+  unsigned __int64 v35; // x22
+  unsigned __int8 *v36; // x0
+  size_t v37; // x0
+  size_t v38; // x20
+  char *v39; // x21
+  unsigned __int64 v40; // x22
+  size_t v41; // x0
+  size_t v42; // x20
+  char *v43; // x21
+  unsigned __int64 v44; // x22
+  unsigned __int8 *v45; // x0
+  size_t v46; // x0
+  size_t v47; // x20
+  char *v48; // x21
+  unsigned __int64 v49; // x22
+  size_t v50; // x0
+  size_t v51; // x20
+  char *v52; // x21
+  unsigned __int64 v53; // x22
+  unsigned __int8 *v54; // x0
+  size_t v55; // x0
+  size_t v56; // x20
+  char *v57; // x21
+  unsigned __int64 v58; // x22
+  size_t v59; // x0
+  size_t v60; // x20
+  char *v61; // x21
+  unsigned __int64 v62; // x22
+  unsigned __int8 *v63; // x0
+  size_t v64; // x0
+  size_t v65; // x20
+  char *v66; // x21
+  unsigned __int64 v67; // x22
+  size_t v68; // x0
+  size_t v69; // x20
+  char *v70; // x21
+  unsigned __int64 v71; // x22
+  unsigned __int8 *v72; // x0
+  size_t v73; // x0
+  size_t v74; // x20
+  char *v75; // x21
+  unsigned __int64 v76; // x22
+  size_t v77; // x0
+  size_t v78; // x20
+  char *v79; // x21
+  unsigned __int64 v80; // x22
+  unsigned __int8 *v81; // x0
+  __int64 v82; // [xsp+8h] [xbp-68h] BYREF
+  size_t v83; // [xsp+10h] [xbp-60h]
+  void *v84; // [xsp+18h] [xbp-58h]
+  __int128 v85; // [xsp+20h] [xbp-50h] BYREF
+  void *v86; // [xsp+30h] [xbp-40h]
+  __int64 v87; // [xsp+38h] [xbp-38h]
+
+  *(_DWORD *)(a1 + 56) = 0;
+  *(_DWORD *)(a1 + 92) = 0;
+  *(_OWORD *)(a1 + 60) = 0u;
+  *(_OWORD *)(a1 + 76) = 0u;
+  *(_BYTE *)(a1 + 60) = 0;
+  *(_DWORD *)(a1 + 96) = 0;
+  *(_OWORD *)(a1 + 100) = 0u;
+  *(_OWORD *)(a1 + 116) = 0u;
+  *(_DWORD *)(a1 + 132) = 0;
+  *(_BYTE *)(a1 + 100) = 0;
+  *(_DWORD *)(a1 + 136) = 0;
+  *(_OWORD *)(a1 + 140) = 0u;
+  *(_OWORD *)(a1 + 156) = 0u;
+  *(_DWORD *)(a1 + 172) = 0;
+  *(_BYTE *)(a1 + 140) = 0;
+  *(_DWORD *)(a1 + 176) = 0;
+  *(_DWORD *)(a1 + 212) = 0;
+  *(_OWORD *)(a1 + 196) = 0u;
+  *(_OWORD *)(a1 + 180) = 0u;
+  *(_BYTE *)(a1 + 180) = 0;
+  *(_QWORD *)(a1 + 224) = 0;
+  *(_QWORD *)(a1 + 216) = a1 + 224;
+  *(_QWORD *)(a1 + 248) = 0;
+  *(_QWORD *)(a1 + 256) = 0;
+  *(_QWORD *)(a1 + 264) = a1 + 272;
+  *(_QWORD *)(a1 + 304) = 0;
+  *(_QWORD *)(a1 + 312) = a1 + 320;
+  *(_QWORD *)(a1 + 272) = 0;
+  *(_QWORD *)(a1 + 280) = 0;
+  *(_QWORD *)(a1 + 288) = a1 + 296;
+  *(_QWORD *)(a1 + 296) = 0;
+  *(_QWORD *)(a1 + 320) = 0;
+  *(_QWORD *)(a1 + 328) = 0;
+  *(_QWORD *)(a1 + 352) = 0;
+  *(_QWORD *)(a1 + 360) = 0;
+  *(_QWORD *)(a1 + 368) = 0;
+  *(_QWORD *)(a1 + 232) = 0;
+  *(_QWORD *)(a1 + 240) = a1 + 248;
+  *(_QWORD *)a1 = s1;
+  *(_QWORD *)(a1 + 8) = s1;
+  v2 = (unsigned __int8)*s1;
+  if ( __PAIR64__((unsigned __int8)s1[1], v2) == 0x6500000064LL && s1[2] == 120 && s1[3] == 10 )
+  {
+    *(_QWORD *)(a1 + 32) = 0;
+    *(_QWORD *)(a1 + 40) = s1;
+    *(_QWORD *)(a1 + 48) = 0;
+    goto LABEL_14;
+  }
+  if ( !memcmp(s1, "dey\n", 4u) )
+  {
+    *(_QWORD *)(a1 + 32) = s1;
+    v7 = &s1[*((unsigned int *)s1 + 2)];
+    *(_QWORD *)a1 = v7;
+    v8 = *((unsigned int *)s1 + 2);
+    *(_QWORD *)(a1 + 40) = v7;
+    *(_QWORD *)(a1 + 48) = 0;
+    v6 = &s1[v8];
+  }
+  else
+  {
+    if ( v2 != 99 || s1[1] != 100 || s1[2] != 101 || s1[3] != 120 )
+    {
+      *(_QWORD *)(a1 + 40) = 0;
+      goto LABEL_14;
+    }
+    *(_QWORD *)(a1 + 40) = s1;
+    *(_QWORD *)(a1 + 48) = s1;
+    v5 = *((unsigned int *)s1 + 27);
+    *(_QWORD *)(a1 + 32) = 0;
+    v6 = &s1[v5];
+  }
+  *(_QWORD *)(a1 + 8) = v6;
+LABEL_14:
+  v87 = *(_QWORD *)(_ReadStatusReg(TPIDR_EL0) + 40);
+  v9 = strlen("Z");
+  v10 = v9;
+  if ( v9 > 0x16 )
+  {
+    v12 = (v9 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v11 = (char *)operator new(v12);
+    *((_QWORD *)&v85 + 1) = v10;
+    v86 = v11;
+    *(_QWORD *)&v85 = v12 | 1;
+  }
+  else
+  {
+    LOBYTE(v85) = 2 * v9;
+    v11 = (char *)&v85 + 1;
+  }
+  memcpy(v11, "Z", v10);
+  v11[v10] = 0;
+  v13 = strlen("java/lang/Boolean");
+  v14 = v13;
+  if ( v13 > 0x16 )
+  {
+    v16 = (v13 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v15 = (char *)operator new(v16);
+    v83 = v14;
+    v84 = v15;
+    v82 = v16 | 1;
+  }
+  else
+  {
+    LOBYTE(v82) = 2 * v13;
+    v15 = (char *)&v82 + 1;
+  }
+  memcpy(v15, "java/lang/Boolean", v14);
+  v17 = (__int64 **)(a1 + 312);
+  v15[v14] = 0;
+  v18 = (unsigned __int8 *)sub_5F078(v17, &v85);
+  sub_4DA68(v18, (unsigned __int8 *)&v82);
+  if ( (v82 & 1) != 0 )
+    operator delete(v84);
+  if ( (v85 & 1) != 0 )
+    operator delete(v86);
+  v19 = strlen("B");
+  v20 = v19;
+  if ( v19 > 0x16 )
+  {
+    v22 = (v19 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v21 = (char *)operator new(v22);
+    *((_QWORD *)&v85 + 1) = v20;
+    v86 = v21;
+    *(_QWORD *)&v85 = v22 | 1;
+  }
+  else
+  {
+    LOBYTE(v85) = 2 * v19;
+    v21 = (char *)&v85 + 1;
+  }
+  memcpy(v21, "B", v20);
+  v21[v20] = 0;
+  v23 = strlen("java/lang/Byte");
+  v24 = v23;
+  if ( v23 > 0x16 )
+  {
+    v26 = (v23 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v25 = (char *)operator new(v26);
+    v83 = v24;
+    v84 = v25;
+    v82 = v26 | 1;
+  }
+  else
+  {
+    LOBYTE(v82) = 2 * v23;
+    v25 = (char *)&v82 + 1;
+  }
+  memcpy(v25, "java/lang/Byte", v24);
+  v25[v24] = 0;
+  v27 = (unsigned __int8 *)sub_5F078(v17, &v85);
+  sub_4DA68(v27, (unsigned __int8 *)&v82);
+  if ( (v82 & 1) != 0 )
+    operator delete(v84);
+  if ( (v85 & 1) != 0 )
+    operator delete(v86);
+  v28 = strlen("C");
+  v29 = v28;
+  if ( v28 > 0x16 )
+  {
+    v31 = (v28 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v30 = (char *)operator new(v31);
+    *((_QWORD *)&v85 + 1) = v29;
+    v86 = v30;
+    *(_QWORD *)&v85 = v31 | 1;
+  }
+  else
+  {
+    LOBYTE(v85) = 2 * v28;
+    v30 = (char *)&v85 + 1;
+  }
+  memcpy(v30, "C", v29);
+  v30[v29] = 0;
+  v32 = strlen("java/lang/Character");
+  v33 = v32;
+  if ( v32 > 0x16 )
+  {
+    v35 = (v32 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v34 = (char *)operator new(v35);
+    v83 = v33;
+    v84 = v34;
+    v82 = v35 | 1;
+  }
+  else
+  {
+    LOBYTE(v82) = 2 * v32;
+    v34 = (char *)&v82 + 1;
+  }
+  memcpy(v34, "java/lang/Character", v33);
+  v34[v33] = 0;
+  v36 = (unsigned __int8 *)sub_5F078(v17, &v85);
+  sub_4DA68(v36, (unsigned __int8 *)&v82);
+  if ( (v82 & 1) != 0 )
+    operator delete(v84);
+  if ( (v85 & 1) != 0 )
+    operator delete(v86);
+  v37 = strlen("S");
+  v38 = v37;
+  if ( v37 > 0x16 )
+  {
+    v40 = (v37 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v39 = (char *)operator new(v40);
+    *((_QWORD *)&v85 + 1) = v38;
+    v86 = v39;
+    *(_QWORD *)&v85 = v40 | 1;
+  }
+  else
+  {
+    LOBYTE(v85) = 2 * v37;
+    v39 = (char *)&v85 + 1;
+  }
+  memcpy(v39, "S", v38);
+  v39[v38] = 0;
+  v41 = strlen("java/lang/Short");
+  v42 = v41;
+  if ( v41 > 0x16 )
+  {
+    v44 = (v41 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v43 = (char *)operator new(v44);
+    v83 = v42;
+    v84 = v43;
+    v82 = v44 | 1;
+  }
+  else
+  {
+    LOBYTE(v82) = 2 * v41;
+    v43 = (char *)&v82 + 1;
+  }
+  memcpy(v43, "java/lang/Short", v42);
+  v43[v42] = 0;
+  v45 = (unsigned __int8 *)sub_5F078(v17, &v85);
+  sub_4DA68(v45, (unsigned __int8 *)&v82);
+  if ( (v82 & 1) != 0 )
+    operator delete(v84);
+  if ( (v85 & 1) != 0 )
+    operator delete(v86);
+  v46 = strlen("I");
+  v47 = v46;
+  if ( v46 > 0x16 )
+  {
+    v49 = (v46 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v48 = (char *)operator new(v49);
+    *((_QWORD *)&v85 + 1) = v47;
+    v86 = v48;
+    *(_QWORD *)&v85 = v49 | 1;
+  }
+  else
+  {
+    LOBYTE(v85) = 2 * v46;
+    v48 = (char *)&v85 + 1;
+  }
+  memcpy(v48, "I", v47);
+  v48[v47] = 0;
+  v50 = strlen("java/lang/Integer");
+  v51 = v50;
+  if ( v50 > 0x16 )
+  {
+    v53 = (v50 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v52 = (char *)operator new(v53);
+    v83 = v51;
+    v84 = v52;
+    v82 = v53 | 1;
+  }
+  else
+  {
+    LOBYTE(v82) = 2 * v50;
+    v52 = (char *)&v82 + 1;
+  }
+  memcpy(v52, "java/lang/Integer", v51);
+  v52[v51] = 0;
+  v54 = (unsigned __int8 *)sub_5F078(v17, &v85);
+  sub_4DA68(v54, (unsigned __int8 *)&v82);
+  if ( (v82 & 1) != 0 )
+    operator delete(v84);
+  if ( (v85 & 1) != 0 )
+    operator delete(v86);
+  v55 = strlen("J");
+  v56 = v55;
+  if ( v55 > 0x16 )
+  {
+    v58 = (v55 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v57 = (char *)operator new(v58);
+    *((_QWORD *)&v85 + 1) = v56;
+    v86 = v57;
+    *(_QWORD *)&v85 = v58 | 1;
+  }
+  else
+  {
+    LOBYTE(v85) = 2 * v55;
+    v57 = (char *)&v85 + 1;
+  }
+  memcpy(v57, "J", v56);
+  v57[v56] = 0;
+  v59 = strlen("java/lang/Long");
+  v60 = v59;
+  if ( v59 > 0x16 )
+  {
+    v62 = (v59 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v61 = (char *)operator new(v62);
+    v83 = v60;
+    v84 = v61;
+    v82 = v62 | 1;
+  }
+  else
+  {
+    LOBYTE(v82) = 2 * v59;
+    v61 = (char *)&v82 + 1;
+  }
+  memcpy(v61, "java/lang/Long", v60);
+  v61[v60] = 0;
+  v63 = (unsigned __int8 *)sub_5F078(v17, &v85);
+  sub_4DA68(v63, (unsigned __int8 *)&v82);
+  if ( (v82 & 1) != 0 )
+    operator delete(v84);
+  if ( (v85 & 1) != 0 )
+    operator delete(v86);
+  v64 = strlen("F");
+  v65 = v64;
+  if ( v64 > 0x16 )
+  {
+    v67 = (v64 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v66 = (char *)operator new(v67);
+    *((_QWORD *)&v85 + 1) = v65;
+    v86 = v66;
+    *(_QWORD *)&v85 = v67 | 1;
+  }
+  else
+  {
+    LOBYTE(v85) = 2 * v64;
+    v66 = (char *)&v85 + 1;
+  }
+  memcpy(v66, "F", v65);
+  v66[v65] = 0;
+  v68 = strlen("java/lang/Float");
+  v69 = v68;
+  if ( v68 > 0x16 )
+  {
+    v71 = (v68 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v70 = (char *)operator new(v71);
+    v83 = v69;
+    v84 = v70;
+    v82 = v71 | 1;
+  }
+  else
+  {
+    LOBYTE(v82) = 2 * v68;
+    v70 = (char *)&v82 + 1;
+  }
+  memcpy(v70, "java/lang/Float", v69);
+  v70[v69] = 0;
+  v72 = (unsigned __int8 *)sub_5F078(v17, &v85);
+  sub_4DA68(v72, (unsigned __int8 *)&v82);
+  if ( (v82 & 1) != 0 )
+    operator delete(v84);
+  if ( (v85 & 1) != 0 )
+    operator delete(v86);
+  v73 = strlen("D");
+  v74 = v73;
+  if ( v73 > 0x16 )
+  {
+    v76 = (v73 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v75 = (char *)operator new(v76);
+    *((_QWORD *)&v85 + 1) = v74;
+    v86 = v75;
+    *(_QWORD *)&v85 = v76 | 1;
+  }
+  else
+  {
+    LOBYTE(v85) = 2 * v73;
+    v75 = (char *)&v85 + 1;
+  }
+  memcpy(v75, "D", v74);
+  v75[v74] = 0;
+  v77 = strlen("java/lang/Double");
+  v78 = v77;
+  if ( v77 > 0x16 )
+  {
+    v80 = (v77 + 16) & 0xFFFFFFFFFFFFFFF0LL;
+    v79 = (char *)operator new(v80);
+    v83 = v78;
+    v84 = v79;
+    v82 = v80 | 1;
+  }
+  else
+  {
+    LOBYTE(v82) = 2 * v77;
+    v79 = (char *)&v82 + 1;
+  }
+  memcpy(v79, "java/lang/Double", v78);
+  v79[v78] = 0;
+  v81 = (unsigned __int8 *)sub_5F078(v17, &v85);
+  sub_4DA68(v81, (unsigned __int8 *)&v82);
+  if ( (v82 & 1) != 0 )
+    operator delete(v84);
+  if ( (v85 & 1) != 0 )
+    operator delete(v86);
+}
+
+
+
+================ 0xBFD14 sub_BFD14 [0xBFD14,0xBFD98) ================
+CALLEES:
+PSEUDOCODE:
+__int64 __fastcall sub_BFD14(int8x16_t *a1, unsigned int a2, char a3)
+{
+  __int64 v3; // x8
+  __int64 v4; // x9
+  int8x16_t v5; // q0
+  int8x16_t *v6; // x10
+  __int64 v7; // x11
+  int8x16_t v8; // q2
+  _BYTE *v10; // x10
+
+  LODWORD(v3) = -1;
+  if ( a1 && a2 )
+  {
+    if ( a2 >= 0x20 )
+    {
+      v4 = a2 & 0xFFFFFFE0;
+      v5 = vdupq_n_s8(a3);
+      v6 = a1 + 1;
+      v7 = v4;
+      do
+      {
+        v7 -= 32;
+        v8 = veorq_s8(*v6, v5);
+        v6[-1] = veorq_s8(v6[-1], v5);
+        *v6 = v8;
+        v6 += 2;
+      }
+      while ( v7 );
+      if ( v4 == a2 )
+        return 0;
+    }
+    else
+    {
+      v4 = 0;
+    }
+    v10 = (char *)a1 + v4;
+    v3 = a2 - v4;
+    do
+    {
+      --v3;
+      *v10++ ^= a3;
+    }
+    while ( v3 );
+  }
+  return (unsigned int)v3;
+}
+
+
+
+================ 0xBFD98 sub_BFD98 [0xBFD98,0xBFE10) ================
+CALLEES:
+  0xBFDB0 -> 0x2EC70 j_strcmp
+  0xBFDD8 -> 0x2ED20 j__Znwm
+  0xBFDE4 -> 0xBFE8C sub_BFE8C
+  0xBFDFC -> 0xBFFA0 sub_BFFA0
+PSEUDOCODE:
+__int64 __fastcall sub_BFD98(const char *a1, __int64 a2)
+{
+  __int64 v4; // x20
+
+  if ( !j_strcmp(a1, "rc4") )
+  {
+    v4 = operator new(0x10u);
+    sub_BFE8C(v4, a2);
+  }
+  else if ( !j_strcmp(a1, "sm4") )
+  {
+    v4 = operator new(0x10u);
+    sub_BFFA0(v4, a2);
+  }
+  else
+  {
+    return 0;
+  }
+  return v4;
+}
+
+
+
+================ 0xBFE10 sub_BFE10 [0xBFE10,0xBFE8C) ================
+CALLEES:
+  0xBFE28 -> 0x2EC70 j_strcmp
+  0xBFE54 -> 0x2ED20 j__Znwm
+  0xBFE60 -> 0xBFE8C sub_BFE8C
+  0xBFE78 -> 0xBFFA0 sub_BFFA0
+PSEUDOCODE:
+__int64 __fastcall sub_BFE10(__int64 a1)
+{
+  __int64 v2; // x20
+
+  if ( !j_strcmp("rc4", "rc4") )
+  {
+    v2 = operator new(0x10u);
+    sub_BFE8C(v2, a1);
+  }
+  else if ( !j_strcmp("rc4", "sm4") )
+  {
+    v2 = operator new(0x10u);
+    sub_BFFA0(v2, a1);
+  }
+  else
+  {
+    return 0;
+  }
+  return v2;
+}
+
+
+
+================ 0xBFE8C sub_BFE8C [0xBFE8C,0xBFE9C) ================
+CALLEES:
+PSEUDOCODE:
+_QWORD *__fastcall sub_BFE8C(_QWORD *result, __int64 a2)
+{
+  *result = &off_17ABB8;
+  result[1] = a2;
+  return result;
+}
+
+
+
+================ 0xBFE9C nullsub_18 [0xBFE9C,0xBFEA0) ================
+CALLEES:
+PSEUDOCODE:
+void nullsub_18()
+{
+  ;
+}
+
+
+
+================ 0xBFEA0 j_j__ZdlPv_12 [0xBFEA0,0xBFEA4) ================
+CALLEES:
+  0xBFEA0 -> 0x2F520 j__ZdlPv
+PSEUDOCODE:
+// attributes: thunk
+void __fastcall j_operator delete(void *a1)
+{
+  operator delete(a1);
+}
+
+
+
+================ 0xBFEA4 sub_BFEA4 [0xBFEA4,0xBFFA0) ================
+CALLEES:
+  0xBFEE8 -> 0x2ECE0 memset
+  0xBFEFC -> 0xC00AC sub_C00AC
+  0xBFF18 -> 0xC019C sub_C019C
+  0xBFF34 -> 0x2ED60 malloc
+  0xBFF48 -> 0x2F900 memcpy
+  0xBFF9C -> 0x2F9B0 __stack_chk_fail
+PSEUDOCODE:
+__int64 __fastcall sub_BFEA4(__int64 a1, const void *a2, unsigned int a3, _QWORD *a4, unsigned int *a5)
+{
+  __int64 v10; // x1
+  void *v12; // x0
+  void *v13; // x24
+  _BYTE s[256]; // [xsp+8h] [xbp-158h] BYREF
+  __int64 v15; // [xsp+108h] [xbp-58h]
+
+  v15 = *(_QWORD *)(_ReadStatusReg(TPIDR_EL0) + 40);
+  memset(s, 0, sizeof(s));
+  v10 = *(_QWORD *)(a1 + 8);
+  if ( !v10 )
+    return 0xFFFFFFFFLL;
+  sub_C00AC(s, v10, 16);
+  if ( *a4 )
+  {
+    sub_C019C(s, a2, a3);
+    *a5 = a3;
+    return 0;
+  }
+  else
+  {
+    v12 = malloc(a3);
+    if ( v12 )
+    {
+      v13 = v12;
+      memcpy(v12, a2, a3);
+      sub_C019C(s, v13, a3);
+      *a5 = a3;
+      *a4 = v13;
+      return 0;
+    }
+    else
+    {
+      return 4294967294LL;
+    }
+  }
+}
+
+
+
+================ 0xBFFA0 sub_BFFA0 [0xBFFA0,0xBFFB0) ================
+CALLEES:
+PSEUDOCODE:
+_QWORD *__fastcall sub_BFFA0(_QWORD *result, __int64 a2)
+{
+  *result = &off_17ABE0;
+  result[1] = a2;
+  return result;
+}
+
+
+
+================ 0xBFFB0 nullsub_19 [0xBFFB0,0xBFFB4) ================
+CALLEES:
+PSEUDOCODE:
+void nullsub_19()
+{
+  ;
+}
+
+
+
+================ 0xBFFB4 j_j__ZdlPv_13 [0xBFFB4,0xBFFB8) ================
+CALLEES:
+  0xBFFB4 -> 0x2F520 j__ZdlPv
+PSEUDOCODE:
+// attributes: thunk
+void __fastcall j_operator delete(void *a1)
+{
+  operator delete(a1);
+}
+
+
+
+================ 0xBFFB8 sub_BFFB8 [0xBFFB8,0xC00AC) ================
+CALLEES:
+  0xBFFFC -> 0xC0380 sub_C0380
+  0xC0018 -> 0xC0454 sub_C0454
+  0xC0038 -> 0x2ED60 malloc
+  0xC004C -> 0x2F900 memcpy
+  0xC00A8 -> 0x2F9B0 __stack_chk_fail
+PSEUDOCODE:
+__int64 __fastcall sub_BFFB8(__int64 a1, const void *a2, unsigned int a3, _QWORD *a4, unsigned int *a5)
+{
+  __int64 v5; // x8
+  void *v11; // x0
+  void *v12; // x23
+  _QWORD v13[34]; // [xsp+0h] [xbp-160h] BYREF
+
+  v13[33] = *(_QWORD *)(_ReadStatusReg(TPIDR_EL0) + 40);
+  v5 = *(_QWORD *)(a1 + 8);
+  if ( !v5 )
+    return 0xFFFFFFFFLL;
+  sub_C0380(v13, v5);
+  if ( *a4 )
+  {
+    sub_C0454(v13, 0, a3, a2, *a4);
+    *a5 = a3;
+    return 0;
+  }
+  else
+  {
+    v11 = malloc(a3);
+    if ( v11 )
+    {
+      v12 = v11;
+      memcpy(v11, a2, a3);
+      sub_C0454(v13, 0, a3, a2, v12);
+      *a5 = a3;
+      *a4 = v12;
+      return 0;
+    }
+    else
+    {
+      return 4294967294LL;
+    }
+  }
+}
+
+
+
+================ 0xC00AC sub_C00AC [0xC00AC,0xC019C) ================
+CALLEES:
+  0xC0198 -> 0x2F9B0 __stack_chk_fail
+PSEUDOCODE:
+__int64 __fastcall sub_C00AC(__int64 result, __int64 a2, unsigned __int64 a3)
+{
+  unsigned __int64 v3; // x9
+  __int64 v4; // x9
+  signed int v5; // w11
+  int v6; // w12
+  int v7; // w11
+  int v8; // w13
+  _OWORD v9[16]; // [xsp+8h] [xbp-118h] BYREF
+  __int64 v10; // [xsp+108h] [xbp-18h]
+
+  v3 = 0;
+  v10 = *(_QWORD *)(_ReadStatusReg(TPIDR_EL0) + 40);
+  memset(v9, 0, sizeof(v9));
+  do
+  {
+    *(_BYTE *)(result + v3) = v3;
+    *((_BYTE *)v9 + v3) = *(_BYTE *)(a2 + v3 % a3);
+    ++v3;
+  }
+  while ( v3 != 256 );
+  v4 = 0;
+  v5 = 0;
+  do
+  {
+    v6 = *(unsigned __int8 *)(result + v4);
+    v7 = v5 + v6 + *((unsigned __int8 *)v9 + v4);
+    v8 = v7 + 255;
+    if ( v7 >= 0 )
+      v8 = v7;
+    v5 = v7 - (v8 & 0xFFFFFF00);
+    *(_BYTE *)(result + v4++) = *(_BYTE *)(result + v5);
+    *(_BYTE *)(result + v5) = v6;
+  }
+  while ( v4 != 256 );
+  return result;
+}
+
+
+
+================ 0xC019C sub_C019C [0xC019C,0xC01C4) ================
+CALLEES:
+  0xC01C0 -> 0x2EB70 j_interpreter_wrap_int64_t
+PSEUDOCODE:
+__int64 sub_C019C()
+{
+  return j_interpreter_wrap_int64_t();
+}
+
+
+
+================ 0xC023C sub_C023C [0xC023C,0xC0380) ================
+CALLEES:
+PSEUDOCODE:
+__int64 __fastcall sub_C023C(__int64 result, unsigned __int8 *a2)
+{
+  unsigned __int64 v2; // x11
+  unsigned __int64 v3; // x9
+  unsigned __int64 v4; // x10
+  __int64 v5; // x8
+  unsigned __int64 v6; // x14
+  unsigned __int64 v7; // x16
+  __int64 v8; // x14
+  unsigned __int64 v9; // x17
+  unsigned __int64 v10; // x15
+  unsigned __int64 v11; // x14
+
+  v2 = (((unsigned __int64)*a2 << 24) | ((unsigned __int64)a2[1] << 16) | ((unsigned __int64)a2[2] << 8) | a2[3])
+     ^ 0xA3B1BAC6;
+  v3 = (((unsigned __int64)a2[4] << 24) | ((unsigned __int64)a2[5] << 16) | ((unsigned __int64)a2[6] << 8) | a2[7])
+     ^ 0x56AA3350;
+  v4 = (((unsigned __int64)a2[8] << 24) | ((unsigned __int64)a2[9] << 16) | ((unsigned __int64)a2[10] << 8) | a2[11])
+     ^ 0x677D9197;
+  v5 = 0;
+  v6 = (((unsigned __int64)a2[12] << 24) | ((unsigned __int64)a2[13] << 16) | ((unsigned __int64)a2[14] << 8) | a2[15])
+     ^ 0xB27022DC;
+  do
+  {
+    v7 = v3;
+    v3 = v4;
+    v4 = v6;
+    v8 = v3 ^ v7 ^ v6 ^ qword_150328[v5];
+    v9 = (((unsigned __int64)*((unsigned __int8 *)&unk_150428 + BYTE3(v8)) << 24)
+        | ((unsigned __int64)*((unsigned __int8 *)&unk_150428 + BYTE2(v8)) << 16)) >> 19;
+    v10 = ((unsigned __int64)*((unsigned __int8 *)&unk_150428 + BYTE3(v8)) << 24)
+        | ((unsigned __int64)*((unsigned __int8 *)&unk_150428 + BYTE2(v8)) << 16)
+        | ((unsigned __int64)*((unsigned __int8 *)&unk_150428 + BYTE1(v8)) << 8);
+    v11 = v10 | *((unsigned __int8 *)&unk_150428 + (unsigned __int8)v8);
+    v6 = v11
+       ^ v2
+       ^ (v9 & 0xFFFFE00000001FFFLL | ((unsigned __int64)(unsigned int)v11 << 13))
+       ^ ((v10 >> 9) & 0xFF800000007FFFFFLL | ((unsigned __int64)(unsigned int)v11 << 23));
+    *(_QWORD *)(result + v5 * 8) = v6;
+    ++v5;
+    v2 = v7;
+  }
+  while ( v5 != 32 );
+  return result;
+}
+
+
+
+================ 0xC0380 sub_C0380 [0xC0380,0xC0454) ================
+CALLEES:
+  0xC0390 -> 0xC023C sub_C023C
+PSEUDOCODE:
+int8x16_t __fastcall sub_C0380(__int64 a1, unsigned __int8 *a2)
+{
+  int8x16_t v3; // q1
+  int8x16_t v4; // q2
+  int8x16_t v5; // q3
+  __int64 v6; // x8
+  int8x16_t v7; // q0
+  int8x16_t v8; // q2
+  int8x16_t v9; // q1
+  int8x16_t v10; // q3
+  int8x16_t v11; // q0
+  int8x16_t v12; // q2
+  int8x16_t v13; // q3
+  int8x16_t v14; // q1
+  int8x16_t v15; // q0
+  int8x16_t v16; // q1
+  int8x16_t v17; // q0
+  __int64 v18; // x8
+  int8x16_t result; // q0
+
+  *(_DWORD *)a1 = 1;
+  sub_C023C(a1 + 8, a2);
+  v3 = *(int8x16_t *)(a1 + 232);
+  v4 = *(int8x16_t *)(a1 + 16);
+  v5 = *(int8x16_t *)(a1 + 32);
+  v6 = *(_QWORD *)(a1 + 8);
+  *(int8x16_t *)(a1 + 8) = vextq_s8(*(int8x16_t *)(a1 + 248), *(int8x16_t *)(a1 + 248), 8u);
+  v7 = *(int8x16_t *)(a1 + 216);
+  *(int8x16_t *)(a1 + 240) = vextq_s8(v4, v4, 8u);
+  v8 = *(int8x16_t *)(a1 + 200);
+  *(int8x16_t *)(a1 + 24) = vextq_s8(v3, v3, 8u);
+  *(int8x16_t *)(a1 + 224) = vextq_s8(v5, v5, 8u);
+  v9 = *(int8x16_t *)(a1 + 48);
+  v10 = *(int8x16_t *)(a1 + 64);
+  *(int8x16_t *)(a1 + 40) = vextq_s8(v7, v7, 8u);
+  v11 = *(int8x16_t *)(a1 + 184);
+  *(int8x16_t *)(a1 + 56) = vextq_s8(v8, v8, 8u);
+  *(int8x16_t *)(a1 + 192) = vextq_s8(v10, v10, 8u);
+  v12 = *(int8x16_t *)(a1 + 80);
+  v13 = *(int8x16_t *)(a1 + 96);
+  *(int8x16_t *)(a1 + 208) = vextq_s8(v9, v9, 8u);
+  v14 = *(int8x16_t *)(a1 + 168);
+  *(int8x16_t *)(a1 + 72) = vextq_s8(v11, v11, 8u);
+  *(int8x16_t *)(a1 + 176) = vextq_s8(v12, v12, 8u);
+  *(int8x16_t *)(a1 + 88) = vextq_s8(v14, v14, 8u);
+  v15 = *(int8x16_t *)(a1 + 152);
+  *(int8x16_t *)(a1 + 160) = vextq_s8(v13, v13, 8u);
+  v16 = *(int8x16_t *)(a1 + 112);
+  *(int8x16_t *)(a1 + 104) = vextq_s8(v15, v15, 8u);
+  v17 = *(int8x16_t *)(a1 + 136);
+  *(_QWORD *)(a1 + 256) = v6;
+  v18 = *(_QWORD *)(a1 + 128);
+  result = vextq_s8(v17, v17, 8u);
+  *(int8x16_t *)(a1 + 144) = vextq_s8(v16, v16, 8u);
+  *(int8x16_t *)(a1 + 120) = result;
+  *(_QWORD *)(a1 + 136) = v18;
+  return result;
+}
+
+
+
+================ 0xC0454 sub_C0454 [0xC0454,0xC04AC) ================
+CALLEES:
+  0xC0484 -> 0xC04AC sub_C04AC
+PSEUDOCODE:
+__int64 __fastcall sub_C0454(__int64 result, __int64 a2, int a3, __int64 a4, __int64 a5)
+{
+  __int64 v7; // x21
+  int v8; // w22
+
+  if ( a3 >= 1 )
+  {
+    v7 = result + 8;
+    v8 = a3 + 16;
+    do
+    {
+      result = sub_C04AC(v7, a4, a5);
+      v8 -= 16;
+      a4 += 16;
+      a5 += 16;
+    }
+    while ( v8 > 16 );
+  }
+  return result;
+}
+
+
+
+================ 0xC04AC sub_C04AC [0xC04AC,0xC06C4) ================
+CALLEES:
+  0xC04E8 -> 0x2ECE0 memset
+  0xC06C0 -> 0x2F9B0 __stack_chk_fail
+PSEUDOCODE:
+unsigned __int64 __fastcall sub_C04AC(__int64 a1, unsigned __int8 *a2, _BYTE *a3)
+{
+  unsigned __int64 v6; // x9
+  unsigned __int64 v7; // x10
+  unsigned __int64 v8; // x11
+  __int64 v9; // x8
+  unsigned __int64 v10; // x14
+  unsigned __int64 v11; // x16
+  unsigned __int64 v12; // x14
+  unsigned __int64 v13; // x15
+  unsigned __int64 v14; // x17
+  unsigned __int64 v15; // x0
+  unsigned __int64 v16; // x14
+  unsigned __int64 v17; // x18
+  unsigned __int64 result; // x0
+  int v19; // w8
+  int v20; // w8
+  int v21; // w8
+  int v22; // w8
+  _QWORD s[37]; // [xsp+8h] [xbp-168h] BYREF
+
+  s[36] = *(_QWORD *)(_ReadStatusReg(TPIDR_EL0) + 40);
+  memset(s, 0, 0x120u);
+  v6 = ((unsigned __int64)*a2 << 24) | ((unsigned __int64)a2[1] << 16) | ((unsigned __int64)a2[2] << 8) | a2[3];
+  v7 = ((unsigned __int64)a2[4] << 24) | ((unsigned __int64)a2[5] << 16) | ((unsigned __int64)a2[6] << 8) | a2[7];
+  s[0] = v6;
+  s[1] = v7;
+  v8 = ((unsigned __int64)a2[8] << 24) | ((unsigned __int64)a2[9] << 16) | ((unsigned __int64)a2[10] << 8) | a2[11];
+  v9 = 0;
+  v10 = ((unsigned __int64)a2[12] << 24) | ((unsigned __int64)a2[13] << 16) | ((unsigned __int64)a2[14] << 8) | a2[15];
+  s[2] = v8;
+  s[3] = v10;
+  do
+  {
+    v11 = v7;
+    v7 = v8;
+    v8 = v10;
+    v12 = v7 ^ v11 ^ v10 ^ *(_QWORD *)(a1 + v9 * 8);
+    v13 = *((unsigned __int8 *)&unk_150428 + BYTE3(v12));
+    v14 = ((v13 << 24) | ((unsigned __int64)*((unsigned __int8 *)&unk_150428 + BYTE2(v12)) << 16)) >> 22;
+    v15 = (v13 << 24)
+        | ((unsigned __int64)*((unsigned __int8 *)&unk_150428 + BYTE2(v12)) << 16)
+        | ((unsigned __int64)*((unsigned __int8 *)&unk_150428 + BYTE1(v12)) << 8);
+    v16 = v15 | *((unsigned __int8 *)&unk_150428 + (unsigned __int8)v12);
+    v17 = (v15 >> 14) & 0xFFFC00000003FFFFLL | ((unsigned __int64)(unsigned int)v16 << 18);
+    result = (v15 >> 8) & 0xFF00000000FFFFFFLL | ((unsigned __int64)(unsigned int)v16 << 24);
+    v10 = v16
+        ^ v6
+        ^ ((v13 >> 6) & 0xFFFFFFFC00000003LL | (4LL * (unsigned int)v16))
+        ^ (v14 & 0xFFFFFC00000003FFLL | ((unsigned __int64)(unsigned int)v16 << 10))
+        ^ v17
+        ^ result;
+    s[v9 + 4] = v10;
+    ++v9;
+    v6 = v11;
+  }
+  while ( v9 != 32 );
+  v19 = s[35];
+  *a3 = BYTE3(s[35]);
+  a3[3] = v19;
+  a3[1] = BYTE2(v19);
+  a3[2] = BYTE1(v19);
+  v20 = s[34];
+  a3[4] = BYTE3(s[34]);
+  a3[7] = v20;
+  a3[5] = BYTE2(v20);
+  a3[6] = BYTE1(v20);
+  v21 = s[33];
+  a3[8] = BYTE3(s[33]);
+  a3[11] = v21;
+  a3[9] = BYTE2(v21);
+  a3[10] = BYTE1(v21);
+  v22 = s[32];
+  a3[12] = BYTE3(s[32]);
+  a3[15] = v22;
+  a3[13] = BYTE2(v22);
+  a3[14] = BYTE1(v22);
+  return result;
+}
+
+
+
+================ 0xDCEF0 _Znwm [0xDCEF0,0xDCF5C) ================
+CALLEES:
+  0xDCF14 -> 0x2ED60 malloc
+  0xDCF1C -> 0x2F200 j__ZSt15get_new_handlerv
+  0xDCF28 -> 0x2F4C0 j___cxa_allocate_exception
+  0xDCF48 -> 0xDCFDC _ZNSt20bad_array_new_lengthD1Ev
+  0xDCF4C -> 0x2EB10 j___cxa_throw
+PSEUDOCODE:
+void *__fastcall operator new(size_t a1)
+{
+  size_t v1; // x19
+  void *result; // x0
+  void (*new_handler)(void); // x0
+  _QWORD *exception; // x0
+
+  if ( a1 )
+    v1 = a1;
+  else
+    v1 = 1;
+  while ( 1 )
+  {
+    result = malloc(v1);
+    if ( result )
+      break;
+    new_handler = (void (*)(void))std::get_new_handler();
+    if ( !new_handler )
+    {
+      exception = j___cxa_allocate_exception(8u);
+      *exception = off_17CEF8 + 16;
+      j___cxa_throw(exception, (struct type_info *)off_17CE98[0], (void (*)(void *))off_17CF90);
+    }
+    new_handler();
+  }
+  return result;
+}
+
+
+
+================ 0xDCFB0 _ZdlPv [0xDCFB0,0xDCFBC) ================
+CALLEES:
+  0xDCFB4 -> 0x2F6D0 free
+PSEUDOCODE:
+void __fastcall operator delete(void *p)
+{
+  if ( p )
+    free(p);
+}
+

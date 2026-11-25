@@ -1,0 +1,17 @@
+input=D:\Desktop\360jiagu\php\libjiagu_a64.so imagebase=0x0
+
+==== MATCHING NAMES ====
+0x3181 aInterpreterWra
+0x3418 aInterpreterWra_0
+0x3437 aInterpreterWra_1
+0x3455 aInterpreterWra_2
+0x3E64 aInterpreterWra_3
+0x3E7B aInterpreterWra_4
+
+==== MATCHING STRINGS/XREFS ====
+0x3181 'interpreter_wrap_int64_t'
+0x3418 'interpreter_wrap_double_bridge'
+0x3437 'interpreter_wrap_float_bridge'
+0x3455 'interpreter_wrap_int64_t_bridge'
+0x3E64 'interpreter_wrap_float'
+0x3E7B 'interpreter_wrap_double'
