@@ -1,4 +1,4 @@
-# 取回 jadx-1.5.3-all.jar（121 MB，超出 GitHub 单文件上限，放在 Release 附件里）
+﻿# 取回 jadx-1.5.3-all.jar（121 MB，超出 GitHub 单文件上限，放在 Release 附件里）
 #
 # 用法（在仓库根目录）：
 #   powershell -ExecutionPolicy Bypass -File '360加固静态解密还原\辅助工具\fetch-jadx.ps1'
