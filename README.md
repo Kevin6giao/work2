@@ -183,5 +183,6 @@ iwr -Uri https://github.com/Kevin6giao/work2/releases/download/jadx-1.5.3/jadx-1
 
 ## 备注
 
+- 需要密钥的脚本不写死凭据：`tencent_captcha_protocol` 的验证码 appid 走环境变量 `HY_CAPTCHA_APPID` 或 `config.json` 的 `captcha_appid`；`clown-src-6k-skill/mcp-servers/fofa_MCP/fofa_dual.ps1` 的 FOFA 账号走 `FOFA_PRIMARY_EMAIL` / `FOFA_PRIMARY_KEY` / `FOFA_BACKUP_KEY` / `FOFA_BACKUP2_EMAIL` / `FOFA_BACKUP2_KEY`。
 - `.playwright-cli/` 是浏览器自动化产生的临时快照，本地忽略，不入库。
 - 全仓都是研究 / 自用素材，没有构建脚本，没有依赖清单，没有 CI。
