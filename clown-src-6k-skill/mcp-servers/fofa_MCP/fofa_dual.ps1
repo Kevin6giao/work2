@@ -1,9 +1,13 @@
-﻿# FOFA 三账号 helper（主号 → backup → backup2，限流切下一个）
-$script:FOFA_PRIMARY_EMAIL = "user@example.com"
-$script:FOFA_PRIMARY_KEY   = "FOFA_KEY_REDACTED"
-$script:FOFA_BACKUP_KEY    = "FOFA_KEY_REDACTED"
-$script:FOFA_BACKUP2_EMAIL = "user@example.com"
-$script:FOFA_BACKUP2_KEY   = "FOFA_KEY_REDACTED"
+﻿# FOFA 多账号 helper（主号 → backup → backup2，限流切下一个）
+# 邮箱和 KEY 不再硬编码，跑之前设环境变量（按你有几个号填几个）：
+#   FOFA_PRIMARY_EMAIL / FOFA_PRIMARY_KEY
+#   FOFA_BACKUP_KEY
+#   FOFA_BACKUP2_EMAIL / FOFA_BACKUP2_KEY
+$script:FOFA_PRIMARY_EMAIL = $env:FOFA_PRIMARY_EMAIL
+$script:FOFA_PRIMARY_KEY   = $env:FOFA_PRIMARY_KEY
+$script:FOFA_BACKUP_KEY    = $env:FOFA_BACKUP_KEY
+$script:FOFA_BACKUP2_EMAIL = $env:FOFA_BACKUP2_EMAIL
+$script:FOFA_BACKUP2_KEY   = $env:FOFA_BACKUP2_KEY
 $script:FOFA_EXHAUSTED     = @()
 
 function Invoke-FofaSearch {
@@ -13,7 +17,13 @@ function Invoke-FofaSearch {
     [string]$Fields = "host,ip,port,title,server"
   )
   $q64 = [Convert]::ToBase64String([Text.Encoding]::UTF8.GetBytes($Query))
-  $all = @("primary","backup","backup2")
+  $all = @()
+  if ($script:FOFA_PRIMARY_KEY)  { $all += "primary" }
+  if ($script:FOFA_BACKUP_KEY)   { $all += "backup" }
+  if ($script:FOFA_BACKUP2_KEY)  { $all += "backup2" }
+  if (-not $all) {
+    throw "没有 FOFA 凭据：先设环境变量 FOFA_PRIMARY_EMAIL/FOFA_PRIMARY_KEY（或 FOFA_BACKUP_KEY、FOFA_BACKUP2_EMAIL+FOFA_BACKUP2_KEY）"
+  }
   $tryOrder = @($all | Where-Object { $script:FOFA_EXHAUSTED -notcontains $_ }) + @($all | Where-Object { $script:FOFA_EXHAUSTED -contains $_ })
   foreach ($acc in $tryOrder) {
     if ($acc -eq "primary") {
