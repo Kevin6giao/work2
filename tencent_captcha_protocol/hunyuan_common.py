@@ -31,7 +31,7 @@ def _load_cfg() -> dict:
 CFG = _load_cfg()
 SITE = str(CFG.get("site") or "https://aistudio.tencent.ai").rstrip("/")
 API = str(CFG.get("api_host") or "https://api.hy.tencent.ai").rstrip("/")
-CAPTCHA_APPID = str(CFG.get("captcha_appid") or "")
+CAPTCHA_APPID = os.environ.get("HY_CAPTCHA_APPID", "").strip() or str(CFG.get("captcha_appid") or "").strip()
 BIRTH_DATE = str(CFG.get("birth_date") or "2000-08-01")
 
 log: Optional[logging.Logger] = None

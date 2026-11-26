@@ -13,5 +13,6 @@
   "captcha_attempts": 12,
   "site": "https://aistudio.tencent.ai",
   "api_host": "https://api.hy.tencent.ai",
+  "_captcha_appid": "验证码 appid，自己填（或设环境变量 HY_CAPTCHA_APPID 覆盖）。留空会直接报错，不要用别人的。",
   "captcha_appid": ""
 }

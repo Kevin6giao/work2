@@ -23,7 +23,25 @@ UA = (
 )
 SITE = "https://aistudio.tencent.ai"
 CAPTCHA_HOST = "https://sg.captcha.qcloud.com"
-CAPTCHA_APPID = ""
+# 验证码 appid 不再硬编码。跑之前设环境变量 HY_CAPTCHA_APPID，
+# 或者在本目录 config.json 里填 "captcha_appid"。
+CAPTCHA_APPID = os.environ.get("HY_CAPTCHA_APPID", "").strip()
+
+
+def require_appid(appid: str = "") -> str:
+    """取 appid：显式参数 > 环境变量 > config.json；都没有就明确报错，不发空 aid 的请求。"""
+    v = str(appid or CAPTCHA_APPID or "").strip()
+    if not v:
+        try:
+            cfg = json.loads((Path(__file__).resolve().parent / "config.json").read_text(encoding="utf-8"))
+            v = str(cfg.get("captcha_appid") or "").strip()
+        except Exception:
+            v = ""
+    if not v:
+        raise SystemExit("缺少验证码 appid：设置环境变量 HY_CAPTCHA_APPID，或在本目录 config.json 里填 captcha_appid")
+    return v
+
+
 CAPTCHA_SCRIPT = "https://global.captcha.gtimg.com/TCaptcha-global.js"
 CAPTCHA_SCRIPTS = (
     CAPTCHA_SCRIPT,
@@ -1078,10 +1096,10 @@ def solve_ticket_protocol(
     out_dir = out_dir or (OUT_ROOT / f"proto-{now_stamp()}")
     out_dir.mkdir(parents=True, exist_ok=True)
     http = HttpSession(proxy)
-    ticket = ProtocolTicket(appid=CAPTCHA_APPID, evidence_dir=str(out_dir))
+    ticket = ProtocolTicket(appid=require_appid(), evidence_dir=str(out_dir))
     if pure_http_probe:
         try:
-            pre = prehandle(http, CAPTCHA_APPID, "", out_dir)
+            pre = prehandle(http, require_appid(), "", out_dir)
             comm, show = extract_show(pre)
             pow_answer, pow_ms = "", 0
             pow_cfg = (comm.get("pow_cfg") or {}) if isinstance(comm, dict) else {}
@@ -1156,7 +1174,12 @@ def main() -> int:
     if args.no_proxy:
         args.proxy = ""
     headed = False if args.headless else True
-    log("混元滑块 | sg.captcha.qcloud.com | LOGIN_CAPTCHA_APPID=REDACTED")
+    try:
+        require_appid()
+        _appid_state = "已配置"
+    except SystemExit:
+        _appid_state = "未配置(设 HY_CAPTCHA_APPID 或 config.json)"
+    log(f"混元滑块 | sg.captcha.qcloud.com | appid={_appid_state}")
     t = solve_ticket_protocol(
         proxy=args.proxy,
         attempts=args.attempts,
